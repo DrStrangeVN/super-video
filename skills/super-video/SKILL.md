@@ -23,7 +23,7 @@ One entry point for all video creation, editing, motion design, AI video generat
 | **1B: Muse Code-to-Video** | Pure `f(t)` HTML/Canvas/SVG videos with strict blind-reviewer QA loop, built-in SFX kit & LUFS mastering | `engines/muse-code-to-video/SKILL.md` | Uses `new.py`, `render.mjs`, `sfx.py`, `mix.py`, `vqa.py` |
 | **1C: Remotion** | React-based programmatic video, long-form data stories, dynamic SaaS templates, maps, captions | `engines/remotion/INDEX.md` | Official 14-skill suite (`remotion-dev/skills`) |
 | **1D: Video Shotcraft** | Cinematic product promos & UI demos from real page captures with 124 shot cards & Ink Press template | `engines/video-shotcraft/SKILL.md` | Upstream Remotion promo craft + beat sync |
-| **2: Motion Craft & Effects** | Anti-slop polish (`motionmaxxing`), individual effects/SFX (`vibe-motion`), SaaS UI (`magicui`), **200+ MotionVid blueprints** (`motionvid-templates`: charts, mockups, maps, promos, intros), math/code explainers (`manim`, `motion-canvas`) | `engines/motionmaxxing/SKILL.md` · `engines/vibe-motion/INDEX.md` · `engines/magicui/SKILL.md` · `companions/motionvid-templates/SKILL.md` · `companions/manim-motion-canvas/SKILL.md` | Pick the exact sub-skill or category pattern matching the visual effect or brief |
+| **2: Motion Craft & Effects** | Anti-slop polish (`motionmaxxing`), individual effects/SFX (`vibe-motion`), SaaS UI (`magicui`), **Motion Blueprints** (`motion-blueprints`: MotionVid 205 + Jitter UI/Morph + ReactBits code components + Remotion 20 starters), math/code explainers (`manim`, `motion-canvas`) | `engines/motionmaxxing/SKILL.md` · `engines/vibe-motion/INDEX.md` · `engines/magicui/SKILL.md` · `companions/motion-blueprints/SKILL.md` · `companions/manim-motion-canvas/SKILL.md` | Pick 1 sub-skill or 1 blueprint category matching the brief |
 | **3: Footage & Auto-Cut** | Talking-head auto-editing (`seecut`, `video-use`), silence/dead-air removal + NLE XML (`auto-editor`), CapCut/JianYing draft generation, macOS Editroom 40+ MCP | `engines/video-use/SKILL.md` · `engines/auto-editor/INDEX.md` · `engines/seecut/SKILL.md` · `companions/capcut-jianying/SKILL.md` · `companions/editroom/SKILL.md` | `seecut` watches its own cut; `auto-editor` exports FCPXML/Premiere/Resolve |
 | **4: AI Video Gen & B-Roll** | Google Flow Veo 3.1 / Omni / Nano Banana MCP (`gflow-cli`), paper-collage B-roll (`gbro-collage-broll`), Muse Video prompting/short films, model-specific prompting | `engines/gflow-cli/INDEX.md` · `engines/gbro-collage-broll/SKILL.md` · `engines/muse-video-prompt/SKILL.md` · `engines/muse-animated-short/SKILL.md` · `engines/dnd-packs/INDEX.md` | In `dnd-packs/INDEX.md`, open only `ai-prompting/*` |
 | **5: Pro NLE MCP Control** | Direct timeline editing, color grading, Fusion, audio, conform & delivery inside DaVinci Resolve Studio or Adobe Premiere Pro | `engines/davinci-resolve-mcp/INDEX.md` · `engines/premiere-pro-mcp/SKILL.md` | Requires host NLE + MCP bridge active |
@@ -33,7 +33,7 @@ One entry point for all video creation, editing, motion design, AI video generat
 
 ## Hybrid Chaining Patterns
 
-- **MotionVid pattern -> Code Video:** Pick a blueprint in Lane 2 (`companions/motionvid-templates/INDEX.md` -> 1 category `.md`) → rebuild cleanly without watermarks in Lane 1A (`hyperframes`), Lane 1B (`muse-code-to-video`), or Lane 1C (`remotion`).
+- **Motion Blueprints -> Code Video:** Pick a blueprint/component in Lane 2 (`companions/motion-blueprints/INDEX.md` -> 1 source & 1 category `.md`) → rebuild cleanly without watermarks in Lane 1A (`hyperframes`), Lane 1B (`muse-code-to-video`), or Lane 1C (`remotion`).
 - **Remake a reference video:** `/super-rea` Lane 3 (`rea-video`) for shot timestamps & style → Lane 1A (`hyperframes`) or 1B (`muse-code-to-video`) or 1C (`remotion`) to rebuild cleanly.
 - **Talking-head + word-synced motion B-roll:** Lane 6 (`whisper-esrgan-colab` / Faster-Whisper) for millisecond timestamps → Lane 3 (`seecut` or `auto-editor`) to tighten speech → Lane 4 (`gbro-collage-broll` / `gflow-cli`) + Lane 2 (`vibe-motion`) for overlays → Lane 3 (`capcut-jianying`) or Lane 5 (`davinci-resolve-mcp`) for final timeline polish.
 - **Heavy AI restore / upscale / transcription:** Offload `Real-ESRGAN` or large `faster-whisper` batches to Colab L4/A100 via Lane 6 (`engines/colab-operator/SKILL.md`).
@@ -43,4 +43,5 @@ One entry point for all video creation, editing, motion design, AI video generat
 
 - Health check: `super-video-doctor`
 - Pull repo & re-sync upstreams: `super-video-update --sync`
+- Refresh 4-source blueprints: `super-video-sync --blueprints`
 - Sync one engine: `super-video-sync --engine <name>`

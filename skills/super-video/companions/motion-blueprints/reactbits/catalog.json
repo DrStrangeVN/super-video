@@ -1,0 +1,2028 @@
+{
+  "source": "https://github.com/DavidHDev/react-bits",
+  "sha": "249231e58bac4a16e209634509ace340beab6e6e",
+  "updatedAt": "2026-12-01T09:07:31.710Z",
+  "totalCount": 222,
+  "categories": [
+    {
+      "name": "Animations",
+      "count": 39
+    },
+    {
+      "name": "Backgrounds",
+      "count": 67
+    },
+    {
+      "name": "Components",
+      "count": 48
+    },
+    {
+      "name": "Micro",
+      "count": 35
+    },
+    {
+      "name": "TextAnimations",
+      "count": 33
+    }
+  ],
+  "components": [
+    {
+      "name": "AnimatedContent",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "animated-content",
+      "docsUrl": "https://reactbits.dev/animations/animated-content",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/AnimatedContent",
+      "installCmd": "npx shadcn@latest add @react-bits/AnimatedContent-TS-TW"
+    },
+    {
+      "name": "BlobCursor",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "blob-cursor",
+      "docsUrl": "https://reactbits.dev/animations/blob-cursor",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/BlobCursor",
+      "installCmd": "npx shadcn@latest add @react-bits/BlobCursor-TS-TW"
+    },
+    {
+      "name": "ClickSpark",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "click-spark",
+      "docsUrl": "https://reactbits.dev/animations/click-spark",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/ClickSpark",
+      "installCmd": "npx shadcn@latest add @react-bits/ClickSpark-TS-TW"
+    },
+    {
+      "name": "Crosshair",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "crosshair",
+      "docsUrl": "https://reactbits.dev/animations/crosshair",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/Crosshair",
+      "installCmd": "npx shadcn@latest add @react-bits/Crosshair-TS-TW"
+    },
+    {
+      "name": "CrystalizedBall",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "crystalized-ball",
+      "docsUrl": "https://reactbits.dev/animations/crystalized-ball",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/CrystalizedBall",
+      "installCmd": "npx shadcn@latest add @react-bits/CrystalizedBall-TS-TW"
+    },
+    {
+      "name": "Cubes",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "cubes",
+      "docsUrl": "https://reactbits.dev/animations/cubes",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/Cubes",
+      "installCmd": "npx shadcn@latest add @react-bits/Cubes-TS-TW"
+    },
+    {
+      "name": "CursorGrid",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "cursor-grid",
+      "docsUrl": "https://reactbits.dev/animations/cursor-grid",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/CursorGrid",
+      "installCmd": "npx shadcn@latest add @react-bits/CursorGrid-TS-TW"
+    },
+    {
+      "name": "DitherVeil",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "dither-veil",
+      "docsUrl": "https://reactbits.dev/animations/dither-veil",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/DitherVeil",
+      "installCmd": "npx shadcn@latest add @react-bits/DitherVeil-TS-TW"
+    },
+    {
+      "name": "ElasticMesh",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "elastic-mesh",
+      "docsUrl": "https://reactbits.dev/animations/elastic-mesh",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/ElasticMesh",
+      "installCmd": "npx shadcn@latest add @react-bits/ElasticMesh-TS-TW"
+    },
+    {
+      "name": "ElectricBorder",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "electric-border",
+      "docsUrl": "https://reactbits.dev/animations/electric-border",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/ElectricBorder",
+      "installCmd": "npx shadcn@latest add @react-bits/ElectricBorder-TS-TW"
+    },
+    {
+      "name": "ElectricLogo",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "electric-logo",
+      "docsUrl": "https://reactbits.dev/animations/electric-logo",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/ElectricLogo",
+      "installCmd": "npx shadcn@latest add @react-bits/ElectricLogo-TS-TW"
+    },
+    {
+      "name": "FadeContent",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "fade-content",
+      "docsUrl": "https://reactbits.dev/animations/fade-content",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/FadeContent",
+      "installCmd": "npx shadcn@latest add @react-bits/FadeContent-TS-TW"
+    },
+    {
+      "name": "GhostCursor",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "ghost-cursor",
+      "docsUrl": "https://reactbits.dev/animations/ghost-cursor",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/GhostCursor",
+      "installCmd": "npx shadcn@latest add @react-bits/GhostCursor-TS-TW"
+    },
+    {
+      "name": "GlareHover",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "glare-hover",
+      "docsUrl": "https://reactbits.dev/animations/glare-hover",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/GlareHover",
+      "installCmd": "npx shadcn@latest add @react-bits/GlareHover-TS-TW"
+    },
+    {
+      "name": "GlowCursor",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "glow-cursor",
+      "docsUrl": "https://reactbits.dev/animations/glow-cursor",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/GlowCursor",
+      "installCmd": "npx shadcn@latest add @react-bits/GlowCursor-TS-TW"
+    },
+    {
+      "name": "GradualBlur",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "gradual-blur",
+      "docsUrl": "https://reactbits.dev/animations/gradual-blur",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/GradualBlur",
+      "installCmd": "npx shadcn@latest add @react-bits/GradualBlur-TS-TW"
+    },
+    {
+      "name": "HalftoneReveal",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "halftone-reveal",
+      "docsUrl": "https://reactbits.dev/animations/halftone-reveal",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/HalftoneReveal",
+      "installCmd": "npx shadcn@latest add @react-bits/HalftoneReveal-TS-TW"
+    },
+    {
+      "name": "ImageTrail",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "image-trail",
+      "docsUrl": "https://reactbits.dev/animations/image-trail",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/ImageTrail",
+      "installCmd": "npx shadcn@latest add @react-bits/ImageTrail-TS-TW"
+    },
+    {
+      "name": "LaserFlow",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "laser-flow",
+      "docsUrl": "https://reactbits.dev/animations/laser-flow",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/LaserFlow",
+      "installCmd": "npx shadcn@latest add @react-bits/LaserFlow-TS-TW"
+    },
+    {
+      "name": "LogoLoop",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "logo-loop",
+      "docsUrl": "https://reactbits.dev/animations/logo-loop",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/LogoLoop",
+      "installCmd": "npx shadcn@latest add @react-bits/LogoLoop-TS-TW"
+    },
+    {
+      "name": "Magnet",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "magnet",
+      "docsUrl": "https://reactbits.dev/animations/magnet",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/Magnet",
+      "installCmd": "npx shadcn@latest add @react-bits/Magnet-TS-TW"
+    },
+    {
+      "name": "MetaBalls",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "meta-balls",
+      "docsUrl": "https://reactbits.dev/animations/meta-balls",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/MetaBalls",
+      "installCmd": "npx shadcn@latest add @react-bits/MetaBalls-TS-TW"
+    },
+    {
+      "name": "MetallicPaint",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "metallic-paint",
+      "docsUrl": "https://reactbits.dev/animations/metallic-paint",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/MetallicPaint",
+      "installCmd": "npx shadcn@latest add @react-bits/MetallicPaint-TS-TW"
+    },
+    {
+      "name": "NeonLogo",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "neon-logo",
+      "docsUrl": "https://reactbits.dev/animations/neon-logo",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/NeonLogo",
+      "installCmd": "npx shadcn@latest add @react-bits/NeonLogo-TS-TW"
+    },
+    {
+      "name": "Noise",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "noise",
+      "docsUrl": "https://reactbits.dev/animations/noise",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/Noise",
+      "installCmd": "npx shadcn@latest add @react-bits/Noise-TS-TW"
+    },
+    {
+      "name": "OrbitImages",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "orbit-images",
+      "docsUrl": "https://reactbits.dev/animations/orbit-images",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/OrbitImages",
+      "installCmd": "npx shadcn@latest add @react-bits/OrbitImages-TS-TW"
+    },
+    {
+      "name": "PixelSwap",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "pixel-swap",
+      "docsUrl": "https://reactbits.dev/animations/pixel-swap",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/PixelSwap",
+      "installCmd": "npx shadcn@latest add @react-bits/PixelSwap-TS-TW"
+    },
+    {
+      "name": "PixelTrail",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "pixel-trail",
+      "docsUrl": "https://reactbits.dev/animations/pixel-trail",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/PixelTrail",
+      "installCmd": "npx shadcn@latest add @react-bits/PixelTrail-TS-TW"
+    },
+    {
+      "name": "PixelTransition",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "pixel-transition",
+      "docsUrl": "https://reactbits.dev/animations/pixel-transition",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/PixelTransition",
+      "installCmd": "npx shadcn@latest add @react-bits/PixelTransition-TS-TW"
+    },
+    {
+      "name": "Ribbons",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "ribbons",
+      "docsUrl": "https://reactbits.dev/animations/ribbons",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/Ribbons",
+      "installCmd": "npx shadcn@latest add @react-bits/Ribbons-TS-TW"
+    },
+    {
+      "name": "RippleDistortion",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "ripple-distortion",
+      "docsUrl": "https://reactbits.dev/animations/ripple-distortion",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/RippleDistortion",
+      "installCmd": "npx shadcn@latest add @react-bits/RippleDistortion-TS-TW"
+    },
+    {
+      "name": "ScrollExpand",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "scroll-expand",
+      "docsUrl": "https://reactbits.dev/animations/scroll-expand",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/ScrollExpand",
+      "installCmd": "npx shadcn@latest add @react-bits/ScrollExpand-TS-TW"
+    },
+    {
+      "name": "ShapeBlur",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "shape-blur",
+      "docsUrl": "https://reactbits.dev/animations/shape-blur",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/ShapeBlur",
+      "installCmd": "npx shadcn@latest add @react-bits/ShapeBlur-TS-TW"
+    },
+    {
+      "name": "SplashCursor",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "splash-cursor",
+      "docsUrl": "https://reactbits.dev/animations/splash-cursor",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/SplashCursor",
+      "installCmd": "npx shadcn@latest add @react-bits/SplashCursor-TS-TW"
+    },
+    {
+      "name": "StarBorder",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "star-border",
+      "docsUrl": "https://reactbits.dev/animations/star-border",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/StarBorder",
+      "installCmd": "npx shadcn@latest add @react-bits/StarBorder-TS-TW"
+    },
+    {
+      "name": "StickerPeel",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "sticker-peel",
+      "docsUrl": "https://reactbits.dev/animations/sticker-peel",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/StickerPeel",
+      "installCmd": "npx shadcn@latest add @react-bits/StickerPeel-TS-TW"
+    },
+    {
+      "name": "Strands",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "strands",
+      "docsUrl": "https://reactbits.dev/animations/strands",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/Strands",
+      "installCmd": "npx shadcn@latest add @react-bits/Strands-TS-TW"
+    },
+    {
+      "name": "SwarmCursor",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "swarm-cursor",
+      "docsUrl": "https://reactbits.dev/animations/swarm-cursor",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/SwarmCursor",
+      "installCmd": "npx shadcn@latest add @react-bits/SwarmCursor-TS-TW"
+    },
+    {
+      "name": "TargetCursor",
+      "category": "Animations",
+      "categorySlug": "animations",
+      "slug": "target-cursor",
+      "docsUrl": "https://reactbits.dev/animations/target-cursor",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Animations/TargetCursor",
+      "installCmd": "npx shadcn@latest add @react-bits/TargetCursor-TS-TW"
+    },
+    {
+      "name": "AcidSquares",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "acid-squares",
+      "docsUrl": "https://reactbits.dev/backgrounds/acid-squares",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/AcidSquares",
+      "installCmd": "npx shadcn@latest add @react-bits/AcidSquares-TS-TW"
+    },
+    {
+      "name": "AeroShards",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "aero-shards",
+      "docsUrl": "https://reactbits.dev/backgrounds/aero-shards",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/AeroShards",
+      "installCmd": "npx shadcn@latest add @react-bits/AeroShards-TS-TW"
+    },
+    {
+      "name": "Antigravity",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "antigravity",
+      "docsUrl": "https://reactbits.dev/backgrounds/antigravity",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/Antigravity",
+      "installCmd": "npx shadcn@latest add @react-bits/Antigravity-TS-TW"
+    },
+    {
+      "name": "Aurora",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "aurora",
+      "docsUrl": "https://reactbits.dev/backgrounds/aurora",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/Aurora",
+      "installCmd": "npx shadcn@latest add @react-bits/Aurora-TS-TW"
+    },
+    {
+      "name": "Balatro",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "balatro",
+      "docsUrl": "https://reactbits.dev/backgrounds/balatro",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/Balatro",
+      "installCmd": "npx shadcn@latest add @react-bits/Balatro-TS-TW"
+    },
+    {
+      "name": "Ballpit",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "ballpit",
+      "docsUrl": "https://reactbits.dev/backgrounds/ballpit",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/Ballpit",
+      "installCmd": "npx shadcn@latest add @react-bits/Ballpit-TS-TW"
+    },
+    {
+      "name": "Beams",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "beams",
+      "docsUrl": "https://reactbits.dev/backgrounds/beams",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/Beams",
+      "installCmd": "npx shadcn@latest add @react-bits/Beams-TS-TW"
+    },
+    {
+      "name": "ColorBends",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "color-bends",
+      "docsUrl": "https://reactbits.dev/backgrounds/color-bends",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/ColorBends",
+      "installCmd": "npx shadcn@latest add @react-bits/ColorBends-TS-TW"
+    },
+    {
+      "name": "CRTWarp",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "crt-warp",
+      "docsUrl": "https://reactbits.dev/backgrounds/crt-warp",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/CRTWarp",
+      "installCmd": "npx shadcn@latest add @react-bits/CRTWarp-TS-TW"
+    },
+    {
+      "name": "DarkVeil",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "dark-veil",
+      "docsUrl": "https://reactbits.dev/backgrounds/dark-veil",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/DarkVeil",
+      "installCmd": "npx shadcn@latest add @react-bits/DarkVeil-TS-TW"
+    },
+    {
+      "name": "Dither",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "dither",
+      "docsUrl": "https://reactbits.dev/backgrounds/dither",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/Dither",
+      "installCmd": "npx shadcn@latest add @react-bits/Dither-TS-TW"
+    },
+    {
+      "name": "DotField",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "dot-field",
+      "docsUrl": "https://reactbits.dev/backgrounds/dot-field",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/DotField",
+      "installCmd": "npx shadcn@latest add @react-bits/DotField-TS-TW"
+    },
+    {
+      "name": "DotGrid",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "dot-grid",
+      "docsUrl": "https://reactbits.dev/backgrounds/dot-grid",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/DotGrid",
+      "installCmd": "npx shadcn@latest add @react-bits/DotGrid-TS-TW"
+    },
+    {
+      "name": "EvilEye",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "evil-eye",
+      "docsUrl": "https://reactbits.dev/backgrounds/evil-eye",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/EvilEye",
+      "installCmd": "npx shadcn@latest add @react-bits/EvilEye-TS-TW"
+    },
+    {
+      "name": "FaultyTerminal",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "faulty-terminal",
+      "docsUrl": "https://reactbits.dev/backgrounds/faulty-terminal",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/FaultyTerminal",
+      "installCmd": "npx shadcn@latest add @react-bits/FaultyTerminal-TS-TW"
+    },
+    {
+      "name": "Ferrofluid",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "ferrofluid",
+      "docsUrl": "https://reactbits.dev/backgrounds/ferrofluid",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/Ferrofluid",
+      "installCmd": "npx shadcn@latest add @react-bits/Ferrofluid-TS-TW"
+    },
+    {
+      "name": "FloatingLines",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "floating-lines",
+      "docsUrl": "https://reactbits.dev/backgrounds/floating-lines",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/FloatingLines",
+      "installCmd": "npx shadcn@latest add @react-bits/FloatingLines-TS-TW"
+    },
+    {
+      "name": "FluxLines",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "flux-lines",
+      "docsUrl": "https://reactbits.dev/backgrounds/flux-lines",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/FluxLines",
+      "installCmd": "npx shadcn@latest add @react-bits/FluxLines-TS-TW"
+    },
+    {
+      "name": "Galaxy",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "galaxy",
+      "docsUrl": "https://reactbits.dev/backgrounds/galaxy",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/Galaxy",
+      "installCmd": "npx shadcn@latest add @react-bits/Galaxy-TS-TW"
+    },
+    {
+      "name": "GhostFibers",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "ghost-fibers",
+      "docsUrl": "https://reactbits.dev/backgrounds/ghost-fibers",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/GhostFibers",
+      "installCmd": "npx shadcn@latest add @react-bits/GhostFibers-TS-TW"
+    },
+    {
+      "name": "GradientASCII",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "gradient-ascii",
+      "docsUrl": "https://reactbits.dev/backgrounds/gradient-ascii",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/GradientASCII",
+      "installCmd": "npx shadcn@latest add @react-bits/GradientASCII-TS-TW"
+    },
+    {
+      "name": "GradientBlinds",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "gradient-blinds",
+      "docsUrl": "https://reactbits.dev/backgrounds/gradient-blinds",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/GradientBlinds",
+      "installCmd": "npx shadcn@latest add @react-bits/GradientBlinds-TS-TW"
+    },
+    {
+      "name": "GradientWaves",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "gradient-waves",
+      "docsUrl": "https://reactbits.dev/backgrounds/gradient-waves",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/GradientWaves",
+      "installCmd": "npx shadcn@latest add @react-bits/GradientWaves-TS-TW"
+    },
+    {
+      "name": "Grainient",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "grainient",
+      "docsUrl": "https://reactbits.dev/backgrounds/grainient",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/Grainient",
+      "installCmd": "npx shadcn@latest add @react-bits/Grainient-TS-TW"
+    },
+    {
+      "name": "GridDistortion",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "grid-distortion",
+      "docsUrl": "https://reactbits.dev/backgrounds/grid-distortion",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/GridDistortion",
+      "installCmd": "npx shadcn@latest add @react-bits/GridDistortion-TS-TW"
+    },
+    {
+      "name": "GridMotion",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "grid-motion",
+      "docsUrl": "https://reactbits.dev/backgrounds/grid-motion",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/GridMotion",
+      "installCmd": "npx shadcn@latest add @react-bits/GridMotion-TS-TW"
+    },
+    {
+      "name": "GridScan",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "grid-scan",
+      "docsUrl": "https://reactbits.dev/backgrounds/grid-scan",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/GridScan",
+      "installCmd": "npx shadcn@latest add @react-bits/GridScan-TS-TW"
+    },
+    {
+      "name": "HoloMosaic",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "holo-mosaic",
+      "docsUrl": "https://reactbits.dev/backgrounds/holo-mosaic",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/HoloMosaic",
+      "installCmd": "npx shadcn@latest add @react-bits/HoloMosaic-TS-TW"
+    },
+    {
+      "name": "Hyperspeed",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "hyperspeed",
+      "docsUrl": "https://reactbits.dev/backgrounds/hyperspeed",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/Hyperspeed",
+      "installCmd": "npx shadcn@latest add @react-bits/Hyperspeed-TS-TW"
+    },
+    {
+      "name": "Iridescence",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "iridescence",
+      "docsUrl": "https://reactbits.dev/backgrounds/iridescence",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/Iridescence",
+      "installCmd": "npx shadcn@latest add @react-bits/Iridescence-TS-TW"
+    },
+    {
+      "name": "LetterGlitch",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "letter-glitch",
+      "docsUrl": "https://reactbits.dev/backgrounds/letter-glitch",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/LetterGlitch",
+      "installCmd": "npx shadcn@latest add @react-bits/LetterGlitch-TS-TW"
+    },
+    {
+      "name": "Lightfall",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "lightfall",
+      "docsUrl": "https://reactbits.dev/backgrounds/lightfall",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/Lightfall",
+      "installCmd": "npx shadcn@latest add @react-bits/Lightfall-TS-TW"
+    },
+    {
+      "name": "Lightning",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "lightning",
+      "docsUrl": "https://reactbits.dev/backgrounds/lightning",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/Lightning",
+      "installCmd": "npx shadcn@latest add @react-bits/Lightning-TS-TW"
+    },
+    {
+      "name": "LightPillar",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "light-pillar",
+      "docsUrl": "https://reactbits.dev/backgrounds/light-pillar",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/LightPillar",
+      "installCmd": "npx shadcn@latest add @react-bits/LightPillar-TS-TW"
+    },
+    {
+      "name": "LightRays",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "light-rays",
+      "docsUrl": "https://reactbits.dev/backgrounds/light-rays",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/LightRays",
+      "installCmd": "npx shadcn@latest add @react-bits/LightRays-TS-TW"
+    },
+    {
+      "name": "LightTunnel",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "light-tunnel",
+      "docsUrl": "https://reactbits.dev/backgrounds/light-tunnel",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/LightTunnel",
+      "installCmd": "npx shadcn@latest add @react-bits/LightTunnel-TS-TW"
+    },
+    {
+      "name": "LineSpiral",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "line-spiral",
+      "docsUrl": "https://reactbits.dev/backgrounds/line-spiral",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/LineSpiral",
+      "installCmd": "npx shadcn@latest add @react-bits/LineSpiral-TS-TW"
+    },
+    {
+      "name": "LineWaves",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "line-waves",
+      "docsUrl": "https://reactbits.dev/backgrounds/line-waves",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/LineWaves",
+      "installCmd": "npx shadcn@latest add @react-bits/LineWaves-TS-TW"
+    },
+    {
+      "name": "LiquidChrome",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "liquid-chrome",
+      "docsUrl": "https://reactbits.dev/backgrounds/liquid-chrome",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/LiquidChrome",
+      "installCmd": "npx shadcn@latest add @react-bits/LiquidChrome-TS-TW"
+    },
+    {
+      "name": "LiquidEther",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "liquid-ether",
+      "docsUrl": "https://reactbits.dev/backgrounds/liquid-ether",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/LiquidEther",
+      "installCmd": "npx shadcn@latest add @react-bits/LiquidEther-TS-TW"
+    },
+    {
+      "name": "MagicRings",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "magic-rings",
+      "docsUrl": "https://reactbits.dev/backgrounds/magic-rings",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/MagicRings",
+      "installCmd": "npx shadcn@latest add @react-bits/MagicRings-TS-TW"
+    },
+    {
+      "name": "MagnetLines",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "magnet-lines",
+      "docsUrl": "https://reactbits.dev/backgrounds/magnet-lines",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/MagnetLines",
+      "installCmd": "npx shadcn@latest add @react-bits/MagnetLines-TS-TW"
+    },
+    {
+      "name": "MicroSlats",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "micro-slats",
+      "docsUrl": "https://reactbits.dev/backgrounds/micro-slats",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/MicroSlats",
+      "installCmd": "npx shadcn@latest add @react-bits/MicroSlats-TS-TW"
+    },
+    {
+      "name": "MoltenMetal",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "molten-metal",
+      "docsUrl": "https://reactbits.dev/backgrounds/molten-metal",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/MoltenMetal",
+      "installCmd": "npx shadcn@latest add @react-bits/MoltenMetal-TS-TW"
+    },
+    {
+      "name": "NeonGlyphs",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "neon-glyphs",
+      "docsUrl": "https://reactbits.dev/backgrounds/neon-glyphs",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/NeonGlyphs",
+      "installCmd": "npx shadcn@latest add @react-bits/NeonGlyphs-TS-TW"
+    },
+    {
+      "name": "Orb",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "orb",
+      "docsUrl": "https://reactbits.dev/backgrounds/orb",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/Orb",
+      "installCmd": "npx shadcn@latest add @react-bits/Orb-TS-TW"
+    },
+    {
+      "name": "Particles",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "particles",
+      "docsUrl": "https://reactbits.dev/backgrounds/particles",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/Particles",
+      "installCmd": "npx shadcn@latest add @react-bits/Particles-TS-TW"
+    },
+    {
+      "name": "PatternWaves",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "pattern-waves",
+      "docsUrl": "https://reactbits.dev/backgrounds/pattern-waves",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/PatternWaves",
+      "installCmd": "npx shadcn@latest add @react-bits/PatternWaves-TS-TW"
+    },
+    {
+      "name": "PixelBlast",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "pixel-blast",
+      "docsUrl": "https://reactbits.dev/backgrounds/pixel-blast",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/PixelBlast",
+      "installCmd": "npx shadcn@latest add @react-bits/PixelBlast-TS-TW"
+    },
+    {
+      "name": "PixelSnow",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "pixel-snow",
+      "docsUrl": "https://reactbits.dev/backgrounds/pixel-snow",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/PixelSnow",
+      "installCmd": "npx shadcn@latest add @react-bits/PixelSnow-TS-TW"
+    },
+    {
+      "name": "Plasma",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "plasma",
+      "docsUrl": "https://reactbits.dev/backgrounds/plasma",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/Plasma",
+      "installCmd": "npx shadcn@latest add @react-bits/Plasma-TS-TW"
+    },
+    {
+      "name": "PlasmaWave",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "plasma-wave",
+      "docsUrl": "https://reactbits.dev/backgrounds/plasma-wave",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/PlasmaWave",
+      "installCmd": "npx shadcn@latest add @react-bits/PlasmaWave-TS-TW"
+    },
+    {
+      "name": "Prism",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "prism",
+      "docsUrl": "https://reactbits.dev/backgrounds/prism",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/Prism",
+      "installCmd": "npx shadcn@latest add @react-bits/Prism-TS-TW"
+    },
+    {
+      "name": "PrismaticBurst",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "prismatic-burst",
+      "docsUrl": "https://reactbits.dev/backgrounds/prismatic-burst",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/PrismaticBurst",
+      "installCmd": "npx shadcn@latest add @react-bits/PrismaticBurst-TS-TW"
+    },
+    {
+      "name": "Radar",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "radar",
+      "docsUrl": "https://reactbits.dev/backgrounds/radar",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/Radar",
+      "installCmd": "npx shadcn@latest add @react-bits/Radar-TS-TW"
+    },
+    {
+      "name": "RippleGrid",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "ripple-grid",
+      "docsUrl": "https://reactbits.dev/backgrounds/ripple-grid",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/RippleGrid",
+      "installCmd": "npx shadcn@latest add @react-bits/RippleGrid-TS-TW"
+    },
+    {
+      "name": "Scanner",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "scanner",
+      "docsUrl": "https://reactbits.dev/backgrounds/scanner",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/Scanner",
+      "installCmd": "npx shadcn@latest add @react-bits/Scanner-TS-TW"
+    },
+    {
+      "name": "ShapeGrid",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "shape-grid",
+      "docsUrl": "https://reactbits.dev/backgrounds/shape-grid",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/ShapeGrid",
+      "installCmd": "npx shadcn@latest add @react-bits/ShapeGrid-TS-TW"
+    },
+    {
+      "name": "ShapeWaves",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "shape-waves",
+      "docsUrl": "https://reactbits.dev/backgrounds/shape-waves",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/ShapeWaves",
+      "installCmd": "npx shadcn@latest add @react-bits/ShapeWaves-TS-TW"
+    },
+    {
+      "name": "SideRays",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "side-rays",
+      "docsUrl": "https://reactbits.dev/backgrounds/side-rays",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/SideRays",
+      "installCmd": "npx shadcn@latest add @react-bits/SideRays-TS-TW"
+    },
+    {
+      "name": "Silk",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "silk",
+      "docsUrl": "https://reactbits.dev/backgrounds/silk",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/Silk",
+      "installCmd": "npx shadcn@latest add @react-bits/Silk-TS-TW"
+    },
+    {
+      "name": "SlicedWaves",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "sliced-waves",
+      "docsUrl": "https://reactbits.dev/backgrounds/sliced-waves",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/SlicedWaves",
+      "installCmd": "npx shadcn@latest add @react-bits/SlicedWaves-TS-TW"
+    },
+    {
+      "name": "SoftAurora",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "soft-aurora",
+      "docsUrl": "https://reactbits.dev/backgrounds/soft-aurora",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/SoftAurora",
+      "installCmd": "npx shadcn@latest add @react-bits/SoftAurora-TS-TW"
+    },
+    {
+      "name": "Threads",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "threads",
+      "docsUrl": "https://reactbits.dev/backgrounds/threads",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/Threads",
+      "installCmd": "npx shadcn@latest add @react-bits/Threads-TS-TW"
+    },
+    {
+      "name": "Topography",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "topography",
+      "docsUrl": "https://reactbits.dev/backgrounds/topography",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/Topography",
+      "installCmd": "npx shadcn@latest add @react-bits/Topography-TS-TW"
+    },
+    {
+      "name": "Waves",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "waves",
+      "docsUrl": "https://reactbits.dev/backgrounds/waves",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/Waves",
+      "installCmd": "npx shadcn@latest add @react-bits/Waves-TS-TW"
+    },
+    {
+      "name": "WebThreads",
+      "category": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "slug": "web-threads",
+      "docsUrl": "https://reactbits.dev/backgrounds/web-threads",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Backgrounds/WebThreads",
+      "installCmd": "npx shadcn@latest add @react-bits/WebThreads-TS-TW"
+    },
+    {
+      "name": "AccordionGallery",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "accordion-gallery",
+      "docsUrl": "https://reactbits.dev/components/accordion-gallery",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/AccordionGallery",
+      "installCmd": "npx shadcn@latest add @react-bits/AccordionGallery-TS-TW"
+    },
+    {
+      "name": "AnimatedList",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "animated-list",
+      "docsUrl": "https://reactbits.dev/components/animated-list",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/AnimatedList",
+      "installCmd": "npx shadcn@latest add @react-bits/AnimatedList-TS-TW"
+    },
+    {
+      "name": "BorderGlow",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "border-glow",
+      "docsUrl": "https://reactbits.dev/components/border-glow",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/BorderGlow",
+      "installCmd": "npx shadcn@latest add @react-bits/BorderGlow-TS-TW"
+    },
+    {
+      "name": "BounceCards",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "bounce-cards",
+      "docsUrl": "https://reactbits.dev/components/bounce-cards",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/BounceCards",
+      "installCmd": "npx shadcn@latest add @react-bits/BounceCards-TS-TW"
+    },
+    {
+      "name": "BubbleMenu",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "bubble-menu",
+      "docsUrl": "https://reactbits.dev/components/bubble-menu",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/BubbleMenu",
+      "installCmd": "npx shadcn@latest add @react-bits/BubbleMenu-TS-TW"
+    },
+    {
+      "name": "CardNav",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "card-nav",
+      "docsUrl": "https://reactbits.dev/components/card-nav",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/CardNav",
+      "installCmd": "npx shadcn@latest add @react-bits/CardNav-TS-TW"
+    },
+    {
+      "name": "CardSwap",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "card-swap",
+      "docsUrl": "https://reactbits.dev/components/card-swap",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/CardSwap",
+      "installCmd": "npx shadcn@latest add @react-bits/CardSwap-TS-TW"
+    },
+    {
+      "name": "Carousel",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "carousel",
+      "docsUrl": "https://reactbits.dev/components/carousel",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/Carousel",
+      "installCmd": "npx shadcn@latest add @react-bits/Carousel-TS-TW"
+    },
+    {
+      "name": "ChromaGrid",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "chroma-grid",
+      "docsUrl": "https://reactbits.dev/components/chroma-grid",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/ChromaGrid",
+      "installCmd": "npx shadcn@latest add @react-bits/ChromaGrid-TS-TW"
+    },
+    {
+      "name": "CircularCarousel",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "circular-carousel",
+      "docsUrl": "https://reactbits.dev/components/circular-carousel",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/CircularCarousel",
+      "installCmd": "npx shadcn@latest add @react-bits/CircularCarousel-TS-TW"
+    },
+    {
+      "name": "CircularGallery",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "circular-gallery",
+      "docsUrl": "https://reactbits.dev/components/circular-gallery",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/CircularGallery",
+      "installCmd": "npx shadcn@latest add @react-bits/CircularGallery-TS-TW"
+    },
+    {
+      "name": "Counter",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "counter",
+      "docsUrl": "https://reactbits.dev/components/counter",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/Counter",
+      "installCmd": "npx shadcn@latest add @react-bits/Counter-TS-TW"
+    },
+    {
+      "name": "CurvedInput",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "curved-input",
+      "docsUrl": "https://reactbits.dev/components/curved-input",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/CurvedInput",
+      "installCmd": "npx shadcn@latest add @react-bits/CurvedInput-TS-TW"
+    },
+    {
+      "name": "DecayCard",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "decay-card",
+      "docsUrl": "https://reactbits.dev/components/decay-card",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/DecayCard",
+      "installCmd": "npx shadcn@latest add @react-bits/DecayCard-TS-TW"
+    },
+    {
+      "name": "DepthCarousel",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "depth-carousel",
+      "docsUrl": "https://reactbits.dev/components/depth-carousel",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/DepthCarousel",
+      "installCmd": "npx shadcn@latest add @react-bits/DepthCarousel-TS-TW"
+    },
+    {
+      "name": "Dock",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "dock",
+      "docsUrl": "https://reactbits.dev/components/dock",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/Dock",
+      "installCmd": "npx shadcn@latest add @react-bits/Dock-TS-TW"
+    },
+    {
+      "name": "DomeGallery",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "dome-gallery",
+      "docsUrl": "https://reactbits.dev/components/dome-gallery",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/DomeGallery",
+      "installCmd": "npx shadcn@latest add @react-bits/DomeGallery-TS-TW"
+    },
+    {
+      "name": "DriftWall",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "drift-wall",
+      "docsUrl": "https://reactbits.dev/components/drift-wall",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/DriftWall",
+      "installCmd": "npx shadcn@latest add @react-bits/DriftWall-TS-TW"
+    },
+    {
+      "name": "ElasticSlider",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "elastic-slider",
+      "docsUrl": "https://reactbits.dev/components/elastic-slider",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/ElasticSlider",
+      "installCmd": "npx shadcn@latest add @react-bits/ElasticSlider-TS-TW"
+    },
+    {
+      "name": "FlexCarousel",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "flex-carousel",
+      "docsUrl": "https://reactbits.dev/components/flex-carousel",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/FlexCarousel",
+      "installCmd": "npx shadcn@latest add @react-bits/FlexCarousel-TS-TW"
+    },
+    {
+      "name": "FlowingMenu",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "flowing-menu",
+      "docsUrl": "https://reactbits.dev/components/flowing-menu",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/FlowingMenu",
+      "installCmd": "npx shadcn@latest add @react-bits/FlowingMenu-TS-TW"
+    },
+    {
+      "name": "FluidGlass",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "fluid-glass",
+      "docsUrl": "https://reactbits.dev/components/fluid-glass",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/FluidGlass",
+      "installCmd": "npx shadcn@latest add @react-bits/FluidGlass-TS-TW"
+    },
+    {
+      "name": "FlyingPosters",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "flying-posters",
+      "docsUrl": "https://reactbits.dev/components/flying-posters",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/FlyingPosters",
+      "installCmd": "npx shadcn@latest add @react-bits/FlyingPosters-TS-TW"
+    },
+    {
+      "name": "Folder",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "folder",
+      "docsUrl": "https://reactbits.dev/components/folder",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/Folder",
+      "installCmd": "npx shadcn@latest add @react-bits/Folder-TS-TW"
+    },
+    {
+      "name": "GlassIcons",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "glass-icons",
+      "docsUrl": "https://reactbits.dev/components/glass-icons",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/GlassIcons",
+      "installCmd": "npx shadcn@latest add @react-bits/GlassIcons-TS-TW"
+    },
+    {
+      "name": "GlassSurface",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "glass-surface",
+      "docsUrl": "https://reactbits.dev/components/glass-surface",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/GlassSurface",
+      "installCmd": "npx shadcn@latest add @react-bits/GlassSurface-TS-TW"
+    },
+    {
+      "name": "GooeyNav",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "gooey-nav",
+      "docsUrl": "https://reactbits.dev/components/gooey-nav",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/GooeyNav",
+      "installCmd": "npx shadcn@latest add @react-bits/GooeyNav-TS-TW"
+    },
+    {
+      "name": "HoloCard",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "holo-card",
+      "docsUrl": "https://reactbits.dev/components/holo-card",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/HoloCard",
+      "installCmd": "npx shadcn@latest add @react-bits/HoloCard-TS-TW"
+    },
+    {
+      "name": "InfiniteMenu",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "infinite-menu",
+      "docsUrl": "https://reactbits.dev/components/infinite-menu",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/InfiniteMenu",
+      "installCmd": "npx shadcn@latest add @react-bits/InfiniteMenu-TS-TW"
+    },
+    {
+      "name": "InfiniteSpiral",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "infinite-spiral",
+      "docsUrl": "https://reactbits.dev/components/infinite-spiral",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/InfiniteSpiral",
+      "installCmd": "npx shadcn@latest add @react-bits/InfiniteSpiral-TS-TW"
+    },
+    {
+      "name": "Lanyard",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "lanyard",
+      "docsUrl": "https://reactbits.dev/components/lanyard",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/Lanyard",
+      "installCmd": "npx shadcn@latest add @react-bits/Lanyard-TS-TW"
+    },
+    {
+      "name": "LineSidebar",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "line-sidebar",
+      "docsUrl": "https://reactbits.dev/components/line-sidebar",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/LineSidebar",
+      "installCmd": "npx shadcn@latest add @react-bits/LineSidebar-TS-TW"
+    },
+    {
+      "name": "MagicBento",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "magic-bento",
+      "docsUrl": "https://reactbits.dev/components/magic-bento",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/MagicBento",
+      "installCmd": "npx shadcn@latest add @react-bits/MagicBento-TS-TW"
+    },
+    {
+      "name": "Masonry",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "masonry",
+      "docsUrl": "https://reactbits.dev/components/masonry",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/Masonry",
+      "installCmd": "npx shadcn@latest add @react-bits/Masonry-TS-TW"
+    },
+    {
+      "name": "ModelViewer",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "model-viewer",
+      "docsUrl": "https://reactbits.dev/components/model-viewer",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/ModelViewer",
+      "installCmd": "npx shadcn@latest add @react-bits/ModelViewer-TS-TW"
+    },
+    {
+      "name": "MorphSlider",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "morph-slider",
+      "docsUrl": "https://reactbits.dev/components/morph-slider",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/MorphSlider",
+      "installCmd": "npx shadcn@latest add @react-bits/MorphSlider-TS-TW"
+    },
+    {
+      "name": "OptionWheel",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "option-wheel",
+      "docsUrl": "https://reactbits.dev/components/option-wheel",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/OptionWheel",
+      "installCmd": "npx shadcn@latest add @react-bits/OptionWheel-TS-TW"
+    },
+    {
+      "name": "PillNav",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "pill-nav",
+      "docsUrl": "https://reactbits.dev/components/pill-nav",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/PillNav",
+      "installCmd": "npx shadcn@latest add @react-bits/PillNav-TS-TW"
+    },
+    {
+      "name": "PixelCard",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "pixel-card",
+      "docsUrl": "https://reactbits.dev/components/pixel-card",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/PixelCard",
+      "installCmd": "npx shadcn@latest add @react-bits/PixelCard-TS-TW"
+    },
+    {
+      "name": "ProfileCard",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "profile-card",
+      "docsUrl": "https://reactbits.dev/components/profile-card",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/ProfileCard",
+      "installCmd": "npx shadcn@latest add @react-bits/ProfileCard-TS-TW"
+    },
+    {
+      "name": "ReflectiveCard",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "reflective-card",
+      "docsUrl": "https://reactbits.dev/components/reflective-card",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/ReflectiveCard",
+      "installCmd": "npx shadcn@latest add @react-bits/ReflectiveCard-TS-TW"
+    },
+    {
+      "name": "ScrollStack",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "scroll-stack",
+      "docsUrl": "https://reactbits.dev/components/scroll-stack",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/ScrollStack",
+      "installCmd": "npx shadcn@latest add @react-bits/ScrollStack-TS-TW"
+    },
+    {
+      "name": "SpecularButton",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "specular-button",
+      "docsUrl": "https://reactbits.dev/components/specular-button",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/SpecularButton",
+      "installCmd": "npx shadcn@latest add @react-bits/SpecularButton-TS-TW"
+    },
+    {
+      "name": "SpotlightCard",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "spotlight-card",
+      "docsUrl": "https://reactbits.dev/components/spotlight-card",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/SpotlightCard",
+      "installCmd": "npx shadcn@latest add @react-bits/SpotlightCard-TS-TW"
+    },
+    {
+      "name": "Stack",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "stack",
+      "docsUrl": "https://reactbits.dev/components/stack",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/Stack",
+      "installCmd": "npx shadcn@latest add @react-bits/Stack-TS-TW"
+    },
+    {
+      "name": "StaggeredMenu",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "staggered-menu",
+      "docsUrl": "https://reactbits.dev/components/staggered-menu",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/StaggeredMenu",
+      "installCmd": "npx shadcn@latest add @react-bits/StaggeredMenu-TS-TW"
+    },
+    {
+      "name": "Stepper",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "stepper",
+      "docsUrl": "https://reactbits.dev/components/stepper",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/Stepper",
+      "installCmd": "npx shadcn@latest add @react-bits/Stepper-TS-TW"
+    },
+    {
+      "name": "TiltedCard",
+      "category": "Components",
+      "categorySlug": "components",
+      "slug": "tilted-card",
+      "docsUrl": "https://reactbits.dev/components/tilted-card",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Components/TiltedCard",
+      "installCmd": "npx shadcn@latest add @react-bits/TiltedCard-TS-TW"
+    },
+    {
+      "name": "BellToggle",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "bell-toggle",
+      "docsUrl": "https://reactbits.dev/micro/bell-toggle",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/BellToggle",
+      "installCmd": "npx shadcn@latest add @react-bits/BellToggle-TS-TW"
+    },
+    {
+      "name": "BranchedMenu",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "branched-menu",
+      "docsUrl": "https://reactbits.dev/micro/branched-menu",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/BranchedMenu",
+      "installCmd": "npx shadcn@latest add @react-bits/BranchedMenu-TS-TW"
+    },
+    {
+      "name": "CallChip",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "call-chip",
+      "docsUrl": "https://reactbits.dev/micro/call-chip",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/CallChip",
+      "installCmd": "npx shadcn@latest add @react-bits/CallChip-TS-TW"
+    },
+    {
+      "name": "CodeSlots",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "code-slots",
+      "docsUrl": "https://reactbits.dev/micro/code-slots",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/CodeSlots",
+      "installCmd": "npx shadcn@latest add @react-bits/CodeSlots-TS-TW"
+    },
+    {
+      "name": "CometDial",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "comet-dial",
+      "docsUrl": "https://reactbits.dev/micro/comet-dial",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/CometDial",
+      "installCmd": "npx shadcn@latest add @react-bits/CometDial-TS-TW"
+    },
+    {
+      "name": "DodgeField",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "dodge-field",
+      "docsUrl": "https://reactbits.dev/micro/dodge-field",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/DodgeField",
+      "installCmd": "npx shadcn@latest add @react-bits/DodgeField-TS-TW"
+    },
+    {
+      "name": "FlipCard",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "flip-card",
+      "docsUrl": "https://reactbits.dev/micro/flip-card",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/FlipCard",
+      "installCmd": "npx shadcn@latest add @react-bits/FlipCard-TS-TW"
+    },
+    {
+      "name": "FlyingButton",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "flying-button",
+      "docsUrl": "https://reactbits.dev/micro/flying-button",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/FlyingButton",
+      "installCmd": "npx shadcn@latest add @react-bits/FlyingButton-TS-TW"
+    },
+    {
+      "name": "FolderFloat",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "folder-float",
+      "docsUrl": "https://reactbits.dev/micro/folder-float",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/FolderFloat",
+      "installCmd": "npx shadcn@latest add @react-bits/FolderFloat-TS-TW"
+    },
+    {
+      "name": "FuseButton",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "fuse-button",
+      "docsUrl": "https://reactbits.dev/micro/fuse-button",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/FuseButton",
+      "installCmd": "npx shadcn@latest add @react-bits/FuseButton-TS-TW"
+    },
+    {
+      "name": "GlideSelect",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "glide-select",
+      "docsUrl": "https://reactbits.dev/micro/glide-select",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/GlideSelect",
+      "installCmd": "npx shadcn@latest add @react-bits/GlideSelect-TS-TW"
+    },
+    {
+      "name": "HoldButton",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "hold-button",
+      "docsUrl": "https://reactbits.dev/micro/hold-button",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/HoldButton",
+      "installCmd": "npx shadcn@latest add @react-bits/HoldButton-TS-TW"
+    },
+    {
+      "name": "JellyRadio",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "jelly-radio",
+      "docsUrl": "https://reactbits.dev/micro/jelly-radio",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/JellyRadio",
+      "installCmd": "npx shadcn@latest add @react-bits/JellyRadio-TS-TW"
+    },
+    {
+      "name": "LatticeLoader",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "lattice-loader",
+      "docsUrl": "https://reactbits.dev/micro/lattice-loader",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/LatticeLoader",
+      "installCmd": "npx shadcn@latest add @react-bits/LatticeLoader-TS-TW"
+    },
+    {
+      "name": "PaperCrumple",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "paper-crumple",
+      "docsUrl": "https://reactbits.dev/micro/paper-crumple",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/PaperCrumple",
+      "installCmd": "npx shadcn@latest add @react-bits/PaperCrumple-TS-TW"
+    },
+    {
+      "name": "PeekRating",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "peek-rating",
+      "docsUrl": "https://reactbits.dev/micro/peek-rating",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/PeekRating",
+      "installCmd": "npx shadcn@latest add @react-bits/PeekRating-TS-TW"
+    },
+    {
+      "name": "PromptBar",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "prompt-bar",
+      "docsUrl": "https://reactbits.dev/micro/prompt-bar",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/PromptBar",
+      "installCmd": "npx shadcn@latest add @react-bits/PromptBar-TS-TW"
+    },
+    {
+      "name": "PulseHeart",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "pulse-heart",
+      "docsUrl": "https://reactbits.dev/micro/pulse-heart",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/PulseHeart",
+      "installCmd": "npx shadcn@latest add @react-bits/PulseHeart-TS-TW"
+    },
+    {
+      "name": "RefineFrame",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "refine-frame",
+      "docsUrl": "https://reactbits.dev/micro/refine-frame",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/RefineFrame",
+      "installCmd": "npx shadcn@latest add @react-bits/RefineFrame-TS-TW"
+    },
+    {
+      "name": "RubberSegment",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "rubber-segment",
+      "docsUrl": "https://reactbits.dev/micro/rubber-segment",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/RubberSegment",
+      "installCmd": "npx shadcn@latest add @react-bits/RubberSegment-TS-TW"
+    },
+    {
+      "name": "ScrubField",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "scrub-field",
+      "docsUrl": "https://reactbits.dev/micro/scrub-field",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/ScrubField",
+      "installCmd": "npx shadcn@latest add @react-bits/ScrubField-TS-TW"
+    },
+    {
+      "name": "Shredder",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "shredder",
+      "docsUrl": "https://reactbits.dev/micro/shredder",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/Shredder",
+      "installCmd": "npx shadcn@latest add @react-bits/Shredder-TS-TW"
+    },
+    {
+      "name": "SlideCommit",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "slide-commit",
+      "docsUrl": "https://reactbits.dev/micro/slide-commit",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/SlideCommit",
+      "installCmd": "npx shadcn@latest add @react-bits/SlideCommit-TS-TW"
+    },
+    {
+      "name": "SlingButton",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "sling-button",
+      "docsUrl": "https://reactbits.dev/micro/sling-button",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/SlingButton",
+      "installCmd": "npx shadcn@latest add @react-bits/SlingButton-TS-TW"
+    },
+    {
+      "name": "SloshGauge",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "slosh-gauge",
+      "docsUrl": "https://reactbits.dev/micro/slosh-gauge",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/SloshGauge",
+      "installCmd": "npx shadcn@latest add @react-bits/SloshGauge-TS-TW"
+    },
+    {
+      "name": "SpringCheck",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "spring-check",
+      "docsUrl": "https://reactbits.dev/micro/spring-check",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/SpringCheck",
+      "installCmd": "npx shadcn@latest add @react-bits/SpringCheck-TS-TW"
+    },
+    {
+      "name": "SquishSwitch",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "squish-switch",
+      "docsUrl": "https://reactbits.dev/micro/squish-switch",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/SquishSwitch",
+      "installCmd": "npx shadcn@latest add @react-bits/SquishSwitch-TS-TW"
+    },
+    {
+      "name": "StatusMark",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "status-mark",
+      "docsUrl": "https://reactbits.dev/micro/status-mark",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/StatusMark",
+      "installCmd": "npx shadcn@latest add @react-bits/StatusMark-TS-TW"
+    },
+    {
+      "name": "SwipeRow",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "swipe-row",
+      "docsUrl": "https://reactbits.dev/micro/swipe-row",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/SwipeRow",
+      "installCmd": "npx shadcn@latest add @react-bits/SwipeRow-TS-TW"
+    },
+    {
+      "name": "SwipeToast",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "swipe-toast",
+      "docsUrl": "https://reactbits.dev/micro/swipe-toast",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/SwipeToast",
+      "installCmd": "npx shadcn@latest add @react-bits/SwipeToast-TS-TW"
+    },
+    {
+      "name": "TearTicket",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "tear-ticket",
+      "docsUrl": "https://reactbits.dev/micro/tear-ticket",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/TearTicket",
+      "installCmd": "npx shadcn@latest add @react-bits/TearTicket-TS-TW"
+    },
+    {
+      "name": "ThoughtLine",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "thought-line",
+      "docsUrl": "https://reactbits.dev/micro/thought-line",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/ThoughtLine",
+      "installCmd": "npx shadcn@latest add @react-bits/ThoughtLine-TS-TW"
+    },
+    {
+      "name": "VoicePill",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "voice-pill",
+      "docsUrl": "https://reactbits.dev/micro/voice-pill",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/VoicePill",
+      "installCmd": "npx shadcn@latest add @react-bits/VoicePill-TS-TW"
+    },
+    {
+      "name": "WakeSlider",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "wake-slider",
+      "docsUrl": "https://reactbits.dev/micro/wake-slider",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/WakeSlider",
+      "installCmd": "npx shadcn@latest add @react-bits/WakeSlider-TS-TW"
+    },
+    {
+      "name": "WarmTooltip",
+      "category": "Micro",
+      "categorySlug": "micro",
+      "slug": "warm-tooltip",
+      "docsUrl": "https://reactbits.dev/micro/warm-tooltip",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/Micro/WarmTooltip",
+      "installCmd": "npx shadcn@latest add @react-bits/WarmTooltip-TS-TW"
+    },
+    {
+      "name": "ASCIIText",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "ascii-text",
+      "docsUrl": "https://reactbits.dev/text-animations/ascii-text",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/ASCIIText",
+      "installCmd": "npx shadcn@latest add @react-bits/ASCIIText-TS-TW"
+    },
+    {
+      "name": "BlurText",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "blur-text",
+      "docsUrl": "https://reactbits.dev/text-animations/blur-text",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/BlurText",
+      "installCmd": "npx shadcn@latest add @react-bits/BlurText-TS-TW"
+    },
+    {
+      "name": "CircularText",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "circular-text",
+      "docsUrl": "https://reactbits.dev/text-animations/circular-text",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/CircularText",
+      "installCmd": "npx shadcn@latest add @react-bits/CircularText-TS-TW"
+    },
+    {
+      "name": "CountUp",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "count-up",
+      "docsUrl": "https://reactbits.dev/text-animations/count-up",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/CountUp",
+      "installCmd": "npx shadcn@latest add @react-bits/CountUp-TS-TW"
+    },
+    {
+      "name": "CurvedLoop",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "curved-loop",
+      "docsUrl": "https://reactbits.dev/text-animations/curved-loop",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/CurvedLoop",
+      "installCmd": "npx shadcn@latest add @react-bits/CurvedLoop-TS-TW"
+    },
+    {
+      "name": "DecryptedText",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "decrypted-text",
+      "docsUrl": "https://reactbits.dev/text-animations/decrypted-text",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/DecryptedText",
+      "installCmd": "npx shadcn@latest add @react-bits/DecryptedText-TS-TW"
+    },
+    {
+      "name": "DepthText",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "depth-text",
+      "docsUrl": "https://reactbits.dev/text-animations/depth-text",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/DepthText",
+      "installCmd": "npx shadcn@latest add @react-bits/DepthText-TS-TW"
+    },
+    {
+      "name": "EchoText",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "echo-text",
+      "docsUrl": "https://reactbits.dev/text-animations/echo-text",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/EchoText",
+      "installCmd": "npx shadcn@latest add @react-bits/EchoText-TS-TW"
+    },
+    {
+      "name": "FallingText",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "falling-text",
+      "docsUrl": "https://reactbits.dev/text-animations/falling-text",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/FallingText",
+      "installCmd": "npx shadcn@latest add @react-bits/FallingText-TS-TW"
+    },
+    {
+      "name": "FoldText",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "fold-text",
+      "docsUrl": "https://reactbits.dev/text-animations/fold-text",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/FoldText",
+      "installCmd": "npx shadcn@latest add @react-bits/FoldText-TS-TW"
+    },
+    {
+      "name": "FuzzyText",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "fuzzy-text",
+      "docsUrl": "https://reactbits.dev/text-animations/fuzzy-text",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/FuzzyText",
+      "installCmd": "npx shadcn@latest add @react-bits/FuzzyText-TS-TW"
+    },
+    {
+      "name": "GlitchText",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "glitch-text",
+      "docsUrl": "https://reactbits.dev/text-animations/glitch-text",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/GlitchText",
+      "installCmd": "npx shadcn@latest add @react-bits/GlitchText-TS-TW"
+    },
+    {
+      "name": "GradientText",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "gradient-text",
+      "docsUrl": "https://reactbits.dev/text-animations/gradient-text",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/GradientText",
+      "installCmd": "npx shadcn@latest add @react-bits/GradientText-TS-TW"
+    },
+    {
+      "name": "MaskedHeading",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "masked-heading",
+      "docsUrl": "https://reactbits.dev/text-animations/masked-heading",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/MaskedHeading",
+      "installCmd": "npx shadcn@latest add @react-bits/MaskedHeading-TS-TW"
+    },
+    {
+      "name": "ParticleText",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "particle-text",
+      "docsUrl": "https://reactbits.dev/text-animations/particle-text",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/ParticleText",
+      "installCmd": "npx shadcn@latest add @react-bits/ParticleText-TS-TW"
+    },
+    {
+      "name": "RotatingText",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "rotating-text",
+      "docsUrl": "https://reactbits.dev/text-animations/rotating-text",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/RotatingText",
+      "installCmd": "npx shadcn@latest add @react-bits/RotatingText-TS-TW"
+    },
+    {
+      "name": "ScrambledText",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "scrambled-text",
+      "docsUrl": "https://reactbits.dev/text-animations/scrambled-text",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/ScrambledText",
+      "installCmd": "npx shadcn@latest add @react-bits/ScrambledText-TS-TW"
+    },
+    {
+      "name": "ScrollFloat",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "scroll-float",
+      "docsUrl": "https://reactbits.dev/text-animations/scroll-float",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/ScrollFloat",
+      "installCmd": "npx shadcn@latest add @react-bits/ScrollFloat-TS-TW"
+    },
+    {
+      "name": "ScrollReveal",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "scroll-reveal",
+      "docsUrl": "https://reactbits.dev/text-animations/scroll-reveal",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/ScrollReveal",
+      "installCmd": "npx shadcn@latest add @react-bits/ScrollReveal-TS-TW"
+    },
+    {
+      "name": "ScrollVelocity",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "scroll-velocity",
+      "docsUrl": "https://reactbits.dev/text-animations/scroll-velocity",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/ScrollVelocity",
+      "installCmd": "npx shadcn@latest add @react-bits/ScrollVelocity-TS-TW"
+    },
+    {
+      "name": "ShinyText",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "shiny-text",
+      "docsUrl": "https://reactbits.dev/text-animations/shiny-text",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/ShinyText",
+      "installCmd": "npx shadcn@latest add @react-bits/ShinyText-TS-TW"
+    },
+    {
+      "name": "Shuffle",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "shuffle",
+      "docsUrl": "https://reactbits.dev/text-animations/shuffle",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/Shuffle",
+      "installCmd": "npx shadcn@latest add @react-bits/Shuffle-TS-TW"
+    },
+    {
+      "name": "SplitFlapText",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "split-flap-text",
+      "docsUrl": "https://reactbits.dev/text-animations/split-flap-text",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/SplitFlapText",
+      "installCmd": "npx shadcn@latest add @react-bits/SplitFlapText-TS-TW"
+    },
+    {
+      "name": "SplitText",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "split-text",
+      "docsUrl": "https://reactbits.dev/text-animations/split-text",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/SplitText",
+      "installCmd": "npx shadcn@latest add @react-bits/SplitText-TS-TW"
+    },
+    {
+      "name": "StrokeText",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "stroke-text",
+      "docsUrl": "https://reactbits.dev/text-animations/stroke-text",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/StrokeText",
+      "installCmd": "npx shadcn@latest add @react-bits/StrokeText-TS-TW"
+    },
+    {
+      "name": "TechText",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "tech-text",
+      "docsUrl": "https://reactbits.dev/text-animations/tech-text",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/TechText",
+      "installCmd": "npx shadcn@latest add @react-bits/TechText-TS-TW"
+    },
+    {
+      "name": "TextCursor",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "text-cursor",
+      "docsUrl": "https://reactbits.dev/text-animations/text-cursor",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/TextCursor",
+      "installCmd": "npx shadcn@latest add @react-bits/TextCursor-TS-TW"
+    },
+    {
+      "name": "TextLoop",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "text-loop",
+      "docsUrl": "https://reactbits.dev/text-animations/text-loop",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/TextLoop",
+      "installCmd": "npx shadcn@latest add @react-bits/TextLoop-TS-TW"
+    },
+    {
+      "name": "TextPressure",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "text-pressure",
+      "docsUrl": "https://reactbits.dev/text-animations/text-pressure",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/TextPressure",
+      "installCmd": "npx shadcn@latest add @react-bits/TextPressure-TS-TW"
+    },
+    {
+      "name": "TextType",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "text-type",
+      "docsUrl": "https://reactbits.dev/text-animations/text-type",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/TextType",
+      "installCmd": "npx shadcn@latest add @react-bits/TextType-TS-TW"
+    },
+    {
+      "name": "TrueFocus",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "true-focus",
+      "docsUrl": "https://reactbits.dev/text-animations/true-focus",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/TrueFocus",
+      "installCmd": "npx shadcn@latest add @react-bits/TrueFocus-TS-TW"
+    },
+    {
+      "name": "VariableProximity",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "variable-proximity",
+      "docsUrl": "https://reactbits.dev/text-animations/variable-proximity",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/VariableProximity",
+      "installCmd": "npx shadcn@latest add @react-bits/VariableProximity-TS-TW"
+    },
+    {
+      "name": "WarpText",
+      "category": "TextAnimations",
+      "categorySlug": "text-animations",
+      "slug": "warp-text",
+      "docsUrl": "https://reactbits.dev/text-animations/warp-text",
+      "sourceUrl": "https://github.com/DavidHDev/react-bits/tree/main/src/ts-tailwind/TextAnimations/WarpText",
+      "installCmd": "npx shadcn@latest add @react-bits/WarpText-TS-TW"
+    }
+  ]
+}

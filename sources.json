@@ -325,6 +325,11 @@
       "repo": "https://github.com/xinntao/Real-ESRGAN.git",
       "branch": "master",
       "role": "AI video/image upscaling & restoration"
+    },
+    "react-bits": {
+      "repo": "https://github.com/DavidHDev/react-bits.git",
+      "branch": "main",
+      "role": "Animated React/GSAP/Tailwind text, shader & UI components"
     }
   }
 }

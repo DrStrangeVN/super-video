@@ -98,6 +98,8 @@
     - Source: https://github.com/DrStrangeVN/dnd-skill-library
     - License: MIT
 
-20. **MotionVid Template Catalog (reference blueprints)** (`skills/super-video/companions/motionvid-templates/`)
-    - Source: https://motionvid.ai/templates
-    - Scope: Public template metadata and text motion choreography summaries indexed for inspiration and clean-room code rebuilds in HyperFrames, Muse `code-to-video`, or Remotion (no proprietary video/asset files redistributed).
+20. **Motion Blueprints Reference Catalogs** (`skills/super-video/companions/motion-blueprints/`)
+    - **MotionVid.ai** (`https://motionvid.ai/templates`): Public template choreography summaries indexed for clean-room code rebuilds.
+    - **Jitter** (`https://jitter.video/templates/llms.txt`): Public UI/motion template catalog indexed for pattern reference.
+    - **ReactBits** (`https://github.com/DavidHDev/react-bits`): Open-source React/GSAP/Tailwind animation component index.
+    - **Remotion Templates** (`https://www.remotion.dev/templates`): Official Remotion video starter repository directory.

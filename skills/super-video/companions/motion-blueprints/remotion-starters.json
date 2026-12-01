@@ -1,0 +1,167 @@
+{
+  "source": "https://www.remotion.dev/templates",
+  "updatedAt": "2026-12-01T09:07:32.821Z",
+  "totalCount": 20,
+  "templates": [
+    {
+      "slug": "audiogram",
+      "title": "Audiogram",
+      "description": "Text and waveform visualization for podcasts",
+      "url": "https://www.remotion.dev/templates/audiogram",
+      "github": "https://github.com/remotion-dev/template-audiogram",
+      "command": "npx create-video@latest --audiogram"
+    },
+    {
+      "slug": "blank",
+      "title": "Blank",
+      "description": "Nothing except an empty canvas",
+      "url": "https://www.remotion.dev/templates/blank",
+      "github": "https://github.com/remotion-dev/template-empty",
+      "command": "npx create-video@latest --blank"
+    },
+    {
+      "slug": "code-hike",
+      "title": "Code Hike",
+      "description": "Beautiful code animations",
+      "url": "https://www.remotion.dev/templates/code-hike",
+      "github": "https://github.com/remotion-dev/template-code-hike",
+      "command": "npx create-video@latest --code-hike"
+    },
+    {
+      "slug": "electron",
+      "title": "Electron",
+      "description": "Render Remotion videos from a desktop app",
+      "url": "https://www.remotion.dev/templates/electron",
+      "github": "https://github.com/remotion-dev/template-electron",
+      "command": "npx create-video@latest --electron"
+    },
+    {
+      "slug": "element-library",
+      "title": "Element Library",
+      "description": "Build and publish your own Remotion Element library",
+      "url": "https://www.remotion.dev/templates/element-library",
+      "github": "https://github.com/remotion-dev/template-element-library",
+      "command": "npx create-video@latest --element-library"
+    },
+    {
+      "slug": "hello-world",
+      "title": "Hello World",
+      "description": "A playground with a simple animation",
+      "url": "https://www.remotion.dev/templates/hello-world",
+      "github": "https://github.com/remotion-dev/template-helloworld",
+      "command": "npx create-video@latest --hello-world"
+    },
+    {
+      "slug": "music-visualization",
+      "title": "Music Visualization",
+      "description": "Text and waveform visualization for podcasts",
+      "url": "https://www.remotion.dev/templates/music-visualization",
+      "github": "https://github.com/remotion-dev/template-music-visualization",
+      "command": "npx create-video@latest --music-visualization"
+    },
+    {
+      "slug": "next",
+      "title": "Next.js",
+      "description": "SaaS template for video generation apps",
+      "url": "https://www.remotion.dev/templates/next",
+      "github": "https://github.com/remotion-dev/template-next-app-dir-tailwind",
+      "command": "npx create-video@latest --next"
+    },
+    {
+      "slug": "overlay",
+      "title": "Overlay",
+      "description": "Overlays for video editing software",
+      "url": "https://www.remotion.dev/templates/overlay",
+      "github": "https://github.com/remotion-dev/template-overlay",
+      "command": "npx create-video@latest --overlay"
+    },
+    {
+      "slug": "prompt-to-motion-graphics",
+      "title": "Prompt to Motion Graphics SaaS Starter Kit",
+      "description": "SaaS template for AI-powered animation generation",
+      "url": "https://www.remotion.dev/templates/prompt-to-motion-graphics",
+      "github": "https://github.com/remotion-dev/template-prompt-to-motion-graphics-saas",
+      "command": "npx create-video@latest --prompt-to-motion-graphics"
+    },
+    {
+      "slug": "prompt-to-video",
+      "title": "Prompt to Video",
+      "description": "Create a story with images and voiceover from a prompt",
+      "url": "https://www.remotion.dev/templates/prompt-to-video",
+      "github": "https://github.com/remotion-dev/template-prompt-to-video",
+      "command": "npx create-video@latest --prompt-to-video"
+    },
+    {
+      "slug": "react-router",
+      "title": "React Router",
+      "description": "SaaS template for video generation apps",
+      "url": "https://www.remotion.dev/templates/react-router",
+      "github": "https://github.com/remotion-dev/template-react-router",
+      "command": "npx create-video@latest --react-router"
+    },
+    {
+      "slug": "recorder",
+      "title": "Recorder",
+      "description": "A video production tool built entirely in JavaScript",
+      "url": "https://www.remotion.dev/templates/recorder",
+      "github": "https://github.com/remotion-dev/recorder",
+      "command": "npx create-video@latest --recorder"
+    },
+    {
+      "slug": "render-server",
+      "title": "Render Server",
+      "description": "An Express.js server for rendering videos with Remotion",
+      "url": "https://www.remotion.dev/templates/render-server",
+      "github": "https://github.com/remotion-dev/template-render-server",
+      "command": "npx create-video@latest --render-server"
+    },
+    {
+      "slug": "skia",
+      "title": "Skia",
+      "description": "React Native Skia starter",
+      "url": "https://www.remotion.dev/templates/skia",
+      "github": "https://github.com/remotion-dev/template-skia",
+      "command": "npx create-video@latest --skia"
+    },
+    {
+      "slug": "stargazer",
+      "title": "Stargazer",
+      "description": "Celebrate your repo stars with a video",
+      "url": "https://www.remotion.dev/templates/stargazer",
+      "github": "https://github.com/remotion-dev/remotion",
+      "command": "npx create-video@latest --stargazer"
+    },
+    {
+      "slug": "still",
+      "title": "Still images",
+      "description": "Dynamic PNG/JPEG template with built-in server",
+      "url": "https://www.remotion.dev/templates/still",
+      "github": "https://github.com/remotion-dev/template-still",
+      "command": "npx create-video@latest --still"
+    },
+    {
+      "slug": "three",
+      "title": "React Three Fiber",
+      "description": "Remotion + React Three Fiber Starter Template",
+      "url": "https://www.remotion.dev/templates/three",
+      "github": "https://github.com/remotion-dev/template-three",
+      "command": "npx create-video@latest --three"
+    },
+    {
+      "slug": "tiktok",
+      "title": "TikTok",
+      "description": "Generate animated word-by-word captions",
+      "url": "https://www.remotion.dev/templates/tiktok",
+      "github": "https://github.com/remotion-dev/template-tiktok",
+      "command": "npx create-video@latest --tiktok"
+    },
+    {
+      "slug": "vercel",
+      "title": "Next.js (Vercel Sandbox)",
+      "description": "Render videos on-demand using Vercel Sandbox",
+      "url": "https://www.remotion.dev/templates/vercel",
+      "github": "https://github.com/remotion-dev/template-vercel",
+      "command": "npx create-video@latest --vercel"
+    }
+  ]
+}

@@ -19,7 +19,7 @@ super-video/
 │   │   ├── capcut-jianying/SKILL.md    # pyJianYingDraft & pyCapCut draft export
 │   │   ├── manim-motion-canvas/SKILL.md# ManimCommunity / 3b1b / Motion Canvas guide
 │   │   ├── whisper-esrgan-colab/SKILL.md # Faster-Whisper + Real-ESRGAN + Colab L4/A100
-│   │   └── motionvid-templates/        # 200+ categorized MotionVid.ai motion pattern blueprints
+│   │   └── motion-blueprints/          # Unified motion library (MotionVid + Jitter + ReactBits + Remotion starters)
 │   └── engines/                        # Read-only vendored upstream snapshots (auto-synced)
 ├── scripts/
 │   ├── sync.mjs                        # Sparse-clone & sync engines, generate INDEX.md & UPSTREAM-WATCH.md
@@ -39,7 +39,7 @@ super-video/
 | **1B** | `muse-code-to-video` | Pure `f(t)` starter + `sfx.py`/`mix.py` + blind-reviewer `vqa.py` QA loop |
 | **1C** | `remotion` | Official 14-skill React video suite (`remotion-dev/skills`) |
 | **1D** | `video-shotcraft` | 124 shot cards, Ink Press template, real UI capture & beat sync |
-| **2** | `motionmaxxing`, `vibe-motion`, `magicui`, `motionvid-templates`, `manim-motion-canvas` | Anti-slop motion polish, 17 standalone effects, SaaS UI, 200+ MotionVid blueprints, math/code explainers |
+| **2** | `motionmaxxing`, `vibe-motion`, `magicui`, `motion-blueprints`, `manim-motion-canvas` | Anti-slop motion polish, 17 effects, SaaS UI, MotionVid + Jitter + ReactBits + Remotion starters, math/code explainers |
 | **3** | `video-use`, `auto-editor`, `seecut`, `capcut-jianying`, `editroom` | Talking-head auto-cut, silence stripping, NLE XML & CapCut/JianYing drafts, macOS Editroom MCP |
 | **4** | `gflow-cli`, `gbro-collage-broll`, `muse-video-prompt`, `muse-animated-short`, `ai-prompting` | Google Flow (Veo 3.1 / Omni / Nano Banana MCP), paper-collage B-roll, Muse Video & model prompting |
 | **5** | `davinci-resolve-mcp`, `premiere-pro-mcp` | Direct timeline, color, audio & delivery automation via MCP |
@@ -69,7 +69,7 @@ Invoke `/super-video <goal>` in any coding agent.
 super-video-doctor             # Check symlinks, locked engines, companions, and local runtimes
 super-video-update --sync      # Pull latest super-video + re-sync upstream engines locally
 super-video-sync --engine remotion  # Sync a single upstream engine
-super-video-sync --motionvid        # Refresh the 200+ MotionVid pattern catalog
+super-video-sync --blueprints       # Refresh MotionVid + Jitter + ReactBits + Remotion starters
 super-video-sync --validate         # Offline integrity & schema check
 ```
 

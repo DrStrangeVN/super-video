@@ -1,0 +1,4664 @@
+{
+  "source": "https://jitter.video/templates/llms.txt",
+  "updatedAt": "2026-12-01T09:07:30.041Z",
+  "totalCount": 413,
+  "categories": [
+    {
+      "slug": "ads",
+      "name": "Ads",
+      "count": 9
+    },
+    {
+      "slug": "backgrounds",
+      "name": "Backgrounds",
+      "count": 20
+    },
+    {
+      "slug": "blend-modes",
+      "name": "Blend modes",
+      "count": 2
+    },
+    {
+      "slug": "branding",
+      "name": "Branding",
+      "count": 10
+    },
+    {
+      "slug": "charts",
+      "name": "Charts",
+      "count": 17
+    },
+    {
+      "slug": "counters",
+      "name": "Counters",
+      "count": 2
+    },
+    {
+      "slug": "devices",
+      "name": "Devices",
+      "count": 42
+    },
+    {
+      "slug": "general",
+      "name": "General",
+      "count": 14
+    },
+    {
+      "slug": "gradient-templates",
+      "name": "Gradient templates",
+      "count": 3
+    },
+    {
+      "slug": "icons",
+      "name": "Icons",
+      "count": 10
+    },
+    {
+      "slug": "jitter-ai",
+      "name": "Jitter AI",
+      "count": 25
+    },
+    {
+      "slug": "logos",
+      "name": "Logos",
+      "count": 36
+    },
+    {
+      "slug": "morph",
+      "name": "Morph",
+      "count": 3
+    },
+    {
+      "slug": "showreels",
+      "name": "Showreels",
+      "count": 18
+    },
+    {
+      "slug": "social-media",
+      "name": "Social media",
+      "count": 104
+    },
+    {
+      "slug": "text",
+      "name": "Text",
+      "count": 11
+    },
+    {
+      "slug": "the-route",
+      "name": "The Route",
+      "count": 1
+    },
+    {
+      "slug": "the-track",
+      "name": "The Track",
+      "count": 2
+    },
+    {
+      "slug": "the-vault",
+      "name": "The Vault",
+      "count": 1
+    },
+    {
+      "slug": "ui-elements",
+      "name": "UI elements",
+      "count": 52
+    },
+    {
+      "slug": "video-titles",
+      "name": "Video titles",
+      "count": 22
+    },
+    {
+      "slug": "websites",
+      "name": "Websites",
+      "count": 9
+    }
+  ],
+  "templates": [
+    {
+      "title": "The Stack: Livestream",
+      "description": "An animated livestream announcement template with bold motion. Good for live event promotions and streaming content that needs to feel immediate.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "The Stack"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-stack-livestream/"
+    },
+    {
+      "title": "Instagram Story: 2 Vertical Images",
+      "description": "A story template with two vertical images and smooth animated transitions. Perfect for portrait photography and fashion editorial posts.",
+      "categories": [
+        "Social media"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/instagram-story-2-vertical-images/"
+    },
+    {
+      "title": "Multiple Line Chart: Green",
+      "description": "A template with multiple green line chart series drawn simultaneously. Works great for comparative data trends and financial performance showcases.",
+      "categories": [
+        "Charts"
+      ],
+      "primaryCategory": "Charts",
+      "categorySlug": "charts",
+      "url": "https://jitter.video/template/multiple-line-chart-green/"
+    },
+    {
+      "title": "Instagram Story: 2 Images",
+      "description": "A story template with two images and clean animated transitions between them. Good for before/after content and dual product showcases.",
+      "categories": [
+        "Social media"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/instagram-story-2-images/"
+    },
+    {
+      "title": "Big Waves",
+      "description": "A template with large wave shapes sweeping across the frame in a continuous loop. Good for bold background compositions and fluid visual atmospheres.",
+      "categories": [
+        "Backgrounds"
+      ],
+      "primaryCategory": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "url": "https://jitter.video/template/big-waves/"
+    },
+    {
+      "title": "Zero Gravity: Bouncy Words",
+      "description": "A text animation template from Rico where words float and bounce with a weightless physical feel. Great for playful title cards and social content where you want the type itself to be entertaining.",
+      "categories": [
+        "Text"
+      ],
+      "primaryCategory": "Text",
+      "categorySlug": "text",
+      "url": "https://jitter.video/template/zero-gravity-bouncy-words/"
+    },
+    {
+      "title": "Moving Lines",
+      "description": "A template with parallel lines moving continuously across the frame in a loop. Good for kinetic backgrounds and striped visual patterns.",
+      "categories": [
+        "Backgrounds"
+      ],
+      "primaryCategory": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "url": "https://jitter.video/template/moving-lines/"
+    },
+    {
+      "title": "Video Title Slide",
+      "description": "A clean animated title slide template for video openers. Great for YouTube intros and presentation title cards.",
+      "categories": [
+        "Video titles",
+        "Text"
+      ],
+      "primaryCategory": "Video titles",
+      "categorySlug": "video-titles",
+      "url": "https://jitter.video/template/video-title-slide/"
+    },
+    {
+      "title": "Color Pills: Reveal",
+      "description": "A pill-shaped color reveal that pops swatches in one by one. Great for palette showcases and playful brand intros.",
+      "categories": [
+        "Branding",
+        "Color palettes"
+      ],
+      "primaryCategory": "Branding",
+      "categorySlug": "branding",
+      "url": "https://jitter.video/template/color-pills-reveal/"
+    },
+    {
+      "title": "Instagram Story: Fashion",
+      "description": "An editorial story template with strong visual hierarchy and a fashion-forward feel. Good for clothing brands and style-focused social media posts.",
+      "categories": [
+        "Social media"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/instagram-story-fashion/"
+    },
+    {
+      "title": "Before & After: Logo",
+      "description": "A logo reveal that transitions between before and after. Great for rebrands and polished product reveals.",
+      "categories": [
+        "Logos",
+        "Branding",
+        "Before & After"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/before-after-logo/"
+    },
+    {
+      "title": "Ring Scale: Animated Loop",
+      "description": "A looping ring scale animation that pulses and scales in perfect rhythm. Great for intros, badges, and attention-grabbing motion graphics.",
+      "categories": [
+        "Jitter AI",
+        "Ads"
+      ],
+      "primaryCategory": "Jitter AI",
+      "categorySlug": "jitter-ai",
+      "url": "https://jitter.video/template/ring-scale/"
+    },
+    {
+      "title": "Facebook Logo",
+      "description": "An animated Facebook logo template. Works best for social media content and platform-related announcements.",
+      "categories": [
+        "Logos",
+        "Social media",
+        "Icons"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/facebook-logo/"
+    },
+    {
+      "title": "Sliding Blocks [Apple Event]",
+      "description": "A template where blocks slide into position in the style of an Apple keynote. Good for product announcement slides and tech event presentations.",
+      "categories": [
+        "Ads"
+      ],
+      "primaryCategory": "Ads",
+      "categorySlug": "ads",
+      "url": "https://jitter.video/template/sliding-blocks-apple-event/"
+    },
+    {
+      "title": "The Edit: Product Launch",
+      "description": "A product launch template with bold cuts and a pace that builds toward the reveal. Perfect for new product announcements and e-commerce campaigns where the buildup matters.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Branding",
+        "Text",
+        "The Edit"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-edit-product-launch/"
+    },
+    {
+      "title": "Toggle Switch Button",
+      "description": "A single animated toggle template with a smooth satisfying state transition. Good for settings UI demos and on/off interaction presentations.",
+      "categories": [
+        "UI elements",
+        "Buttons"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/toggle-switch-button/"
+    },
+    {
+      "title": "Upgrade Cards",
+      "description": "",
+      "categories": [],
+      "primaryCategory": "General",
+      "categorySlug": "general",
+      "url": "https://jitter.video/template/upgrade-cards/"
+    },
+    {
+      "title": "Interactive Components",
+      "description": "An animated UI components template from Rico showing multiple interactive states. Good for design system showcases and component library presentations.",
+      "categories": [
+        "UI elements"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/interactive-components/"
+    },
+    {
+      "title": "Animated Donut Chart: Black",
+      "description": "A black-themed animated donut chart template. Ideal for dark mode dashboards and analytics UI where aesthetic restraint is important.",
+      "categories": [
+        "Charts"
+      ],
+      "primaryCategory": "Charts",
+      "categorySlug": "charts",
+      "url": "https://jitter.video/template/animated-donut-chart-black/"
+    },
+    {
+      "title": "Charging [Apple Watch]",
+      "description": "An animated Apple Watch charging screen template with a pulsing battery indicator. Good for wearables UI demos and Apple Watch product presentations.",
+      "categories": [
+        "UI elements"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/charging-apple-watch/"
+    },
+    {
+      "title": "Chevrons Moving Up",
+      "description": "A template with upward-pointing chevrons flowing continuously in a loop. Good for motion graphics and backgrounds where upward movement carries meaning.",
+      "categories": [
+        "Backgrounds"
+      ],
+      "primaryCategory": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "url": "https://jitter.video/template/chevrons-moving-up/"
+    },
+    {
+      "title": "Highlight Effect",
+      "description": "An animated highlight effect that draws attention with a sweeping light motion. Perfect for social media and ads..",
+      "categories": [
+        "Jitter AI",
+        "Ads"
+      ],
+      "primaryCategory": "Jitter AI",
+      "categorySlug": "jitter-ai",
+      "url": "https://jitter.video/template/highlight-effect/"
+    },
+    {
+      "title": "Morph: Line to Radar Chart",
+      "description": "A morphing animation template that transitions from a simple line into a full radar chart. Good for data visualization presentations where you want the chart to feel earned rather than just appearing.",
+      "categories": [
+        "Charts",
+        "Morph"
+      ],
+      "primaryCategory": "Charts",
+      "categorySlug": "charts",
+      "url": "https://jitter.video/template/morph-line-to-radar-chart/"
+    },
+    {
+      "title": "Bento: 1:1",
+      "description": "A square-format bento grid template from Clint with animated cells. Built for Instagram posts and 1:1 aspect ratio content.",
+      "categories": [
+        "Showreels"
+      ],
+      "primaryCategory": "Showreels",
+      "categorySlug": "showreels",
+      "url": "https://jitter.video/template/bento-1-1/"
+    },
+    {
+      "title": "Line Chart: User Acquisition",
+      "description": "An animated line chart template showing user acquisition growth over time. Good for growth metric showcases and investor pitch content.",
+      "categories": [
+        "Charts"
+      ],
+      "primaryCategory": "Charts",
+      "categorySlug": "charts",
+      "url": "https://jitter.video/template/line-chart-user-acquisition/"
+    },
+    {
+      "title": "The Crust: Slideshow",
+      "description": "An animated close-up slideshow template inspired by pastry photography. Great for product showcases, seasonal menu drops, and any food brand highlighting their ingredients.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Text",
+        "The Crust"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-crust-slideshow/"
+    },
+    {
+      "title": "The Edit: Duo",
+      "description": "A two-panel edit template with synchronized motion across both frames. Good for before/after reveals and side-by-side product comparisons.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Branding",
+        "The Edit"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-edit-duo/"
+    },
+    {
+      "title": "Grid Chart: Split",
+      "description": "A multi-panel layout that splits and populates with content. Great for comparisons, category breakdowns, and before/after quadrant views.",
+      "categories": [
+        "Charts"
+      ],
+      "primaryCategory": "Charts",
+      "categorySlug": "charts",
+      "url": "https://jitter.video/template/grid-chart-split/"
+    },
+    {
+      "title": "Stretched Type Repeater",
+      "description": "A stretched type animation combined with a repeater for bold, rhythmic typographic motion. Ideal for titles, social content, and brand animations.",
+      "categories": [
+        "Jitter AI",
+        "Video titles",
+        "Text"
+      ],
+      "primaryCategory": "Jitter AI",
+      "categorySlug": "jitter-ai",
+      "url": "https://jitter.video/template/stretched-type-repeater/"
+    },
+    {
+      "title": "The Track: Countdown",
+      "description": "A countdown animation set inside a running-track graphic. Great for event teasers and sport campaign launches.",
+      "categories": [
+        "The Track"
+      ],
+      "primaryCategory": "The Track",
+      "categorySlug": "the-track",
+      "url": "https://jitter.video/template/the-track-countdown/"
+    },
+    {
+      "title": "The Route: Logo Reveal",
+      "description": "A template where an animated route path draws itself across the frame and arrives at a logo. Good for travel brand intros and any identity where telling a small story before the reveal makes sense.",
+      "categories": [
+        "Logos",
+        "Branding",
+        "Text",
+        "The Route"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/the-route-logo-reveal/"
+    },
+    {
+      "title": "Photo Gallery",
+      "description": "A photo gallery template with smooth elegant transitions between images. Great for photography portfolios and visual storytelling projects.",
+      "categories": [
+        "Showreels"
+      ],
+      "primaryCategory": "Showreels",
+      "categorySlug": "showreels",
+      "url": "https://jitter.video/template/photo-gallery/"
+    },
+    {
+      "title": "Animated Color Pallette",
+      "description": "An animated color palette template that reveals swatches in sequence. Good for brand identity presentations and design toolkit showcases.",
+      "categories": [
+        "Branding",
+        "UI elements"
+      ],
+      "primaryCategory": "Branding",
+      "categorySlug": "branding",
+      "url": "https://jitter.video/template/animated-color-pallette/"
+    },
+    {
+      "title": "Animated Arrow",
+      "description": "A simple animated arrow template that loops. Ideal for directional UI cues and call-to-action pointers.",
+      "categories": [
+        "UI elements"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/animated-arrow/"
+    },
+    {
+      "title": "Glide",
+      "description": "A smooth animation template from Antinomy with fluid elegant motion. Works for product showcases and abstract visual content where subtlety is the goal.",
+      "categories": [
+        "Text"
+      ],
+      "primaryCategory": "Text",
+      "categorySlug": "text",
+      "url": "https://jitter.video/template/glide/"
+    },
+    {
+      "title": "Horizontal Bar Chart: Metrics",
+      "description": "Horizontal bars that slide in and expand to show off your metrics. A great animated chart for leaderboards, rankings, and side-by-side stat comparisons.",
+      "categories": [
+        "Charts"
+      ],
+      "primaryCategory": "Charts",
+      "categorySlug": "charts",
+      "url": "https://jitter.video/template/horizontal-bar-chart-metrics/"
+    },
+    {
+      "title": "Sliding Smartphones: Stories",
+      "description": "An animated template showing smartphones sliding into frame with vertical story content already playing. Good for social media campaign previews and app story feature demos.",
+      "categories": [
+        "Devices",
+        "Social media",
+        "Showreels"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/sliding-smartphones-stories/"
+    },
+    {
+      "title": "Blast: Social Media Showcase",
+      "description": "A high-energy social media showcase template with fast motion and strong pacing. Good for bold creative portfolios and brand content that needs to make a quick impression.",
+      "categories": [
+        "Social media"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/blast-social-media-showcase/"
+    },
+    {
+      "title": "Crazy Ellipse",
+      "description": "An animated ellipse template that bounces unpredictably in a looping motion. Good for abstract backgrounds and motion design experiments.",
+      "categories": [
+        "UI elements"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/crazy-ellipse/"
+    },
+    {
+      "title": "Yosemite: Animated Widget",
+      "description": "An animated widget template from Fons Mans with a macOS-inspired design. Great for desktop app UI showcases and macOS product presentations.",
+      "categories": [
+        "UI elements"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/yosemite-animated-widget/"
+    },
+    {
+      "title": "Social Media Icons",
+      "description": "An animated social media icon template where icons reveal in a coordinated sequence. Good for end cards and follow CTAs in video content.",
+      "categories": [
+        "Social media",
+        "UI elements",
+        "Icons"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/social-media-icons/"
+    },
+    {
+      "title": "Pacman",
+      "description": "An animated Pac-Man template with the original dot-chomping motion. Good for retro-themed content and playful branded animations.",
+      "categories": [
+        "UI elements"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/pacman/"
+    },
+    {
+      "title": "Instagram Story: 5 Images",
+      "description": "A story template that moves through five images in a flowing animated sequence. Good for event recaps and collection launches.",
+      "categories": [
+        "Social media"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/instagram-story-5-images/"
+    },
+    {
+      "title": "Cascading Text",
+      "description": "A text animation template where lines of text fall into place in a staggered sequence. Good for feature highlights and announcement content where you want each line to land separately.",
+      "categories": [
+        "Video titles",
+        "Text"
+      ],
+      "primaryCategory": "Video titles",
+      "categorySlug": "video-titles",
+      "url": "https://jitter.video/template/cascading-text/"
+    },
+    {
+      "title": "The Harvest: Pulp",
+      "description": "An animated juice label that reveals cold-pressed ingredient details line by line. Perfect for beverage promos and product storytelling.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Text",
+        "The Harvest"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-harvest-pulp/"
+    },
+    {
+      "title": "Progress Pie",
+      "description": "An animated pie chart template that fills to show percentage progress. Good for goal-tracking UI demos and data visualization presentations.",
+      "categories": [
+        "UI elements",
+        "Icons"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/progress-pie/"
+    },
+    {
+      "title": "Vector Animation",
+      "description": "A template with an animated vector illustration with moving paths and shapes. Good for illustrated explainer content and brand character animations.",
+      "categories": [
+        "Backgrounds"
+      ],
+      "primaryCategory": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "url": "https://jitter.video/template/vector-animation/"
+    },
+    {
+      "title": "Morph: Shape To Text",
+      "description": "A morphing animation template where an abstract shape gradually transforms into readable text. Good for concept-driven openers and creative intros.",
+      "categories": [
+        "Video titles",
+        "Text",
+        "Morph"
+      ],
+      "primaryCategory": "Video titles",
+      "categorySlug": "video-titles",
+      "url": "https://jitter.video/template/morph-shape-to-text/"
+    },
+    {
+      "title": "The Edit: Collection Teaser",
+      "description": "A teaser template for revealing a new collection with slow builds and dramatic reveals. Perfect for fashion drops and product collection launches.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Branding",
+        "The Edit"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-edit-collection-teaser/"
+    },
+    {
+      "title": "The Prompt: Image Generation",
+      "description": "An animated UI template showing an AI image generation interface. Great for showcasing AI product features and generative tool demos where showing the experience is more convincing than describing it.",
+      "categories": [
+        "Ads",
+        "Websites",
+        "UI elements",
+        "The Prompt"
+      ],
+      "primaryCategory": "Ads",
+      "categorySlug": "ads",
+      "url": "https://jitter.video/template/the-prompt-image-generation/"
+    },
+    {
+      "title": "Bold Text Snap",
+      "description": "A stacked text template where headline lines collide and settle into place over moving imagery. Great for product drops and any brand pairing bold animated typography with dynamic visuals.",
+      "categories": [
+        "Video titles",
+        "Ads",
+        "Branding",
+        "Text",
+        "Custom text effects"
+      ],
+      "primaryCategory": "Video titles",
+      "categorySlug": "video-titles",
+      "url": "https://jitter.video/template/bold-text-snap/"
+    },
+    {
+      "title": "Blur: Text Scroller",
+      "description": "A text animation template where words scroll past with a blur effect, giving a sense of speed and momentum. Good for editorial intros and title sequences.",
+      "categories": [
+        "UI elements",
+        "Text",
+        "Blur templates"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/blur-text-scroller/"
+    },
+    {
+      "title": "Counter: Frosted Glass",
+      "description": "A frosted glass clock animation. Perfect for sleek countdowns, timers, and premium motion graphics.",
+      "categories": [
+        "UI elements",
+        "Counters"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/frosted-glass-counter/"
+    },
+    {
+      "title": "The Vault: App Icons",
+      "description": "An animated template showing multiple app icons appearing in a grid. Works well for app family presentations and product ecosystem showcases.",
+      "categories": [
+        "UI elements",
+        "Icons",
+        "The Vault"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/the-vault-app-icons/"
+    },
+    {
+      "title": "Adobe XD Logo",
+      "description": "An animated Adobe XD logo template with clean motion. Good for design tool content and Adobe-related tutorials and presentations.",
+      "categories": [
+        "Logos",
+        "Icons"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/adobe-xd-logo/"
+    },
+    {
+      "title": "Project Teaser",
+      "description": "A cinematic project teaser template from Vendredi Society with a slow build and dramatic reveal. Great for portfolio drops and project announcements where you want to create anticipation.",
+      "categories": [
+        "Social media",
+        "Showreels"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/project-teaser/"
+    },
+    {
+      "title": "Gradients: Perspective Tunnel",
+      "description": "A gradient tunnel template with a deep vanishing point that creates a sense of traveling through color. Perfect for atmospheric backgrounds and ambient loop sequences.",
+      "categories": [
+        "Logos",
+        "Video titles",
+        "Gradient templates"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/gradients-perspective-tunnel/"
+    },
+    {
+      "title": "Design Preview",
+      "description": "A design preview template from Vendredi Society that presents work inside an animated frame. Good for design handoff presentations and client-facing showcases.",
+      "categories": [
+        "Social media",
+        "Showreels"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/design-preview/"
+    },
+    {
+      "title": "Stacked Cards",
+      "description": "A card animation template from Anagram where cards fan out and reveal in sequence. Works great for testimonials and any content that benefits from a one-at-a-time reveal format.",
+      "categories": [
+        "Showreels"
+      ],
+      "primaryCategory": "Showreels",
+      "categorySlug": "showreels",
+      "url": "https://jitter.video/template/stacked-cards/"
+    },
+    {
+      "title": "Morph: Inflating Text",
+      "description": "A text animation template where letters swell and inflate with a soft morphing effect. Works for playful headlines and expressive brand animations.",
+      "categories": [
+        "Video titles",
+        "Text",
+        "Morph"
+      ],
+      "primaryCategory": "Video titles",
+      "categorySlug": "video-titles",
+      "url": "https://jitter.video/template/morph-inflating-text/"
+    },
+    {
+      "title": "Instagram Story: 2 Images With Captions",
+      "description": "A story template with two images and animated text captions for each. Good for product descriptions and storytelling posts where the image and the words need to work together.",
+      "categories": [
+        "Social media"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/instagram-story-2-images-with-captions/"
+    },
+    {
+      "title": "Loading Animation: Bars",
+      "description": "An animated loading bar template where bars pulse in a staggered sequence. Good for app loading states and data processing UI animations.",
+      "categories": [
+        "UI elements"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/loading-animation-bars/"
+    },
+    {
+      "title": "Pixelated Mask",
+      "description": "A pixelated mask effect that reveals or hides your content through an animated pixel grid. Great for stylized transitions and retro motion graphics.",
+      "categories": [
+        "Jitter AI"
+      ],
+      "primaryCategory": "Jitter AI",
+      "categorySlug": "jitter-ai",
+      "url": "https://jitter.video/template/pixelated-mask/"
+    },
+    {
+      "title": "Animated Square Images",
+      "description": "A template where square images animate into view in a coordinated grid sequence. Great for photo galleries and product image showcases.",
+      "categories": [
+        "Websites"
+      ],
+      "primaryCategory": "Websites",
+      "categorySlug": "websites",
+      "url": "https://jitter.video/template/animated-square-images/"
+    },
+    {
+      "title": "The Prompt: Generate Button",
+      "description": "An animated generate button template with loading and completion states. Great for AI product demos where the button press is the key moment.",
+      "categories": [
+        "UI elements",
+        "Buttons",
+        "The Prompt"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/the-prompt-generate-button/"
+    },
+    {
+      "title": "Frames: Mobile Showreel",
+      "description": "A mobile showreel template that presents app screens inside device frames with animated transitions. Great for portfolio presentations and app store assets.",
+      "categories": [
+        "Social media",
+        "Showreels"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/frames-mobile-showreel/"
+    },
+    {
+      "title": "Threshold Effect",
+      "description": "A high-contrast threshold effect that converts your visuals into monochrome. Ideal for bold, graphic animations.",
+      "categories": [
+        "Jitter AI"
+      ],
+      "primaryCategory": "Jitter AI",
+      "categorySlug": "jitter-ai",
+      "url": "https://jitter.video/template/threshold-effect/"
+    },
+    {
+      "title": "Animated Progress Bar",
+      "description": "A simple animated progress bar template that fills up with a clean motion. Great for app UI demos and onboarding presentations to show task or step completion.",
+      "categories": [
+        "UI elements"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/progress-bar/"
+    },
+    {
+      "title": "Rotating Smartphones",
+      "description": "A template showing smartphones rotating in 3D space to reveal different screens and angles. Good for mobile product launches where you want to show more than one side of the product.",
+      "categories": [
+        "Devices",
+        "Showreels"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/rotating-smartphones/"
+    },
+    {
+      "title": "Countdown: Bold",
+      "description": "A countdown template with large animated numbers. Perfect for event announcements and social teasers where building anticipation is the point.",
+      "categories": [
+        "Text"
+      ],
+      "primaryCategory": "Text",
+      "categorySlug": "text",
+      "url": "https://jitter.video/template/countdown-bold/"
+    },
+    {
+      "title": "Squeeze",
+      "description": "An animation template from Antinomy where elements compress and snap back with an elastic physical quality. Works for expressive UI transitions and motion design that wants to feel less digital.",
+      "categories": [
+        "Text"
+      ],
+      "primaryCategory": "Text",
+      "categorySlug": "text",
+      "url": "https://jitter.video/template/squeeze/"
+    },
+    {
+      "title": "Animated Slider",
+      "description": "An animated slider template with an interactive feel. Good for survey UI demos and feedback collection feature presentations.",
+      "categories": [
+        "UI elements",
+        "The Click"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/opinion-slider/"
+    },
+    {
+      "title": "Cascading Squares: Grid",
+      "description": "A template from Hervé Studio where squares drop into a grid in a staggered sequence. Good for pattern-based intros and structured reveal sequences.",
+      "categories": [
+        "Showreels"
+      ],
+      "primaryCategory": "Showreels",
+      "categorySlug": "showreels",
+      "url": "https://jitter.video/template/cascading-squares-grid/"
+    },
+    {
+      "title": "Multiple Bar Chart",
+      "description": "A template with multiple animated bar chart series building simultaneously. Good for comparative data presentations and dashboard UI demos.",
+      "categories": [
+        "Charts"
+      ],
+      "primaryCategory": "Charts",
+      "categorySlug": "charts",
+      "url": "https://jitter.video/template/multiple-bar-chart/"
+    },
+    {
+      "title": "Magic Keyboard Specs [Apple Event]",
+      "description": "An animated spec sheet template for the Magic Keyboard in Apple event style. Good for hardware showcases and tech product presentations.",
+      "categories": [
+        "Ads"
+      ],
+      "primaryCategory": "Ads",
+      "categorySlug": "ads",
+      "url": "https://jitter.video/template/magic-keyboard-specs-apple-event/"
+    },
+    {
+      "title": "Bar Chart: Sleep Tracker",
+      "description": "An animated bar chart template built around sleep tracking data. Good for health app UI demos and wellness product showcases.",
+      "categories": [
+        "Charts"
+      ],
+      "primaryCategory": "Charts",
+      "categorySlug": "charts",
+      "url": "https://jitter.video/template/bar-chart-sleep-tracker/"
+    },
+    {
+      "title": "Kaleidoscope: Intro Slide",
+      "description": "A kaleidoscope pattern template that unfolds into an intro slide. Good for vibrant openers and title sequences where the reveal should feel like an event.",
+      "categories": [
+        "Video titles",
+        "Backgrounds",
+        "Showreels"
+      ],
+      "primaryCategory": "Video titles",
+      "categorySlug": "video-titles",
+      "url": "https://jitter.video/template/kaleidoscope-intro-slide/"
+    },
+    {
+      "title": "Image Mask: Parallax Effect",
+      "description": "An image template with a parallax mask effect that adds depth as the content moves. Good for editorial websites and video presentations.",
+      "categories": [
+        "Websites"
+      ],
+      "primaryCategory": "Websites",
+      "categorySlug": "websites",
+      "url": "https://jitter.video/template/image-mask-parallax-effect/"
+    },
+    {
+      "title": "Bento: 16:9",
+      "description": "A 16:9 widescreen bento grid template from Clint. Good for YouTube thumbnails and landscape video content showcases.",
+      "categories": [
+        "Showreels"
+      ],
+      "primaryCategory": "Showreels",
+      "categorySlug": "showreels",
+      "url": "https://jitter.video/template/bento-16-9/"
+    },
+    {
+      "title": "Glitchy Text Reveal",
+      "description": "An animated text template inspired by sportswear branding. Great for community events and any brand driving RSVPs.",
+      "categories": [
+        "Video titles",
+        "Ads",
+        "Branding",
+        "Text",
+        "Custom text effects"
+      ],
+      "primaryCategory": "Video titles",
+      "categorySlug": "video-titles",
+      "url": "https://jitter.video/template/glitchy-text-reveal/"
+    },
+    {
+      "title": "Ripple Effect",
+      "description": "A ripple effect that sends animated waves across your visuals. Great for fluid transitions, water simulations, and dynamic motion graphics.",
+      "categories": [
+        "Jitter AI",
+        "Branding"
+      ],
+      "primaryCategory": "Jitter AI",
+      "categorySlug": "jitter-ai",
+      "url": "https://jitter.video/template/ripple-effect/"
+    },
+    {
+      "title": "Behance Logo",
+      "description": "An animated Behance logo template. Good for portfolio launch announcements and creative community content.",
+      "categories": [
+        "Logos",
+        "Icons"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/behance-logo/"
+    },
+    {
+      "title": "Mobile App Showcase",
+      "description": "A mobile app showcase template with clean framing and smooth motion. Great for app store previews and product pitch decks where you want to walk through the experience clearly.",
+      "categories": [
+        "Devices"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/mobile-app-showcase/"
+    },
+    {
+      "title": "Text Mirror Effect",
+      "description": "A template where text is mirrored into a symmetrical composition. Work great for artistic title sequences and editorial motion design.",
+      "categories": [
+        "Text"
+      ],
+      "primaryCategory": "Text",
+      "categorySlug": "text",
+      "url": "https://jitter.video/template/text-mirror-effect/"
+    },
+    {
+      "title": "Push Notification [iOS]",
+      "description": "A single iOS push notification template that slides in from the top of the screen with realistic timing. Good for app demos and mobile UI presentations.",
+      "categories": [
+        "Devices"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/push-notification-ios/"
+    },
+    {
+      "title": "Instagram Logo",
+      "description": "An animated Instagram logo template. Good for social media tips content and Instagram-focused campaigns.",
+      "categories": [
+        "Logos",
+        "Social media",
+        "Icons"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/instagram-logo/"
+    },
+    {
+      "title": "Mountains: Animated Website [Dribbble]",
+      "description": "A Dribbble-inspired animated website template with a dramatic mountain landscape. Good for travel brand presentations and editorial web design showcases.",
+      "categories": [
+        "Websites"
+      ],
+      "primaryCategory": "Websites",
+      "categorySlug": "websites",
+      "url": "https://jitter.video/template/mountains-animated-website-dribbble/"
+    },
+    {
+      "title": "Before & After: Swipe",
+      "description": "A swipe animation that glides across to reveal the after. Great for interactive comparisons and animated transformation reveals.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Showreels",
+        "Before & After"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/before-after-swipe/"
+    },
+    {
+      "title": "Morph: Animated Icon",
+      "description": "An icon animation template where an icon morphs fluidly from one form into another. Good for UI demonstrations and icon system showcases.",
+      "categories": [
+        "Logos",
+        "UI elements",
+        "Icons",
+        "Morph"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/morph-animated-icon/"
+    },
+    {
+      "title": "Profile: New Story",
+      "description": "An animated story ring template that appears around a profile picture just like on a real social media app. Good for UI mockups and app demonstrations.",
+      "categories": [
+        "Social media",
+        "Icons"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/profile-new-story/"
+    },
+    {
+      "title": "Adobe Photoshop Logo",
+      "description": "An animated Photoshop logo template. Good for creative software showcases and Adobe-themed content.",
+      "categories": [
+        "Logos",
+        "Icons"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/adobe-photoshop-logo/"
+    },
+    {
+      "title": "White Social Handle",
+      "description": "A light-themed lower-third template for displaying a social media handle over video. Works well over darker footage.",
+      "categories": [
+        "Social media",
+        "Icons",
+        "Buttons"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/white-social-handle/"
+    },
+    {
+      "title": "Close Icon",
+      "description": "An animated close icon template with a clean reveal. Good for modal UI demos and component presentations.",
+      "categories": [
+        "Icons"
+      ],
+      "primaryCategory": "Icons",
+      "categorySlug": "icons",
+      "url": "https://jitter.video/template/close-icon/"
+    },
+    {
+      "title": "Sliding Web Screens",
+      "description": "A template showing multiple web screens sliding into view in sequence. Great for website and SaaS product showcases where you want to show the product in context.",
+      "categories": [
+        "Devices",
+        "Showreels"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/sliding-web-screens/"
+    },
+    {
+      "title": "Animated Emoji Button",
+      "description": "A button animation template where an emoji reacts and pops on press. Adds a bit of personality to app UI demos and social media content.",
+      "categories": [
+        "UI elements",
+        "Buttons",
+        "The Click"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/animated-emoji-button/"
+    },
+    {
+      "title": "Animated Web Gallery",
+      "description": "A template showing multiple web designs animating into a gallery layout in sequence. Great for agency portfolios and web design showcases.",
+      "categories": [
+        "Devices",
+        "Showreels"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/animated-web-gallery/"
+    },
+    {
+      "title": "Product Of The Week [Product Hunt]",
+      "description": "An animated Product Hunt badge template for product launch announcements. Great for launch day social posts and milestone content.",
+      "categories": [
+        "Social media"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/product-of-the-week-product-hunt/"
+    },
+    {
+      "title": "Folio: Social Media Showcase",
+      "description": "A portfolio-format social media showcase template with elegant animated transitions. Good for creative professionals who want their social content to feel as considered as their work.",
+      "categories": [
+        "Social media"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/folio-social-media-showcase/"
+    },
+    {
+      "title": "Interactive Gallery",
+      "description": "An animated gallery template where images or cards reveal in an exploratory layout. Works for portfolio sites and creative project showcases.",
+      "categories": [
+        "Showreels"
+      ],
+      "primaryCategory": "Showreels",
+      "categorySlug": "showreels",
+      "url": "https://jitter.video/template/interactive-gallery/"
+    },
+    {
+      "title": "Navigation Bar",
+      "description": "An animated navigation bar template with clean transitions between active states. Good for mobile UI demos and navigation pattern showcases.",
+      "categories": [
+        "UI elements",
+        "The Click"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/navigation-bar/"
+    },
+    {
+      "title": "Round Logo: Sliding Name",
+      "description": "A logo animation template that pairs a round mark with a name that slides into frame alongside it. Works well for professional brand intros.",
+      "categories": [
+        "Logos",
+        "Branding"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/round-logo-sliding-name/"
+    },
+    {
+      "title": "Config: Photo Gallery 02",
+      "description": "A second animated photo gallery template from the Config series. Perfect for design conference content and visual work presentations.",
+      "categories": [],
+      "primaryCategory": "General",
+      "categorySlug": "general",
+      "url": "https://jitter.video/template/config-photo-gallery-02/"
+    },
+    {
+      "title": "Slideshow: Social Media Showreel",
+      "description": "A slideshow template with smooth transitions between frames sized for social media. Great for portfolio content on Instagram and similar platforms.",
+      "categories": [
+        "Social media",
+        "Showreels"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/slideshow-social-media-showreel/"
+    },
+    {
+      "title": "CRT Effect",
+      "description": "A CRT screen effect that adds scanlines, noise, and a retro monitor look to your animations. Perfect for vintage-inspired motion graphics and title sequences.",
+      "categories": [
+        "Jitter AI",
+        "Video titles",
+        "Text"
+      ],
+      "primaryCategory": "Jitter AI",
+      "categorySlug": "jitter-ai",
+      "url": "https://jitter.video/template/crt-effect/"
+    },
+    {
+      "title": "On / Off Toggle",
+      "description": "An animated toggle template with a clean satisfying snap between states. Works for settings screen demos and permission flow presentations.",
+      "categories": [
+        "UI elements",
+        "Buttons",
+        "The Click"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/on-off-toggle/"
+    },
+    {
+      "title": "Before & After: Split",
+      "description": "A masked reveal that splits the frame to show before and after. Great for transformations, renovations, and dramatic reveals.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Showreels",
+        "Before & After"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/before-after-split-mask/"
+    },
+    {
+      "title": "New Message Notification [iOS]",
+      "description": "An iOS message notification template with system-accurate animation. Great for messaging app demos and iOS UI presentations where authenticity matters.",
+      "categories": [
+        "Devices",
+        "Social media"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/new-message-notification-ios/"
+    },
+    {
+      "title": "Pixelated Slideshow",
+      "description": "A pixelated slideshow transition that dissolves between images through an animated pixel effect. Great for presentations and social media content.",
+      "categories": [
+        "Jitter AI",
+        "Showreels"
+      ],
+      "primaryCategory": "Jitter AI",
+      "categorySlug": "jitter-ai",
+      "url": "https://jitter.video/template/pixelated-slideshow/"
+    },
+    {
+      "title": "3 Mobile Screens",
+      "description": "A template showing three mobile screens arranged and animated together in one composition. Good for app comparisons and multi-screen product demos.",
+      "categories": [
+        "Devices",
+        "Showreels"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/3-mobile-screens/"
+    },
+    {
+      "title": "Happy Faces: Landing Page",
+      "description": "An animated landing page template with illustrated faces that give the product an approachable personality. Good for playful SaaS brands and consumer apps.",
+      "categories": [
+        "Websites"
+      ],
+      "primaryCategory": "Websites",
+      "categorySlug": "websites",
+      "url": "https://jitter.video/template/happy-faces-landing-page/"
+    },
+    {
+      "title": "The Track: Promo Reel",
+      "description": "A promo reel template with kinetic motion and fast pacing. Great for product launches and brand campaign content where you need to hold attention quickly.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Showreels",
+        "The Track"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-track-promo-reel/"
+    },
+    {
+      "title": "NFT Cards: 3D",
+      "description": "A 3D animated card template from Rico showing digital artwork rotating in space. Perfect for digital collectibles showcases and product presentations.",
+      "categories": [],
+      "primaryCategory": "General",
+      "categorySlug": "general",
+      "url": "https://jitter.video/template/nft-cards-3d/"
+    },
+    {
+      "title": "Animated Search Bar",
+      "description": "A search bar animation template that shows the bar expanding and coming to life on interaction. Great for app demos and product walkthroughs where you want the UI to feel real.",
+      "categories": [
+        "UI elements"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/animated-search-bar/"
+    },
+    {
+      "title": "Instagram Stories: Collage",
+      "description": "A collage story template with multiple images animated in an overlapping layout. Works for mood boards and creative posts that want to feel assembled rather than designed.",
+      "categories": [
+        "Social media"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/instagram-stories-collage/"
+    },
+    {
+      "title": "Feature List [Apple Event]",
+      "description": "A feature list template with the measured pacing of an Apple event presentation. Good for product launches and keynote-style content where each feature deserves its own moment.",
+      "categories": [
+        "Ads",
+        "Text"
+      ],
+      "primaryCategory": "Ads",
+      "categorySlug": "ads",
+      "url": "https://jitter.video/template/feature-list-apple-event/"
+    },
+    {
+      "title": "Wristwatch",
+      "description": "An animated wristwatch face template with moving hands and a live display made by Luc Chaissac. Great for smartwatch app demos and timepiece product showcases.",
+      "categories": [
+        "Icons"
+      ],
+      "primaryCategory": "Icons",
+      "categorySlug": "icons",
+      "url": "https://jitter.video/template/wristwatch/"
+    },
+    {
+      "title": "Instagram Story: Blog Post",
+      "description": "A story template designed for sharing blog post highlights with animated text reveals. Good for content creators and media brands driving traffic to written articles.",
+      "categories": [
+        "Social media"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/instagram-story-blog-post/"
+    },
+    {
+      "title": "Blur: Swirl",
+      "description": "A swirling blur effect template that distorts content in a circular motion. Works as an atmospheric transition or abstract background element.",
+      "categories": [
+        "Social media",
+        "Blur templates"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/blur-swirl/"
+    },
+    {
+      "title": "The Harvest: Fruit Bounce",
+      "description": "A logo animation with fruit bouncing into a serif wordmark. Ideal for brand intros and food and drink identities.",
+      "categories": [
+        "Logos",
+        "Ads",
+        "Branding",
+        "Text",
+        "The Harvest"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/the-harvest-fruit-bounce/"
+    },
+    {
+      "title": "The Stack: We're Hiring",
+      "description": "An animated hiring announcement template with a polished card reveal. Good for employer branding and recruitment social content that wants to stand out from a plain text post.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "The Stack"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-stack-we-re-hiring/"
+    },
+    {
+      "title": "Revenue App [Dribbble]",
+      "description": "An animated revenue app UI template with a polished design aesthetic. Good for fintech app showcases and data dashboard presentations.",
+      "categories": [
+        "Devices",
+        "UI elements"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/revenue-app-dribbble/"
+    },
+    {
+      "title": "Gradients: Bento",
+      "description": "A bento grid template where each cell has its own animated gradient. Ideal for colorful product showcases and social media content where you want color to do some of the heavy lifting.",
+      "categories": [
+        "Gradient templates"
+      ],
+      "primaryCategory": "Gradient templates",
+      "categorySlug": "gradient-templates",
+      "url": "https://jitter.video/template/gradients-bento/"
+    },
+    {
+      "title": "The Route: Destinations Carousel",
+      "description": "An animated carousel template showing travel destinations along a route. Good for travel app showcases and destination discovery features.",
+      "categories": [
+        "Ads",
+        "The Route"
+      ],
+      "primaryCategory": "Ads",
+      "categorySlug": "ads",
+      "url": "https://jitter.video/template/the-route-destinations-carousel/"
+    },
+    {
+      "title": "The Vault: Feature List",
+      "description": "An animated feature list template in the Vault fintech style. Good for banking and payments product content that needs to communicate value clearly and confidently.",
+      "categories": [
+        "Logos",
+        "Text",
+        "The Vault"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/the-vault-feature-list/"
+    },
+    {
+      "title": "Design: Negative Mask Effect",
+      "description": "A mask template that reveals content through inverted shapes. Works for editorial motion work and creative reveal sequences.",
+      "categories": [
+        "Video titles",
+        "Text"
+      ],
+      "primaryCategory": "Video titles",
+      "categorySlug": "video-titles",
+      "url": "https://jitter.video/template/design-negative-mask-effect/"
+    },
+    {
+      "title": "Blend Modes: Double Exposure",
+      "description": "A double exposure animation template created through layered blend modes. Good for editorial motion graphics and visual storytelling that needs a more cinematic quality.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Showreels",
+        "Blend modes"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/blend-modes-double-exposure/"
+    },
+    {
+      "title": "Bouncy Period",
+      "description": "An animated period character that bounces with a springy motion. A small typographic detail that works well as a loading indicator or punctuation accent.",
+      "categories": [
+        "Video titles",
+        "Text"
+      ],
+      "primaryCategory": "Video titles",
+      "categorySlug": "video-titles",
+      "url": "https://jitter.video/template/bouncy-period/"
+    },
+    {
+      "title": "Inward Echo Loop",
+      "description": "An inward echo animation that layers repeating shapes into a hypnotic looping effect. Perfect for abstract motion graphics and animated backgrounds.",
+      "categories": [
+        "Jitter AI"
+      ],
+      "primaryCategory": "Jitter AI",
+      "categorySlug": "jitter-ai",
+      "url": "https://jitter.video/template/inward-echo-loop/"
+    },
+    {
+      "title": "Blur: News Stack [iOS]",
+      "description": "An iOS-style news card stack template with blurred card backgrounds. Good for editorial and news app UI demos where you want the design to feel considered.",
+      "categories": [
+        "UI elements",
+        "Blur templates"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/blur-news-stack-ios/"
+    },
+    {
+      "title": "Gradients: Rotating Spheres",
+      "description": "",
+      "categories": [],
+      "primaryCategory": "General",
+      "categorySlug": "general",
+      "url": "https://jitter.video/template/gradients-rotating-spheres/"
+    },
+    {
+      "title": "Cascading Screens",
+      "description": "A template where app or web screens cascade into view in a staggered sequence. Works for multi-screen product presentations and showreels.",
+      "categories": [
+        "Devices",
+        "Showreels"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/cascading-screens/"
+    },
+    {
+      "title": "Gradients: Haze",
+      "description": "A gradient animation template that shifts slowly between colors with a hazy atmospheric quality. Works as a background for brand visuals that need mood without too much movement.",
+      "categories": [
+        "Backgrounds",
+        "Gradient templates"
+      ],
+      "primaryCategory": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "url": "https://jitter.video/template/gradients-haze/"
+    },
+    {
+      "title": "Gooey Effect",
+      "description": "A fluid gooey effect that blends and morphs shapes with a liquid-like animation. Perfect for playful transitions and organic motion graphics.",
+      "categories": [
+        "Jitter AI"
+      ],
+      "primaryCategory": "Jitter AI",
+      "categorySlug": "jitter-ai",
+      "url": "https://jitter.video/template/gooey-effect/"
+    },
+    {
+      "title": "Type Trail",
+      "description": "A typographic trail effect that leaves a motion blur behind animated text. Perfect for kinetic typography and high-energy motion graphics.",
+      "categories": [
+        "Jitter AI",
+        "Text"
+      ],
+      "primaryCategory": "Jitter AI",
+      "categorySlug": "jitter-ai",
+      "url": "https://jitter.video/template/type-trail/"
+    },
+    {
+      "title": "The Track: Session Complete",
+      "description": "An animated session completion template inspired by fitness app UI. Great for workout app promos and any product that wants to celebrate a completed action.",
+      "categories": [
+        "Social media",
+        "The Track"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-track-session-complete/"
+    },
+    {
+      "title": "Ready For Config",
+      "description": "An animated template celebrating Figma Config. Good for Figma community posts and design conference content.",
+      "categories": [],
+      "primaryCategory": "General",
+      "categorySlug": "general",
+      "url": "https://jitter.video/template/ready-for-config/"
+    },
+    {
+      "title": "Liquid Glass Menu: Horizontal",
+      "description": "A horizontal navigation menu template with a liquid glass aesthetic. Perfect for iOS 26-inspired UI demos and modern horizontal navigation showcases.",
+      "categories": [
+        "UI elements",
+        "Buttons",
+        "The Click"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/liquid-glass-menu-horizontal/"
+    },
+    {
+      "title": "The Prompt: Voice Search",
+      "description": "An animated voice search interface template with waveform visualization. Good for AI product demos and voice UI showcases where the moment of speaking is the feature.",
+      "categories": [
+        "UI elements",
+        "Buttons",
+        "The Prompt"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/the-prompt-voice-search/"
+    },
+    {
+      "title": "Sliding Text Reveal",
+      "description": "A text reveal template where words slide in from behind a mask. Great for title sequences and section headers where you want the text to feel deliberate.",
+      "categories": [
+        "Video titles",
+        "Text"
+      ],
+      "primaryCategory": "Video titles",
+      "categorySlug": "video-titles",
+      "url": "https://jitter.video/template/sliding-text-reveal/"
+    },
+    {
+      "title": "Back / Next Buttons",
+      "description": "An animated back and next button template with clear interaction states. Good for UI demos and prototype walkthroughs where navigation is part of what you're showing.",
+      "categories": [
+        "UI elements",
+        "Buttons",
+        "The Click"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/back-next-buttons/"
+    },
+    {
+      "title": "The Edit: Tagline [White]",
+      "description": "A white-themed tagline template with bold type and clean motion. Ideal for brand campaign videos and product presentations with a light aesthetic.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Branding",
+        "Text",
+        "The Edit"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-edit-tagline-white/"
+    },
+    {
+      "title": "Rewind",
+      "description": "A rewind effect animation template with a retro VHS-style aesthetic. Works as a creative transition for nostalgic or retro-themed content.",
+      "categories": [
+        "Showreels"
+      ],
+      "primaryCategory": "Showreels",
+      "categorySlug": "showreels",
+      "url": "https://jitter.video/template/rewind/"
+    },
+    {
+      "title": "Pink Loading Spinner",
+      "description": "A loading spinner template in a soft pink tone. Good for consumer-facing apps and pastel-toned UI demos where even the loading state should feel on-brand.",
+      "categories": [
+        "UI elements"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/pink-loading-spinner/"
+    },
+    {
+      "title": "iMac Cascade [Apple Event]",
+      "description": "A template where an iMac cascades into frame in Apple event style. Ideal for desktop product showcases and tech brand presentations.",
+      "categories": [
+        "Ads"
+      ],
+      "primaryCategory": "Ads",
+      "categorySlug": "ads",
+      "url": "https://jitter.video/template/imac-cascade-apple-event/"
+    },
+    {
+      "title": "Check Icon",
+      "description": "An animated checkmark template that draws itself with a clean stroke. Good for task completion UI and success state presentations.",
+      "categories": [
+        "Icons"
+      ],
+      "primaryCategory": "Icons",
+      "categorySlug": "icons",
+      "url": "https://jitter.video/template/check-icon/"
+    },
+    {
+      "title": "Mirror: Social Media Showcase",
+      "description": "A showcase template where content is reflected symmetrically across a mirrored layout. Works for portfolio reels and brand content with a bold visual structure.",
+      "categories": [
+        "Social media"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/mirror-social-media-showcase/"
+    },
+    {
+      "title": "YouTube Subscribe Button",
+      "description": "An animated subscribe button template with a satisfying click and bell notification effect. Perfect for YouTube channel intros and outros.",
+      "categories": [
+        "Social media",
+        "Buttons"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/youtube-subscribe-button/"
+    },
+    {
+      "title": "Liquid Glass Menu: Vertical",
+      "description": "A vertical navigation menu template with a liquid glass aesthetic and smooth open and close animation. Good for iOS-inspired UI concepts and modern app navigation demos.",
+      "categories": [
+        "UI elements",
+        "Buttons",
+        "The Click"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/liquid-glass-menu-vertical/"
+    },
+    {
+      "title": "Website Promo",
+      "description": "A website promo template with scroll reveals and layered screen motion. Works well for agency reels and client presentations where you want to bring a web design to life.",
+      "categories": [
+        "Websites",
+        "Showreels"
+      ],
+      "primaryCategory": "Websites",
+      "categorySlug": "websites",
+      "url": "https://jitter.video/template/website-promo/"
+    },
+    {
+      "title": "Mobile Showreel",
+      "description": "A full mobile showreel template that moves through app screens and UI moments in sequence. Great for app portfolio presentations and mobile product showcases where you want to show the whole product not just highlights.",
+      "categories": [
+        "Devices",
+        "Showreels"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/mobile-showreel/"
+    },
+    {
+      "title": "Animated Mobile Screens",
+      "description": "A template showing multiple mobile screens animating into view together. Great for app launches and product demos where you want to show the full picture.",
+      "categories": [
+        "Devices",
+        "Showreels"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/animated-mobile-screens/"
+    },
+    {
+      "title": "Blend Modes: Overlay Poster",
+      "description": "A poster template using overlay blend mode effects to layer color and content. Good for editorial motion graphics and promotional content with a graphic quality.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Branding",
+        "Text",
+        "Blend modes"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/blend-modes-overlay-poster/"
+    },
+    {
+      "title": "Like Icon",
+      "description": "An animated like icon template with a smooth activation state. Good for UI kit presentations and social feature demos.",
+      "categories": [
+        "Social media",
+        "Icons"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/like-icon/"
+    },
+    {
+      "title": "Animated Bar Chart",
+      "description": "An animated bar chart template where bars grow from the baseline with clean purposeful timing. Perfect for performance data presentations and metric showcases.",
+      "categories": [
+        "Charts"
+      ],
+      "primaryCategory": "Charts",
+      "categorySlug": "charts",
+      "url": "https://jitter.video/template/animated-bar-chart/"
+    },
+    {
+      "title": "Blur: Article Gallery [iOS]",
+      "description": "An iOS-inspired article gallery template with blurred card backgrounds and a frosted glass feel. Good for editorial app UI demos and news app showcases.",
+      "categories": [
+        "Social media",
+        "UI elements",
+        "Showreels",
+        "Blur templates"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/blur-article-gallery-ios/"
+    },
+    {
+      "title": "The Crust: Animated Menu",
+      "description": "An animated menu template inspired by bakery and café signage. Great for daily specials, new menu launches, and any restaurant highlighting menu items.",
+      "categories": [
+        "Social media",
+        "Text",
+        "The Crust"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-crust-animated-menu/"
+    },
+    {
+      "title": "Blend Modes: Color And Text",
+      "description": "A template where text interacts with colored layers through blend modes creating a printed quality. Good for editorial motion design with a graphic tactile aesthetic.",
+      "categories": [
+        "Branding",
+        "Text",
+        "Blend modes"
+      ],
+      "primaryCategory": "Branding",
+      "categorySlug": "branding",
+      "url": "https://jitter.video/template/blend-modes-color-and-text/"
+    },
+    {
+      "title": "Simple Dot Logo",
+      "description": "A minimal logo animation template built around a single animated dot. Good for brands that prefer a quiet restrained visual identity.",
+      "categories": [
+        "Logos",
+        "Branding"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/simple-dot-logo/"
+    },
+    {
+      "title": "Twitter Logo",
+      "description": "An animated Twitter logo template. Good for social media announcements and platform content.",
+      "categories": [
+        "Logos",
+        "Social media",
+        "Icons"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/twitter-logo/"
+    },
+    {
+      "title": "New Badge",
+      "description": "An animated new badge template with a clean confident reveal. Good for product update announcements and feature callouts.",
+      "categories": [
+        "Social media",
+        "Icons"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/new-badge/"
+    },
+    {
+      "title": "Luma Dot Background",
+      "description": "A luminance-based dot background that reacts to the brightness of your image. Perfect for abstract motion graphics and looping backgrounds.",
+      "categories": [
+        "Jitter AI",
+        "Backgrounds"
+      ],
+      "primaryCategory": "Jitter AI",
+      "categorySlug": "jitter-ai",
+      "url": "https://jitter.video/template/luma-dot-background/"
+    },
+    {
+      "title": "Motion Design: Looped Text",
+      "description": "A text template that scrolls in a continuous loop without a visible seam. Good for marquee effects and compositions that need ongoing typographic motion.",
+      "categories": [
+        "Video titles",
+        "Text"
+      ],
+      "primaryCategory": "Video titles",
+      "categorySlug": "video-titles",
+      "url": "https://jitter.video/template/motion-design-looped-text/"
+    },
+    {
+      "title": "The Edit: Trio",
+      "description": "A three-panel edit template with synchronized motion across all frames. Good for side-by-side product comparisons and triple showcases.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Branding",
+        "The Edit"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-edit-trio/"
+    },
+    {
+      "title": "Rotating Crosses",
+      "description": "A template with cross shapes rotating in a looping animation. Good for geometric pattern backgrounds and abstract visual compositions.",
+      "categories": [
+        "Backgrounds"
+      ],
+      "primaryCategory": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "url": "https://jitter.video/template/rotating-crosses/"
+    },
+    {
+      "title": "Slideshow Loop",
+      "description": "A looping slideshow template that cycles through frames without a visible cut. Great for continuous display screens and social carousels where the content should keep moving.",
+      "categories": [
+        "Showreels"
+      ],
+      "primaryCategory": "Showreels",
+      "categorySlug": "showreels",
+      "url": "https://jitter.video/template/slideshow-loop/"
+    },
+    {
+      "title": "The Vault: Card Reveal",
+      "description": "A payment card animation template with a smooth premium reveal. Great for fintech product launches and banking app showcases where the card itself is the moment.",
+      "categories": [
+        "The Vault"
+      ],
+      "primaryCategory": "The Vault",
+      "categorySlug": "the-vault",
+      "url": "https://jitter.video/template/the-vault-card-reveal/"
+    },
+    {
+      "title": "Counter: Progress Ring",
+      "description": "A circular progress counter that fills a ring as the percentage climbs. Perfect for loading indicators and stat reveals.",
+      "categories": [
+        "UI elements",
+        "Counters"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/counter-progress-ring/"
+    },
+    {
+      "title": "Animated Line Chart: Purple",
+      "description": "A purple-themed animated line chart template. Good for analytics presentations and data visualization content where the standard blue feels too expected.",
+      "categories": [
+        "Charts"
+      ],
+      "primaryCategory": "Charts",
+      "categorySlug": "charts",
+      "url": "https://jitter.video/template/animated-line-chart-purple/"
+    },
+    {
+      "title": "Gallery: Scroll",
+      "description": "An animated gallery template from Rico that scrolls continuously through content. Good for photo portfolios and product browsing experiences where the scroll itself should feel smooth.",
+      "categories": [
+        "Devices",
+        "Showreels"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/gallery-scroll/"
+    },
+    {
+      "title": "Blend Modes: Mode Showcase",
+      "description": "A template showing multiple blend modes applied to overlapping elements.",
+      "categories": [
+        "Branding",
+        "Text",
+        "Blend modes"
+      ],
+      "primaryCategory": "Branding",
+      "categorySlug": "branding",
+      "url": "https://jitter.video/template/blend-modes-mode-showcase/"
+    },
+    {
+      "title": "Orbit: Social Media Showreel",
+      "description": "A showreel template from Rico where content pieces orbit around a central point in a continuous loop. Great for portfolio presentations and social media showcases.",
+      "categories": [
+        "Social media",
+        "Showreels"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/orbit-social-media-showreel/"
+    },
+    {
+      "title": "Adobe Premiere Pro Logo",
+      "description": "An animated Adobe Premiere Pro logo template with a smooth reveal. Good for video editing content and Adobe workflow presentations.",
+      "categories": [
+        "Logos",
+        "Icons"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/adobe-premiere-pro-logo/"
+    },
+    {
+      "title": "Counter: Bold Poster",
+      "description": "An oversized counting number in a poster-style layout. Perfect for event promos and bold, graphic animations.",
+      "categories": [
+        "Social media",
+        "Counters"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/counter-poster/"
+    },
+    {
+      "title": "Counter: Dotted Circle",
+      "description": "A bold counter framed by an animated dotted circle. Great for vibrant stat reveals and playful countdowns.",
+      "categories": [
+        "UI elements",
+        "Counters"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/dotted-counter-circle/"
+    },
+    {
+      "title": "Interactive Button: Trace",
+      "description": "A button template with an outline that draws itself around the edges on press. Good for UI demos and CTA animations that want a hand-drawn quality.",
+      "categories": [
+        "UI elements",
+        "Buttons",
+        "The Click"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/interactive-button-trace/"
+    },
+    {
+      "title": "Instagram Story: Pastel",
+      "description": "A pastel-toned story template with gentle animations that don't compete with the content. Ideal for lifestyle brands and aesthetic-forward social media content.",
+      "categories": [
+        "Social media"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/instagram-story-pastel/"
+    },
+    {
+      "title": "Halftone Effect",
+      "description": "A halftone effect that breaks your visuals into a pattern of animated dots. Great for retro-inspired motion graphics and print-style animations.",
+      "categories": [
+        "Jitter AI",
+        "Ads",
+        "Backgrounds"
+      ],
+      "primaryCategory": "Jitter AI",
+      "categorySlug": "jitter-ai",
+      "url": "https://jitter.video/template/halftone-effect/"
+    },
+    {
+      "title": "Image Stretch Transition",
+      "description": "An image stretch transition that warps and pulls your visuals into the next scene. Great for dynamic video editing and social media reels.",
+      "categories": [
+        "Jitter AI"
+      ],
+      "primaryCategory": "Jitter AI",
+      "categorySlug": "jitter-ai",
+      "url": "https://jitter.video/template/image-stretch-transition/"
+    },
+    {
+      "title": "Sliding Title Reveal [Apple Event]",
+      "description": "A title reveal template inspired by Apple keynote presentation design. Good for premium product announcements and polished presentation openers.",
+      "categories": [
+        "Ads",
+        "Text"
+      ],
+      "primaryCategory": "Ads",
+      "categorySlug": "ads",
+      "url": "https://jitter.video/template/sliding-title-reveal-apple-event/"
+    },
+    {
+      "title": "The Prompt: AI Chat",
+      "description": "An animated AI chat interface template with message-by-message reveals. Great for conversational AI product demos and chatbot feature presentations.",
+      "categories": [
+        "UI elements",
+        "The Prompt"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/the-prompt-ai-chat/"
+    },
+    {
+      "title": "Bold Color List",
+      "description": "A bold list animation that reveals color swatches in a clean row. Ideal for palette showcases and minimal brand presentations.",
+      "categories": [
+        "Branding",
+        "Color palettes"
+      ],
+      "primaryCategory": "Branding",
+      "categorySlug": "branding",
+      "url": "https://jitter.video/template/bold-color-list/"
+    },
+    {
+      "title": "Grainy Color Clamp",
+      "description": "A grainy color clamp effect that maps your footage to a limited color palette. Perfect for editorial and retro-style motion graphics.",
+      "categories": [
+        "Jitter AI",
+        "Ads"
+      ],
+      "primaryCategory": "Jitter AI",
+      "categorySlug": "jitter-ai",
+      "url": "https://jitter.video/template/grainy-color-clamp/"
+    },
+    {
+      "title": "Animated Line Chart: Blue",
+      "description": "A blue-themed animated line chart template that draws itself across the frame. Good for growth metric presentations and analytics dashboards.",
+      "categories": [
+        "Charts"
+      ],
+      "primaryCategory": "Charts",
+      "categorySlug": "charts",
+      "url": "https://jitter.video/template/animated-line-chart-blue/"
+    },
+    {
+      "title": "Gradients: Morphing Shapes",
+      "description": "A template with gradient-filled shapes that slowly morph between forms in a continuous loop. Works as an abstract background or a statement visual element.",
+      "categories": [
+        "Gradient templates"
+      ],
+      "primaryCategory": "Gradient templates",
+      "categorySlug": "gradient-templates",
+      "url": "https://jitter.video/template/gradients-morphing-shapes/"
+    },
+    {
+      "title": "Project Showcase",
+      "description": "A project showcase template from Vendredi Society with elegant animated reveals and a pace that gives the work room to breathe. Great for agency portfolios and creative case studies.",
+      "categories": [
+        "Showreels"
+      ],
+      "primaryCategory": "Showreels",
+      "categorySlug": "showreels",
+      "url": "https://jitter.video/template/project-showcase/"
+    },
+    {
+      "title": "Mobile Gallery: Grid",
+      "description": "A template showing mobile screenshots animating into a grid layout. Good for app portfolio presentations and multi-screen showcases.",
+      "categories": [
+        "Devices",
+        "Showreels"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/mobile-gallery-grid/"
+    },
+    {
+      "title": "Blend Modes: Color Blocks",
+      "description": "A blend mode animation template with layered color blocks that interact to create rich visual depth. Great for abstract backgrounds and brand-forward motion graphics.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Branding",
+        "Showreels",
+        "Blend modes"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/blend-modes-color-blocks/"
+    },
+    {
+      "title": "The Crust: Tagline",
+      "description": "A tagline template inspired by bakery photography. Great for brand statements, \"freshly baked\" promos, and any food brand pairing a strong message with product imagery.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Text",
+        "The Crust"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-crust-tagline/"
+    },
+    {
+      "title": "The Route: Boarding Pass",
+      "description": "An animated digital boarding pass template with a travel-themed UI. Great for travel app demos and aviation product showcases.",
+      "categories": [
+        "Devices",
+        "The Route"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/the-route-boarding-pass/"
+    },
+    {
+      "title": "Before & After: Side By Side",
+      "description": "Before and after images placed side by side for instant comparison. Great for makeovers, product comparisons, and animated progress reels.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Showreels",
+        "Before & After"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/before-after-side-by-side/"
+    },
+    {
+      "title": "The Route: Departures Board",
+      "description": "An animated departures board template with flip-style text revealing destination information. Good for travel product showcases and transport app demos where authenticity matters.",
+      "categories": [
+        "Social media",
+        "Text",
+        "The Route"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-route-departures-board/"
+    },
+    {
+      "title": "The Edit: Poppy",
+      "description": "A vibrant edit template with bright colors and fast transitions. Made for lifestyle brands and social content that wants energy and movement.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Branding",
+        "The Edit"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-edit-poppy/"
+    },
+    {
+      "title": "Feature Sneak Peek",
+      "description": "A teaser template from Vendredi Society that partially reveals an upcoming feature. Good for pre-launch social content where you want to build anticipation without giving everything away.",
+      "categories": [],
+      "primaryCategory": "General",
+      "categorySlug": "general",
+      "url": "https://jitter.video/template/feature-sneak-peek/"
+    },
+    {
+      "title": "Bar Chart: Skyline",
+      "description": "A chart with bars that rise and settle. Great for animated data stories, dashboards, and stat reveals.",
+      "categories": [
+        "Charts"
+      ],
+      "primaryCategory": "Charts",
+      "categorySlug": "charts",
+      "url": "https://jitter.video/template/bar-chart-skyline/"
+    },
+    {
+      "title": "Counter: Halftone Poster",
+      "description": "A large halftone counter styled like a print event poster. Ideal for editorial layouts and graphic countdown designs.",
+      "categories": [
+        "Social media",
+        "Counters"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/halftone-counter-poster/"
+    },
+    {
+      "title": "Animated Repeater",
+      "description": "An animated repeater that multiplies and sequences elements into a rhythmic motion pattern. Great for abstract backgrounds and branded motion graphics.",
+      "categories": [
+        "Jitter AI",
+        "Text",
+        "Backgrounds"
+      ],
+      "primaryCategory": "Jitter AI",
+      "categorySlug": "jitter-ai",
+      "url": "https://jitter.video/template/animated-repeater/"
+    },
+    {
+      "title": "The Track: Animated Metrics",
+      "description": "A fitness app showcase with animated stats and data points. Perfect for product promos and feature highlight reels.",
+      "categories": [
+        "The Track"
+      ],
+      "primaryCategory": "The Track",
+      "categorySlug": "the-track",
+      "url": "https://jitter.video/template/the-track-app-showcase/"
+    },
+    {
+      "title": "The Route: Cities",
+      "description": "A route map template that draws an animated path between city destinations. Perfect for travel apps and location-based content where the journey is part of the story.",
+      "categories": [
+        "Social media",
+        "Text",
+        "The Route"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-route-cities/"
+    },
+    {
+      "title": "The Route: New Destination",
+      "description": "A template where a route path extends to reveal a new destination. Good for travel app feature launches and destination reveals.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "The Route"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-route-new-destination/"
+    },
+    {
+      "title": "Small Waves",
+      "description": "A subtle looping wave animation template. Works as a calm background element for brand content and ambient visuals.",
+      "categories": [
+        "Backgrounds"
+      ],
+      "primaryCategory": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "url": "https://jitter.video/template/small-waves/"
+    },
+    {
+      "title": "Stacked Donut Chart",
+      "description": "A template with multiple donut chart rings stacked and animated in sequence. Good for multi-category data visualization and analytics UI presentations.",
+      "categories": [
+        "Charts"
+      ],
+      "primaryCategory": "Charts",
+      "categorySlug": "charts",
+      "url": "https://jitter.video/template/stacked-donut-chart/"
+    },
+    {
+      "title": "Cursor",
+      "description": "An animated cursor template from Luc Chaissac with custom click states and movement trails. Good for web UI demos and interactive design presentations where the cursor itself is part of the story.",
+      "categories": [
+        "Icons"
+      ],
+      "primaryCategory": "Icons",
+      "categorySlug": "icons",
+      "url": "https://jitter.video/template/cursor/"
+    },
+    {
+      "title": "5 Stars: Move Up",
+      "description": "An animated five-star rating template where stars rise into frame. Good for rating reveals and customer feedback showcases.",
+      "categories": [
+        "Icons"
+      ],
+      "primaryCategory": "Icons",
+      "categorySlug": "icons",
+      "url": "https://jitter.video/template/5-stars-move-up/"
+    },
+    {
+      "title": "Sliding Smartphones",
+      "description": "A template showing multiple smartphones sliding into frame from different directions. A solid format for mobile product launches where you want to show several screens at once.",
+      "categories": [
+        "Devices",
+        "Showreels"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/sliding-smartphones/"
+    },
+    {
+      "title": "Logo Tap: Color Reveal",
+      "description": "A tap-triggered animation that bursts a logo into its color palette. Perfect for brand intros and interactive logo reveals.",
+      "categories": [
+        "Logos",
+        "Branding",
+        "Color palettes"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/logo-tap-color-reveal/"
+    },
+    {
+      "title": "Animated Stripes",
+      "description": "A template with animated stripes flowing across the composition in a continuous loop. Good for energetic backgrounds and motion graphics with a sporty feel.",
+      "categories": [
+        "Backgrounds"
+      ],
+      "primaryCategory": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "url": "https://jitter.video/template/animated-stripes/"
+    },
+    {
+      "title": "Interactive Badges",
+      "description": "An animated badge template where badges light up and react. Works great for achievement systems and gamified UI demonstrations.",
+      "categories": [
+        "UI elements"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/interactive-badges/"
+    },
+    {
+      "title": "The Edit: Tagline [Dark]",
+      "description": "A dark-themed tagline template with bold typography and a clean reveal motion. Works for brand campaign videos and product launches with a dark aesthetic.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Branding",
+        "Text",
+        "The Edit"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-edit-tagline-dark/"
+    },
+    {
+      "title": "The Vault: Card Features",
+      "description": "An animated card UI template that reveals features in a structured layered layout. Great for fintech product demos and subscription plan presentations.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Text",
+        "The Vault"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-vault-card-features/"
+    },
+    {
+      "title": "Instagram Story: 3D Hand",
+      "description": "A story template featuring an animated 3D hand element. Good for product interaction demos and social content that wants a tactile feel.",
+      "categories": [
+        "Social media"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/instagram-story-3d-hand/"
+    },
+    {
+      "title": "Instagram Like",
+      "description": "An animated Instagram like template with a heart burst effect. Perfect for social media engagement demos and UI presentations.",
+      "categories": [
+        "Social media",
+        "Icons",
+        "Buttons"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/instagram-like/"
+    },
+    {
+      "title": "Stack: Payment Cards",
+      "description": "",
+      "categories": [],
+      "primaryCategory": "General",
+      "categorySlug": "general",
+      "url": "https://jitter.video/template/stack-payment-cards/"
+    },
+    {
+      "title": "Animated Feature List",
+      "description": "A feature list template where items animate into view one at a time. Perfect for product pages and pitch content with multiple points to cover clearly.",
+      "categories": [
+        "Video titles",
+        "Text"
+      ],
+      "primaryCategory": "Video titles",
+      "categorySlug": "video-titles",
+      "url": "https://jitter.video/template/animated-feature-list/"
+    },
+    {
+      "title": "Spiral: Social Media Showcase",
+      "description": "A showcase template where content enters the frame with a spiral motion. Good for social reels and portfolio content that needs a bit more visual energy.",
+      "categories": [
+        "Social media"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/spiral-social-media-showcase/"
+    },
+    {
+      "title": "Web Screens: Grid",
+      "description": "A template presenting website screenshots in an animated grid. Good for showing multiple web designs or product features side by side.",
+      "categories": [
+        "Devices",
+        "Showreels"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/web-screens-grid/"
+    },
+    {
+      "title": "Spotify Logo",
+      "description": "An animated Spotify logo template. Great for music-related content and playlist promotion posts.",
+      "categories": [
+        "Logos",
+        "Icons"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/spotify-logo/"
+    },
+    {
+      "title": "Counter: Pixel",
+      "description": "A pixelated counter rendered on an animated halftone dot grid. Great for retro-style motion graphics and bold poster animations.",
+      "categories": [
+        "Counters"
+      ],
+      "primaryCategory": "Counters",
+      "categorySlug": "counters",
+      "url": "https://jitter.video/template/counter-pixel/"
+    },
+    {
+      "title": "Share Your Work",
+      "description": "A social media template made by Fons Mans for sharing creative work. Clean layout and simple motion that lets the work speak for itself.",
+      "categories": [
+        "Showreels"
+      ],
+      "primaryCategory": "Showreels",
+      "categorySlug": "showreels",
+      "url": "https://jitter.video/template/share-your-work/"
+    },
+    {
+      "title": "Themes: Animated Gallery",
+      "description": "An animated gallery template that moves through multiple visual themes in sequence. Good for design system presentations and theme picker UI demos.",
+      "categories": [
+        "Backgrounds",
+        "Showreels"
+      ],
+      "primaryCategory": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "url": "https://jitter.video/template/themes-animated-gallery/"
+    },
+    {
+      "title": "The Track: Personal Record",
+      "description": "An animated fitness template that captures the moment a user hits a personal record. Perfect for health and workout app promos where the reward state is part of the story.",
+      "categories": [
+        "Social media",
+        "The Track"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-track-personal-record/"
+    },
+    {
+      "title": "Cascading Mobile Screens",
+      "description": "A template with mobile screens cascading into view with a staggered motion. Good for app showcases and portfolio presentations.",
+      "categories": [
+        "Devices",
+        "Showreels"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/cascading-mobile-screens/"
+    },
+    {
+      "title": "Holographic Logo",
+      "description": "A holographic logo animation that renders your brand mark with a shimmering, iridescent foil effect. Perfect for premium product reveals and high-end brand animations.",
+      "categories": [
+        "Jitter AI",
+        "Logos",
+        "Branding"
+      ],
+      "primaryCategory": "Jitter AI",
+      "categorySlug": "jitter-ai",
+      "url": "https://jitter.video/template/holographic-logo/"
+    },
+    {
+      "title": "Counter: 1,000 Figma Plugin Installs",
+      "description": "An animated counter template celebrating a milestone number. Good for product growth announcements and community milestone posts.",
+      "categories": [
+        "Text"
+      ],
+      "primaryCategory": "Text",
+      "categorySlug": "text",
+      "url": "https://jitter.video/template/counter-1-000-figma-plugin-installs/"
+    },
+    {
+      "title": "Tilted Text Snap",
+      "description": "A snappy animated text template where each line rotates in at a slight tilt and settles into place. Great for editorial promos and any brand delivering a punchy, high-energy message.",
+      "categories": [
+        "Video titles",
+        "Ads",
+        "Text",
+        "Custom text effects"
+      ],
+      "primaryCategory": "Video titles",
+      "categorySlug": "video-titles",
+      "url": "https://jitter.video/template/tilted-text-snap/"
+    },
+    {
+      "title": "Google Play Badge",
+      "description": "An animated Google Play badge template. Good for Android app launches and cross-platform product promotions.",
+      "categories": [
+        "Icons",
+        "Buttons"
+      ],
+      "primaryCategory": "Icons",
+      "categorySlug": "icons",
+      "url": "https://jitter.video/template/google-play-badge/"
+    },
+    {
+      "title": "Black Social Handle",
+      "description": "A dark-themed lower-third template for displaying a social media handle over video. Simple and easy to adapt to any brand.",
+      "categories": [
+        "Social media",
+        "Icons",
+        "Buttons"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/black-social-handle/"
+    },
+    {
+      "title": "The Prompt: Text To Image",
+      "description": "An animated UI template showing a text-to-image AI interface from prompt to output. Great for generative AI product demos where showing the moment of creation is the most convincing argument.",
+      "categories": [
+        "Ads",
+        "UI elements",
+        "Text",
+        "The Prompt"
+      ],
+      "primaryCategory": "Ads",
+      "categorySlug": "ads",
+      "url": "https://jitter.video/template/the-prompt-text-to-image/"
+    },
+    {
+      "title": "Search Bar Reveal",
+      "description": "A template where a search bar expands into frame with a clean reveal. Ideal for app UI demos and search feature presentations.",
+      "categories": [
+        "UI elements",
+        "The Click"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/search-bar-reveal/"
+    },
+    {
+      "title": "The Vault: Contactless Payment",
+      "description": "An animated template showing a contactless payment tap interaction. Perfect for fintech product demos and banking app showcases where you want the experience to feel smooth.",
+      "categories": [
+        "Devices",
+        "UI elements",
+        "The Vault"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/the-vault-contactless-payment/"
+    },
+    {
+      "title": "Color Cards: Stack",
+      "description": "A stacking card animation that piles color swatches into a clean grid. Ideal for palette displays and design system presentations.",
+      "categories": [
+        "Branding",
+        "Color palettes"
+      ],
+      "primaryCategory": "Branding",
+      "categorySlug": "branding",
+      "url": "https://jitter.video/template/color-cards-stack/"
+    },
+    {
+      "title": "Gradients: Vertical Sweep",
+      "description": "A gradient animation template with a vertical sweep that moves through the frame in a loop. Works well as an animated background for brand and social content.",
+      "categories": [
+        "Backgrounds",
+        "Gradient templates"
+      ],
+      "primaryCategory": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "url": "https://jitter.video/template/gradients-vertical-sweep/"
+    },
+    {
+      "title": "Circular Loader",
+      "description": "A circular loading indicator template from Studio Size with smooth steady animation. Good for app loading screens and UI demos.",
+      "categories": [
+        "UI elements"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/circular-loader/"
+    },
+    {
+      "title": "Gradients: Diagonal Sweep",
+      "description": "A gradient animation template with a diagonal sweep that moves across the frame in a loop. Works well as an animated background for brand content and social media.",
+      "categories": [
+        "Backgrounds",
+        "Gradient templates"
+      ],
+      "primaryCategory": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "url": "https://jitter.video/template/gradients-diagonal-sweep/"
+    },
+    {
+      "title": "Animated Photo Gallery",
+      "description": "An animated photo gallery template with smooth transitions between images. Great for photography portfolios and visual storytelling.",
+      "categories": [
+        "Devices",
+        "Showreels"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/animated-photo-gallery/"
+    },
+    {
+      "title": "Color Cards: Cascade",
+      "description": "A cascading card animation that drops color swatches in sequence. Great for palette walkthroughs and layered brand reveals.",
+      "categories": [
+        "Branding",
+        "Color palettes"
+      ],
+      "primaryCategory": "Branding",
+      "categorySlug": "branding",
+      "url": "https://jitter.video/template/color-cards-cascade/"
+    },
+    {
+      "title": "Instagram Story: 3 Horizontal Images",
+      "description": "A story template with three horizontal images and animated reveals. Good for photo dumps and lifestyle content that wants a bit of structure.",
+      "categories": [
+        "Social media"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/instagram-story-3-horizontal-images/"
+    },
+    {
+      "title": "Circle Cascade",
+      "description": "A template where circles cascade into view in a staggered sequence. Works for animated intros and abstract visual sequences with a satisfying rhythm.",
+      "categories": [
+        "Backgrounds"
+      ],
+      "primaryCategory": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "url": "https://jitter.video/template/circle-cascade/"
+    },
+    {
+      "title": "Morph: Weather Icons",
+      "description": "A template where weather icons morph smoothly between states. Good for weather app UI demos and forecast feature showcases.",
+      "categories": [
+        "UI elements",
+        "Icons",
+        "Morph"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/morph-animated-weather-icons/"
+    },
+    {
+      "title": "Blog Post",
+      "description": "An animated blog post layout template where text and images reveal as if being scrolled through for the first time. Perfect for editorial content demos and publication showcases.",
+      "categories": [
+        "Websites"
+      ],
+      "primaryCategory": "Websites",
+      "categorySlug": "websites",
+      "url": "https://jitter.video/template/blog-post/"
+    },
+    {
+      "title": "Blend Modes: Type Blend",
+      "description": "A typography template that uses blend modes to layer text over imagery in an interesting way. Good for editorial motion design and brand films where type and visuals need to work together.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Branding",
+        "Text",
+        "Blend modes"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/blend-modes-type-blend/"
+    },
+    {
+      "title": "Blend Modes: Collage Shuffle",
+      "description": "A template where a collage of images shuffles through blend mode transitions. Good for editorial motion graphics and dynamic portfolio presentations.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Branding",
+        "Showreels",
+        "Blend modes"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/blend-modes-collage-shuffle/"
+    },
+    {
+      "title": "Blend Modes: Circle Stack",
+      "description": "A template with circles stacked and layered using blend mode effects. Creates an abstract visual that works well for experimental motion design and brand content.",
+      "categories": [
+        "Blend modes"
+      ],
+      "primaryCategory": "Blend modes",
+      "categorySlug": "blend-modes",
+      "url": "https://jitter.video/template/blend-modes-circle-stack/"
+    },
+    {
+      "title": "Stacked Bar Chart",
+      "description": "An animated stacked bar chart template showing multiple data series building together. Good for comparative analytics and business intelligence presentations.",
+      "categories": [
+        "Charts"
+      ],
+      "primaryCategory": "Charts",
+      "categorySlug": "charts",
+      "url": "https://jitter.video/template/stacked-bar-chart/"
+    },
+    {
+      "title": "Dancing Dots",
+      "description": "A looping animation template where dots bounce in a playful rhythmic pattern. Good for loading states and animated backgrounds.",
+      "categories": [
+        "Backgrounds"
+      ],
+      "primaryCategory": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "url": "https://jitter.video/template/dancing-dots/"
+    },
+    {
+      "title": "Animated iPhone Mockup",
+      "description": "An iPhone mockup template with animated UI content on screen. Great for app store previews and mobile product demos where a static screenshot isn't enough.",
+      "categories": [
+        "Devices",
+        "Showreels"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/animated-iphone-mockup/"
+    },
+    {
+      "title": "Animated Donut Chart",
+      "description": "A standard animated donut chart template that fills its ring with smooth motion. Good for progress indicators and data visualization UI.",
+      "categories": [
+        "Charts"
+      ],
+      "primaryCategory": "Charts",
+      "categorySlug": "charts",
+      "url": "https://jitter.video/template/animated-donut-chart/"
+    },
+    {
+      "title": "Logo: Sliding Name",
+      "description": "A logo animation template where the brand name slides into frame alongside the mark. Works well for video openers and brand intros.",
+      "categories": [
+        "Logos"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/logo-sliding-name/"
+    },
+    {
+      "title": "Twitch Logo",
+      "description": "An animated Twitch logo template. Good for streaming announcements and gaming content.",
+      "categories": [
+        "Logos",
+        "Social media",
+        "Icons"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/twitch-logo/"
+    },
+    {
+      "title": "Loading Spinner: Infinite Loop",
+      "description": "A clean infinitely looping loading spinner template. Good for app loading states and UI placeholder animations where the wait should feel designed.",
+      "categories": [
+        "UI elements"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/loading-spinner-infinite-loop/"
+    },
+    {
+      "title": "Nike CURV Logo",
+      "description": "A Nike CURV logo animation template by Rico. A useful reference for logo animation work that goes beyond a basic reveal.",
+      "categories": [
+        "Logos",
+        "Branding"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/nike-curv-logo/"
+    },
+    {
+      "title": "Instagram Story: Browse More",
+      "description": "A story template with an animated swipe-up prompt. Great to use for driving content discovery and directing traffic from stories.",
+      "categories": [
+        "Social media"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/instagram-story-browse-more/"
+    },
+    {
+      "title": "Project Reveal",
+      "description": "A reveal template from Vendredi Society that builds gradually before showing the work. Good for portfolio drops and project announcements where you want to create a sense of anticipation.",
+      "categories": [
+        "Social media",
+        "Showreels"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/project-reveal/"
+    },
+    {
+      "title": "Animated Web Screens",
+      "description": "A template from Vendredi Society showing web browser screens animating into view with clean motion. Works great for digital agency portfolios and website product showcases.",
+      "categories": [
+        "Devices",
+        "Showreels"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/animated-web-screens/"
+    },
+    {
+      "title": "Stretch",
+      "description": "An animation template from Antinomy where elements stretch and snap back with an elastic quality. Works for expressive UI transitions and motion design that wants to feel a bit more physical.",
+      "categories": [
+        "Text"
+      ],
+      "primaryCategory": "Text",
+      "categorySlug": "text",
+      "url": "https://jitter.video/template/stretch/"
+    },
+    {
+      "title": "Animated Cards",
+      "description": "An animated card template from Rico where cards reveal with smooth expressive motion. Great for feature showcases and content feed presentations.",
+      "categories": [
+        "Showreels"
+      ],
+      "primaryCategory": "Showreels",
+      "categorySlug": "showreels",
+      "url": "https://jitter.video/template/animated-cards/"
+    },
+    {
+      "title": "The Track: Slideshow",
+      "description": "A slideshow that cycles through product shots in sequence. Ideal for product reveals and lookbooks by sports and fitness brands..",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Branding",
+        "Showreels",
+        "The Track"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-track-slideshow/"
+    },
+    {
+      "title": "The Harvest: Orange Float",
+      "description": "A vibrant animation where an orange floats between a stacked serif headline. Perfect for beverage ads and fresh, colorful campaigns by food and drink brands.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Branding",
+        "Text",
+        "The Harvest"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-harvest-orange-float/"
+    },
+    {
+      "title": "Like Badge",
+      "description": "An animated like counter template with a pop animation. Good for engagement metric showcases and social proof content.",
+      "categories": [
+        "Social media",
+        "Icons"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/like-badge/"
+    },
+    {
+      "title": "YouTube Logo",
+      "description": "An animated YouTube logo template. Good for channel intros and video platform content.",
+      "categories": [
+        "Logos",
+        "Social media",
+        "Icons"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/youtube-logo/"
+    },
+    {
+      "title": "Minimalist Website",
+      "description": "A minimal animated website template with refined transitions and careful use of space. Good for portfolio sites and design-forward product presentations.",
+      "categories": [
+        "Websites"
+      ],
+      "primaryCategory": "Websites",
+      "categorySlug": "websites",
+      "url": "https://jitter.video/template/minimalist-website/"
+    },
+    {
+      "title": "Thank You Config",
+      "description": "An animated thank you card template for Figma Config. Good for post-conference community posts and event recap content.",
+      "categories": [],
+      "primaryCategory": "General",
+      "categorySlug": "general",
+      "url": "https://jitter.video/template/thank-you-config/"
+    },
+    {
+      "title": "Mobile Screens Reveal",
+      "description": "A template where mobile screens reveal dramatically from off-screen with a cinematic entrance. Perfect for app launch announcements and product teasers.",
+      "categories": [
+        "Devices",
+        "Showreels"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/mobile-screens-reveal/"
+    },
+    {
+      "title": "Adobe Illustrator Logo",
+      "description": "An animated Adobe Illustrator logo template. Good for design process videos and Adobe tool presentations.",
+      "categories": [
+        "Logos",
+        "Icons"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/adobe-illustrator-logo/"
+    },
+    {
+      "title": "Gradients: Petals",
+      "description": "A looping gradient animation template with soft organic shapes drifting and blending into each other. Works well as a background for brand content or social media posts that need a bit of visual warmth.",
+      "categories": [
+        "Gradient templates"
+      ],
+      "primaryCategory": "Gradient templates",
+      "categorySlug": "gradient-templates",
+      "url": "https://jitter.video/template/gradients-petals/"
+    },
+    {
+      "title": "Rotating Cards",
+      "description": "A card animation template where cards flip into view one by one. Great for presenting features or pricing tiers where a reveal adds something to the experience.",
+      "categories": [
+        "Showreels"
+      ],
+      "primaryCategory": "Showreels",
+      "categorySlug": "showreels",
+      "url": "https://jitter.video/template/rotating-cards/"
+    },
+    {
+      "title": "Config Logo",
+      "description": "",
+      "categories": [],
+      "primaryCategory": "General",
+      "categorySlug": "general",
+      "url": "https://jitter.video/template/config-logo/"
+    },
+    {
+      "title": "Button Hover Interaction",
+      "description": "",
+      "categories": [],
+      "primaryCategory": "General",
+      "categorySlug": "general",
+      "url": "https://jitter.video/template/button-hover-interaction/"
+    },
+    {
+      "title": "Morph: Animated Face",
+      "description": "A face animation template that morphs between different expressions. Good for character animation and expressive brand mascot content.",
+      "categories": [
+        "Morph"
+      ],
+      "primaryCategory": "Morph",
+      "categorySlug": "morph",
+      "url": "https://jitter.video/template/morph-animated-face/"
+    },
+    {
+      "title": "View Cart Button",
+      "description": "An animated cart button template with a satisfying interaction state. Good for e-commerce UI demos and shopping app presentations.",
+      "categories": [
+        "UI elements",
+        "Buttons",
+        "The Click"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/view-cart-button/"
+    },
+    {
+      "title": "Instagram Interactions",
+      "description": "An animated template showing Instagram interaction elements like likes and comments appearing in sequence. Good for social media tutorial content and engagement metric showcases.",
+      "categories": [
+        "Social media",
+        "Icons",
+        "Buttons"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/instagram-interactions/"
+    },
+    {
+      "title": "Text Scramble",
+      "description": "An animated text template inspired by streaming platform teasers. Great for entertainment drops and any brand building anticipation for a release.",
+      "categories": [
+        "Video titles",
+        "Ads",
+        "Text",
+        "Custom text effects"
+      ],
+      "primaryCategory": "Video titles",
+      "categorySlug": "video-titles",
+      "url": "https://jitter.video/template/text-scramble/"
+    },
+    {
+      "title": "Text Message [iOS]",
+      "description": "An iOS text message template where chat bubbles appear in a realistic conversation sequence. Good for messaging UI mockups and narrative social content.",
+      "categories": [
+        "Devices"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/text-message-ios/"
+    },
+    {
+      "title": "Rotating Squares",
+      "description": "A template with squares rotating in place in a looping animation. Great for geometric backgrounds and abstract motion design.",
+      "categories": [
+        "Backgrounds"
+      ],
+      "primaryCategory": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "url": "https://jitter.video/template/rotating-squares/"
+    },
+    {
+      "title": "Elastic Text",
+      "description": "A bold, playful stretch-and-snap text animation template. Great for mood-driven social posts and any brand with a casual, punchy voice.",
+      "categories": [
+        "Video titles",
+        "Text",
+        "Custom text effects"
+      ],
+      "primaryCategory": "Video titles",
+      "categorySlug": "video-titles",
+      "url": "https://jitter.video/template/elastic-text/"
+    },
+    {
+      "title": "The Track: Poster",
+      "description": "A motivational poster animation pairing big type with athlete imagery. Perfect for campaign hero shots and sports brand promos.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Branding",
+        "The Track"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-track-poster/"
+    },
+    {
+      "title": "Blur: Bubbles",
+      "description": "A template with soft blurred bubble shapes floating in a looping composition. Works as an ambient background for UI content and visual overlays that need a gentle layered feel.",
+      "categories": [
+        "Social media",
+        "Blur templates"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/blur-bubbles/"
+    },
+    {
+      "title": "Blur: Bubbles & Carousel",
+      "description": "A template combining softly blurred bubble shapes in the background with a content carousel in the foreground. Works for lifestyle brand content and UI showcases that need a layered feel.",
+      "categories": [
+        "Social media",
+        "Showreels",
+        "Blur templates"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/blur-bubbles-carousel/"
+    },
+    {
+      "title": "Drop It Like It's Hot: Mask",
+      "description": "A mask-based animation template from Savee with bold kinetic motion. Perfect for creative agency showreels and high-impact brand content.",
+      "categories": [
+        "Social media",
+        "Showreels"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/drop-it-like-it-s-hot-mask/"
+    },
+    {
+      "title": "Zero Gravity: Floating Cards",
+      "description": "",
+      "categories": [
+        "Showreels"
+      ],
+      "primaryCategory": "Showreels",
+      "categorySlug": "showreels",
+      "url": "https://jitter.video/template/zero-gravity-floating-cards/"
+    },
+    {
+      "title": "Floating Action Menu",
+      "description": "An animated floating action button template that expands to reveal a menu of options. Good for mobile UI demos and app navigation presentations.",
+      "categories": [
+        "UI elements",
+        "Buttons",
+        "The Click"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/floating-action-menu/"
+    },
+    {
+      "title": "Bento Grid",
+      "description": "A bento grid template where animated cells reveal content in a structured sequence. Great for product showcases and portfolio presentations where you have a lot to show in one composition.",
+      "categories": [
+        "Showreels"
+      ],
+      "primaryCategory": "Showreels",
+      "categorySlug": "showreels",
+      "url": "https://jitter.video/template/bento-grid/"
+    },
+    {
+      "title": "Glow Button",
+      "description": "A button animation template with a soft ambient glow that pulses around it. Great for CTA highlights in product videos and UI demos.",
+      "categories": [
+        "UI elements",
+        "Buttons",
+        "The Click"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/glow-button/"
+    },
+    {
+      "title": "Simple Notification [iOS]",
+      "description": "An iOS notification animation template with a realistic slide-in motion. Perfect for app demos and UI presentations where the notification needs to feel like it came straight from the system.",
+      "categories": [
+        "Devices",
+        "UI elements"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/simple-notification-ios/"
+    },
+    {
+      "title": "Dribbble Logo",
+      "description": "An animated Dribbble logo template. Good for design community posts and portfolio launch announcements.",
+      "categories": [
+        "Logos",
+        "Icons"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/dribbble-logo/"
+    },
+    {
+      "title": "Instagram Story: 4 Images",
+      "description": "A story template with four images in a dynamic animated layout. Good for collections and multi-product features where editing down to one image isn't an option.",
+      "categories": [
+        "Social media"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/instagram-story-4-images/"
+    },
+    {
+      "title": "Color Cards: Expand",
+      "description": "Animated color swatches that expand and collapse. Perfect for palette showcases and brand style guides.",
+      "categories": [
+        "Branding",
+        "Color palettes"
+      ],
+      "primaryCategory": "Branding",
+      "categorySlug": "branding",
+      "url": "https://jitter.video/template/color-cards-expand/"
+    },
+    {
+      "title": "Image Carousel: Parallax",
+      "description": "A carousel template where images move at slightly different speeds to create a parallax depth effect. Good for editorial slideshows and photo presentations that would feel flat with a standard transition.",
+      "categories": [
+        "Social media"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/image-carousel-parallax/"
+    },
+    {
+      "title": "Linear Cards",
+      "description": "An animated card template with minimal motion and a clean aesthetic inspired by Linear. A natural fit for SaaS and developer tool showcases.",
+      "categories": [
+        "Showreels"
+      ],
+      "primaryCategory": "Showreels",
+      "categorySlug": "showreels",
+      "url": "https://jitter.video/template/linear-cards/"
+    },
+    {
+      "title": "Button: Hover Effect",
+      "description": "An animated button template with a stylish hover state. Good for web UI demos and interactive design presentations where small interaction details matter.",
+      "categories": [
+        "UI elements",
+        "Buttons"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/button-hover-effect/"
+    },
+    {
+      "title": "Animated Text Messages",
+      "description": "An animated chat template where text message bubbles appear in a conversation sequence. Great for messaging app UI mockups and social content that tells a story through dialogue.",
+      "categories": [
+        "Devices",
+        "Social media",
+        "Text"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/animated-text-messages/"
+    },
+    {
+      "title": "WhatsApp Messages",
+      "description": "An animated messaging template where chat bubbles appear in a conversation sequence. Perfect for messaging app UI mockups and social storytelling.",
+      "categories": [
+        "Devices"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/whatsapp-messages/"
+    },
+    {
+      "title": "Round Logo: Ripple",
+      "description": "A logo animation template where a ripple radiates outward from the mark on reveal. Good for brand intros and event openers.",
+      "categories": [
+        "Logos",
+        "Branding"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/round-logo-ripple/"
+    },
+    {
+      "title": "The Edit: Split Reveal",
+      "description": "A split-screen template that opens up to reveal content behind it. Works for dramatic product launches and cinematic title sequences.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Branding",
+        "The Edit"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-edit-split-reveal/"
+    },
+    {
+      "title": "Rotating Mobile Screens: Black & White",
+      "description": "A template showing mobile screens rotating in a black and white palette. Good for editorial-style app showcases and design portfolio reels where you want stronger visual contrast.",
+      "categories": [
+        "Devices",
+        "Showreels"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/rotating-mobile-screens-black-white/"
+    },
+    {
+      "title": "Instagram Story: 2 Square Images",
+      "description": "A story template with two square images side by side and animated transitions. Good for comparison posts and paired product showcases.",
+      "categories": [
+        "Social media"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/instagram-story-2-square-images/"
+    },
+    {
+      "title": "The Route: iOS Flight Tracker",
+      "description": "An animated iOS flight tracker template with route visualization and real-time-style data. Good for travel and aviation app demos.",
+      "categories": [
+        "Devices",
+        "The Route"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/the-route-ios-flight-tracker/"
+    },
+    {
+      "title": "Appear",
+      "description": "A minimal reveal animation template from Antinomy where elements appear with a quiet clean entrance. Works for subtle UI transitions and text reveals where you don't want the animation to steal focus.",
+      "categories": [
+        "Text"
+      ],
+      "primaryCategory": "Text",
+      "categorySlug": "text",
+      "url": "https://jitter.video/template/appear/"
+    },
+    {
+      "title": "The Vault: Digital Wallet",
+      "description": "An animated digital wallet UI template showing card management and balance screens. Great for banking and fintech app demos that need to feel considered and credible.",
+      "categories": [
+        "Devices",
+        "Social media",
+        "UI elements",
+        "The Vault"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/the-vault-digital-wallet/"
+    },
+    {
+      "title": "TikTok Logo",
+      "description": "An animated TikTok logo template. Good for TikTok-related content and social media campaigns.",
+      "categories": [
+        "Logos",
+        "Social media",
+        "Icons"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/tiktok-logo/"
+    },
+    {
+      "title": "Text Extrusion",
+      "description": "A text extrusion effect that adds depth and dimension to animated typography. Perfect for titles, logos, and 3D-style motion graphics.",
+      "categories": [
+        "Jitter AI",
+        "Logos",
+        "Video titles",
+        "Text"
+      ],
+      "primaryCategory": "Jitter AI",
+      "categorySlug": "jitter-ai",
+      "url": "https://jitter.video/template/text-extrusion/"
+    },
+    {
+      "title": "View Cart Button: Split",
+      "description": "A split-variant cart button animation template with a dynamic interaction state. Good for e-commerce UI demos where the add-to-cart moment deserves more than a simple tap.",
+      "categories": [
+        "UI elements",
+        "Buttons",
+        "The Click"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/view-cart-button-split/"
+    },
+    {
+      "title": "Landing Page: Blocks",
+      "description": "An animated landing page template where content blocks reveal in sequence. Great for SaaS demos and website design presentations where you want to walk a viewer through the product clearly.",
+      "categories": [
+        "Websites"
+      ],
+      "primaryCategory": "Websites",
+      "categorySlug": "websites",
+      "url": "https://jitter.video/template/landing-page-blocks/"
+    },
+    {
+      "title": "Web Gallery: Grid",
+      "description": "A template presenting website designs in an animated grid. Great for web design portfolios and agency case studies.",
+      "categories": [
+        "Devices",
+        "Showreels"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/web-gallery-grid/"
+    },
+    {
+      "title": "Purple Toggle",
+      "description": "A purple-themed toggle template with a smooth state change animation. Good for UI kit showcases and settings interface demos.",
+      "categories": [
+        "UI elements",
+        "Buttons",
+        "The Click"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/purple-toggle/"
+    },
+    {
+      "title": "Card Flip",
+      "description": "A smooth card flip animation that reveals content with a 3D rotation effect. Perfect for product showcases, app UI animations, and interactive mockups.",
+      "categories": [
+        "Jitter AI"
+      ],
+      "primaryCategory": "Jitter AI",
+      "categorySlug": "jitter-ai",
+      "url": "https://jitter.video/template/card-flip/"
+    },
+    {
+      "title": "Gradients: Animated List",
+      "description": "A list template where each item has its own animated gradient treatment. Ideal for feature lists and visual menus where color adds hierarchy.",
+      "categories": [
+        "Text",
+        "Gradient templates"
+      ],
+      "primaryCategory": "Text",
+      "categorySlug": "text",
+      "url": "https://jitter.video/template/gradients-animated-list/"
+    },
+    {
+      "title": "Animated App List",
+      "description": "A template showing a list of app items staggering into view one after another. Good for app collection showcases and feature list animations.",
+      "categories": [
+        "Devices",
+        "UI elements"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/animated-app-list/"
+    },
+    {
+      "title": "Holo",
+      "description": "A holographic shimmer animation template from Luc Chaissac with iridescent color shifts. Good for premium product showcases and brand content that wants a distinctive futuristic quality.",
+      "categories": [],
+      "primaryCategory": "General",
+      "categorySlug": "general",
+      "url": "https://jitter.video/template/holo/"
+    },
+    {
+      "title": "Instagram Story: 3 Square Images",
+      "description": "A story template with three square images in an animated layout. Good for product showcases and photo collages.",
+      "categories": [
+        "Social media"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/instagram-story-3-square-images/"
+    },
+    {
+      "title": "The Prompt: Generative AI Features",
+      "description": "An animated UI template walking through generative AI features. Great for AI product demos and feature announcement content where showing is more convincing than telling.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "The Prompt"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-prompt-generative-ai-features/"
+    },
+    {
+      "title": "The Track: Animated Quote",
+      "description": "An animated quote card that frames bold statements over athlete imagery. Ideal for motivational posts and brand storytelling.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "The Track"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-track-quote/"
+    },
+    {
+      "title": "The Route: Morphing Icons",
+      "description": "A template where icons morph smoothly from one symbol into another along an animated path. Good for feature walkthroughs and icon system demonstrations.",
+      "categories": [
+        "Logos",
+        "Icons",
+        "The Route"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/the-route-morphing-icons/"
+    },
+    {
+      "title": "3D Rotation",
+      "description": "A 3D rotation effect that spins and tilts your visuals. Ideal for product showcases, logo reveals, and dynamic motion graphics.",
+      "categories": [
+        "Jitter AI"
+      ],
+      "primaryCategory": "Jitter AI",
+      "categorySlug": "jitter-ai",
+      "url": "https://jitter.video/template/3d-rotation/"
+    },
+    {
+      "title": "The Crust: Tagline and Menu",
+      "description": "A animated menu template inspired by bakery and sandwich shop boards. Great for menu rollouts, seasonal lineups, and any food brand or restaurant showcasing multiple items at once.",
+      "categories": [
+        "Social media",
+        "Text",
+        "The Crust"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-crust-tagline-and-menu/"
+    },
+    {
+      "title": "Glass Button",
+      "description": "A button animation template with a frosted glass texture and a subtle shimmer. Good for glassmorphism-style UI demos and modern design presentations.",
+      "categories": [
+        "UI elements",
+        "Buttons",
+        "The Click"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/glass-button/"
+    },
+    {
+      "title": "Push Notifications: List [iOS]",
+      "description": "A template showing a list of iOS push notifications appearing in sequence just as they would on a real device. Great for showcasing a notification system in an app demo.",
+      "categories": [
+        "Devices",
+        "UI elements"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/push-notifications-list-ios/"
+    },
+    {
+      "title": "Pixel Dissolve Transition",
+      "description": "A pixel dissolve transition that fragments your visuals into an animated pixel grid. Ideal for product reveals, stylized transitions, and social media content.",
+      "categories": [
+        "Jitter AI",
+        "Ads"
+      ],
+      "primaryCategory": "Jitter AI",
+      "categorySlug": "jitter-ai",
+      "url": "https://jitter.video/template/pixel-dissolve-transition/"
+    },
+    {
+      "title": "Morph: Lines To Text",
+      "description": "An animation template where lines rearrange and resolve into readable text. Works for abstract intros and data-driven motion graphics.",
+      "categories": [
+        "Video titles",
+        "Text",
+        "Morph"
+      ],
+      "primaryCategory": "Video titles",
+      "categorySlug": "video-titles",
+      "url": "https://jitter.video/template/morph-lines-to-text/"
+    },
+    {
+      "title": "The Track: Mobile App Showcase",
+      "description": "A mobile app showcase template with kinetic motion and a fast pace built for social media. Great for app promos and product launch content.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Showreels",
+        "The Track"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-track-mobile-app-showcase/"
+    },
+    {
+      "title": "5 Stars: Pop",
+      "description": "An animated five-star rating template where stars pop into view with a burst effect. Good for testimonial highlights and customer feedback content.",
+      "categories": [
+        "Icons"
+      ],
+      "primaryCategory": "Icons",
+      "categorySlug": "icons",
+      "url": "https://jitter.video/template/5-stars-pop/"
+    },
+    {
+      "title": "Multiply",
+      "description": "A blend mode template from Antinomy using multiply effects to create layered color interactions between elements. Works for editorial motion graphics and experimental visual work.",
+      "categories": [
+        "Text"
+      ],
+      "primaryCategory": "Text",
+      "categorySlug": "text",
+      "url": "https://jitter.video/template/multiply/"
+    },
+    {
+      "title": "The Edit: Brand Promo",
+      "description": "A brand promo template with bold typography and quick cuts. Perfect for social media ads and campaign content where you need to make an impression fast.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Branding",
+        "The Edit"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-edit-brand-promo/"
+    },
+    {
+      "title": "Counter: Blur",
+      "description": "A counting animation that sharpens numbers from a soft blur. Great for loading screens and suspenseful reveals.",
+      "categories": [
+        "Counters"
+      ],
+      "primaryCategory": "Counters",
+      "categorySlug": "counters",
+      "url": "https://jitter.video/template/blur-counter/"
+    },
+    {
+      "title": "Glitch 02: Text Reveal",
+      "description": "A second glitch text reveal template with different distortion characteristics. Works alongside the first glitch template for variety within the same aesthetic.",
+      "categories": [
+        "Video titles",
+        "Text"
+      ],
+      "primaryCategory": "Video titles",
+      "categorySlug": "video-titles",
+      "url": "https://jitter.video/template/glitch-02-text-reveal/"
+    },
+    {
+      "title": "The Edit: Fragrance Promo",
+      "description": "A slow atmospheric promo template with cinematic cuts and a luxurious pace. Works well for fragrance beauty and luxury product advertising.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Branding",
+        "The Edit"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-edit-fragrance-promo/"
+    },
+    {
+      "title": "Mobile App: Subscribe Field",
+      "description": "An animated subscription input field template designed for mobile UI. Works great for app onboarding demos and email capture feature showcases.",
+      "categories": [
+        "Devices"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/mobile-app-subscribe-field/"
+    },
+    {
+      "title": "Apple Logo",
+      "description": "An animated Apple logo template with minimal motion. Good for Apple-themed content and tech product presentations.",
+      "categories": [
+        "Logos",
+        "Icons"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/apple-logo/"
+    },
+    {
+      "title": "Smile",
+      "description": "An abstract animated composition from Luc Chaissac with expressive fluid motion. Good for experimental motion design and artistic brand content.",
+      "categories": [
+        "Icons"
+      ],
+      "primaryCategory": "Icons",
+      "categorySlug": "icons",
+      "url": "https://jitter.video/template/smile/"
+    },
+    {
+      "title": "The Vault: Animated Cards",
+      "description": "An animated card stack template where cards reveal themselves in a layered sequence. Great for fintech and product showcases where the UI needs to feel polished.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "The Vault"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-vault-animated-cards/"
+    },
+    {
+      "title": "Revolve: Social Media Showcase",
+      "description": "A showcase template where content rotates into view with a smooth spinning motion. Works well for social media reels and portfolio presentations in portrait format.",
+      "categories": [
+        "Social media"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/revolve-social-media-showcase/"
+    },
+    {
+      "title": "The Stack: Testimonial",
+      "description": "An animated testimonial template that reveals quotes as a stack of cards one at a time. A more engaging alternative to a static quote graphic for social media or marketing videos.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "The Stack"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-stack-testimonial/"
+    },
+    {
+      "title": "Square Logo",
+      "description": "A minimal square logo reveal template with clean motion. A simple and adaptable starting point for brand intros.",
+      "categories": [
+        "Logos",
+        "Branding"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/square-logo/"
+    },
+    {
+      "title": "Chevrons Moving Down",
+      "description": "A template with downward-pointing chevrons flowing continuously in a loop. Perfect for directional backgrounds and motion graphics.",
+      "categories": [
+        "Backgrounds"
+      ],
+      "primaryCategory": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "url": "https://jitter.video/template/chevrons-moving-down/"
+    },
+    {
+      "title": "Color Cards: Scale",
+      "description": "A scaling card animation that grows color swatches into view. Perfect for palette reveals and design system showcases.",
+      "categories": [
+        "Branding",
+        "Color palettes"
+      ],
+      "primaryCategory": "Branding",
+      "categorySlug": "branding",
+      "url": "https://jitter.video/template/color-cards-scaling-motion/"
+    },
+    {
+      "title": "The Edit: Nested Images",
+      "description": "An edit template where images nest inside each other in a layered collage-like layout. Good for editorial and fashion content with a high-design aesthetic.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "The Edit"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-edit-nested-images/"
+    },
+    {
+      "title": "Heart Icon",
+      "description": "An animated heart icon template that bursts on activation. Good for social feature demos and favorites UI presentations.",
+      "categories": [
+        "Social media",
+        "Icons"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/heart-icon/"
+    },
+    {
+      "title": "Round Logo",
+      "description": "A simple round logo reveal template with clean rotation and a fade-in motion. A reliable starting point for brand intros and video openers.",
+      "categories": [
+        "Logos",
+        "Branding"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/round-logo/"
+    },
+    {
+      "title": "The Stack: Partnership",
+      "description": "An animated partnership announcement template with a polished card reveal. Ideal for collaboration announcements and co-brand social content.",
+      "categories": [
+        "Social media",
+        "The Stack"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-stack-partnership/"
+    },
+    {
+      "title": "Bento: 4:5",
+      "description": "A 4:5 bento grid template from Clint for portrait social media formats. Perfect for Instagram feed posts and vertical content showcases.",
+      "categories": [
+        "Showreels"
+      ],
+      "primaryCategory": "Showreels",
+      "categorySlug": "showreels",
+      "url": "https://jitter.video/template/bento-4-5/"
+    },
+    {
+      "title": "Animated Tweet",
+      "description": "A tweet card template that animates into view with realistic platform-accurate styling. Great for sharing social proof and user feedback in a more polished format.",
+      "categories": [
+        "Social media"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/animated-tweet/"
+    },
+    {
+      "title": "Config: Photo Gallery 03",
+      "description": "A third animated photo gallery template from the Config series with a different compositional feel. Good for design community content and visual storytelling.",
+      "categories": [],
+      "primaryCategory": "General",
+      "categorySlug": "general",
+      "url": "https://jitter.video/template/config-photo-gallery-03/"
+    },
+    {
+      "title": "Gradient Background Loop",
+      "description": "A procedural gradient background animated through smooth color transitions. Ideal for looping backgrounds and branded motion graphics.",
+      "categories": [
+        "Jitter AI",
+        "Video titles",
+        "Backgrounds"
+      ],
+      "primaryCategory": "Jitter AI",
+      "categorySlug": "jitter-ai",
+      "url": "https://jitter.video/template/procedural-gradient-background/"
+    },
+    {
+      "title": "Morph: Video Mask",
+      "description": "A template where video is revealed through a shape that morphs as it opens. Works for cinematic openers and creative video transitions.",
+      "categories": [
+        "Morph"
+      ],
+      "primaryCategory": "Morph",
+      "categorySlug": "morph",
+      "url": "https://jitter.video/template/morph-video-mask/"
+    },
+    {
+      "title": "Animated Mobile Gallery",
+      "description": "A gallery template showing mobile screenshots transitioning smoothly in sequence. Great for app store assets and product page videos.",
+      "categories": [
+        "Devices",
+        "Showreels"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/animated-mobile-gallery/"
+    },
+    {
+      "title": "Banking App: Cards",
+      "description": "An animated banking app template focused on card management UI. Good for fintech demos and banking product presentations where the interface needs to feel trustworthy.",
+      "categories": [
+        "UI elements"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/banking-app-cards/"
+    },
+    {
+      "title": "Gradients: Geometric Morph",
+      "description": "A template with gradient-filled geometric shapes that shift and morph between forms. Good for abstract motion graphics and modern brand content.",
+      "categories": [
+        "Backgrounds",
+        "Gradient templates"
+      ],
+      "primaryCategory": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "url": "https://jitter.video/template/gradients-geometric-morph/"
+    },
+    {
+      "title": "Profile: Live",
+      "description": "An animated profile template with a pulsing live indicator badge. Great for livestream promos and social media UI mockups.",
+      "categories": [
+        "Social media",
+        "Icons"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/profile-live/"
+    },
+    {
+      "title": "Config: Photo Gallery 01",
+      "description": "The first animated photo gallery template from the Config series. Good for design conference content and visual work presentations.",
+      "categories": [],
+      "primaryCategory": "General",
+      "categorySlug": "general",
+      "url": "https://jitter.video/template/config-photo-gallery-01/"
+    },
+    {
+      "title": "Interactive Button: Glow",
+      "description": "A button animation template with a soft glowing pulse around it. Perfect for UI demos and product videos where you want to draw attention to a call to action.",
+      "categories": [
+        "UI elements",
+        "Buttons",
+        "The Click"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/interactive-button-glow/"
+    },
+    {
+      "title": "Animated UI Kit",
+      "description": "A template showing a collection of animated UI components moving together. Great for design system showcases and component library presentations.",
+      "categories": [
+        "UI elements"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/animated-ui-kit/"
+    },
+    {
+      "title": "The Track: Product Reveal",
+      "description": "A product reveal template with kinetic motion and a strong pace. Great for product launches and e-commerce promotional videos where the buildup matters.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Branding",
+        "The Track"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-track-product-reveal/"
+    },
+    {
+      "title": "Gradient Noisy Blur",
+      "description": "A gradient background template with a noisy blur texture that adds grain and warmth. Good for lo-fi brand aesthetics and atmospheric visuals.",
+      "categories": [
+        "Backgrounds"
+      ],
+      "primaryCategory": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "url": "https://jitter.video/template/gradient-noisy-blur/"
+    },
+    {
+      "title": "Sliding Squares",
+      "description": "A template where colorful squares slide into position in a staggered sequence. Works for abstract intros and dynamic brand content.",
+      "categories": [
+        "Showreels"
+      ],
+      "primaryCategory": "Showreels",
+      "categorySlug": "showreels",
+      "url": "https://jitter.video/template/sliding-squares/"
+    },
+    {
+      "title": "Blend Modes: Gradient Orbs",
+      "description": "A template with glowing gradient orbs that interact through blend modes in a looping animation. Good for atmospheric brand backgrounds and ambient visual content.",
+      "categories": [
+        "Blend modes"
+      ],
+      "primaryCategory": "Blend modes",
+      "categorySlug": "blend-modes",
+      "url": "https://jitter.video/template/blend-modes-gradient-orbs/"
+    },
+    {
+      "title": "Wow: Rotate and Scale",
+      "description": "An animation template that combines rotation and scaling for a strong entrance effect. Good for hero elements and title reveals where the first impression needs to do some work.",
+      "categories": [
+        "Video titles",
+        "Text"
+      ],
+      "primaryCategory": "Video titles",
+      "categorySlug": "video-titles",
+      "url": "https://jitter.video/template/wow-rotate-and-scale/"
+    },
+    {
+      "title": "The Stack: Sale",
+      "description": "An animated sale announcement template with stacked card reveals and animated pricing. Good for e-commerce promotions and retail social content.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "The Stack"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-stack-sale/"
+    },
+    {
+      "title": "The Vault: Payment Notification",
+      "description": "An animated payment notification template with clean fintech-style UI. Ideal for banking app demos and payment confirmation flow showcases.",
+      "categories": [
+        "Devices",
+        "UI elements",
+        "The Vault"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/the-vault-payment-notification/"
+    },
+    {
+      "title": "OpenAI Logo",
+      "description": "An animated OpenAI logo template from Fons Mans. Good for AI-themed content and machine learning product presentations.",
+      "categories": [
+        "Logos"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/openai-logo/"
+    },
+    {
+      "title": "White App Store Badge",
+      "description": "An animated white App Store badge template for dark backgrounds. Great for app promotion videos where the badge needs to read clearly against dark content.",
+      "categories": [
+        "Icons",
+        "Buttons"
+      ],
+      "primaryCategory": "Icons",
+      "categorySlug": "icons",
+      "url": "https://jitter.video/template/white-app-store-badge/"
+    },
+    {
+      "title": "Before & After: Slider",
+      "description": "A slider glide that pulls back the curtain on your transformation. Great for interior design, renovation, and reveal-style reels.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Showreels",
+        "Before & After"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/before-after-slider/"
+    },
+    {
+      "title": "Loading Spinner: Success Animation",
+      "description": "A loading spinner template that transitions into a success animation on completion. Good for form submissions and task completion UI flows.",
+      "categories": [
+        "UI elements"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/loading-spinner-success-animation/"
+    },
+    {
+      "title": "Blur: Logo Switcher",
+      "description": "A logo switcher template that transitions between marks with a blur. Ideal for brand family presentations and logo evolution showcases.",
+      "categories": [
+        "Logos",
+        "Blur templates"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/blur-logo-switcher/"
+    },
+    {
+      "title": "Snappy Text Stretch",
+      "description": "A snappy text template inspired by film festival announcements. Great for animated event promos and any brand making a bold opening statement.",
+      "categories": [
+        "Video titles",
+        "Ads",
+        "Branding",
+        "Text",
+        "Custom text effects"
+      ],
+      "primaryCategory": "Video titles",
+      "categorySlug": "video-titles",
+      "url": "https://jitter.video/template/stretch-snap-text/"
+    },
+    {
+      "title": "Mobile Screens: Slider",
+      "description": "A horizontal slider template that moves through mobile screens with smooth swipeable motion. Good for app feature tours and product demos built for mobile audiences.",
+      "categories": [
+        "Devices",
+        "Showreels"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/mobile-screens-slider/"
+    },
+    {
+      "title": "Gradients: Logo Reveal",
+      "description": "A logo reveal template where shifting gradient layers surface the mark. Good for brand intros where color is part of the identity.",
+      "categories": [
+        "Logos",
+        "Video titles",
+        "Branding",
+        "Text",
+        "Gradient templates"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/gradients-logo-reveal/"
+    },
+    {
+      "title": "The Harvest: Raspberry Check",
+      "description": "A typographic animation where raspberries drift inside a bold blue checkerboard frame. Perfect for playful promos and graphic food and drink reveals.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Text",
+        "The Harvest"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-harvest-raspberry-check/"
+    },
+    {
+      "title": "Orbit: Cards",
+      "description": "A template where cards animate in an orbiting motion around a central point. Good for showcasing multiple features or product highlights without cramming them all on screen at once.",
+      "categories": [
+        "Devices",
+        "Showreels"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/orbit-cards/"
+    },
+    {
+      "title": "Morph: Running Character",
+      "description": "An animation template where an illustrated character morphs through a running loop. Good for fitness app mascots and playful brand character animations.",
+      "categories": [
+        "Morph"
+      ],
+      "primaryCategory": "Morph",
+      "categorySlug": "morph",
+      "url": "https://jitter.video/template/morph-running-character/"
+    },
+    {
+      "title": "Side Rail Menu",
+      "description": "An animated side rail navigation template that slides in from the edge. Good for web and desktop app UI demos and navigation pattern showcases.",
+      "categories": [
+        "UI elements",
+        "Buttons",
+        "The Click"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/side-rail-menu/"
+    },
+    {
+      "title": "Counter: Glitch",
+      "description": "A glitchy digital timer with a flickering, high-tech feel. Ideal for futuristic intros and countdown sequences.",
+      "categories": [
+        "Social media",
+        "Counters"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/clock-counter/"
+    },
+    {
+      "title": "Square Logo: Scale",
+      "description": "A logo animation template where a square mark scales up into the frame. Clean and straightforward — good for brand idents and openers.",
+      "categories": [
+        "Logos",
+        "Branding"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/square-logo-scale/"
+    },
+    {
+      "title": "The Edit: Instagram Story",
+      "description": "A story edit template with smooth cuts and a layout built for the Instagram format. Drop in your own content and it's ready to go.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Text",
+        "The Edit"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-edit-instagram-story/"
+    },
+    {
+      "title": "Continue Button Interaction",
+      "description": "An animated continue button template with a tap interaction state. Ideal for onboarding flow demos and step-by-step UI presentations where momentum matters.",
+      "categories": [
+        "UI elements",
+        "Buttons"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/continue-button-interaction/"
+    },
+    {
+      "title": "Color Ring: Bounce Reveal",
+      "description": "A bouncing ring animation that pops color orbs into view. Great for playful palette reveals and vibrant brand moments.",
+      "categories": [
+        "Branding",
+        "Color palettes"
+      ],
+      "primaryCategory": "Branding",
+      "categorySlug": "branding",
+      "url": "https://jitter.video/template/color-ring-bounce-reveal/"
+    },
+    {
+      "title": "Drop It Like It's Hot: Sizzle Reel",
+      "description": "A fast-paced sizzle reel template made by Savee with energetic cuts and strong transitions. Great for agency showreels and creative portfolio content.",
+      "categories": [
+        "Social media",
+        "Showreels"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/drop-it-like-it-s-hot-sizzle-reel/"
+    },
+    {
+      "title": "Dislike Icon",
+      "description": "An animated dislike icon template with a clear interaction state. Great for feedback UI demos and rating system presentations.",
+      "categories": [
+        "Social media",
+        "Icons"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/dislike-icon/"
+    },
+    {
+      "title": "Dithering Effect",
+      "description": "A dithering effect that renders your visuals with an animated noise pattern. Great for retro-style motion graphics and textured video content.",
+      "categories": [
+        "Jitter AI"
+      ],
+      "primaryCategory": "Jitter AI",
+      "categorySlug": "jitter-ai",
+      "url": "https://jitter.video/template/dithering-effect/"
+    },
+    {
+      "title": "Glitch 01: Text Reveal",
+      "description": "A text reveal template with digital glitch distortion effects. Good for tech brand intros and motion design with a more edgy aesthetic.",
+      "categories": [
+        "Video titles",
+        "Text"
+      ],
+      "primaryCategory": "Video titles",
+      "categorySlug": "video-titles",
+      "url": "https://jitter.video/template/glitch-01-text-reveal/"
+    },
+    {
+      "title": "Bouncy Icons",
+      "description": "An animated icon template where icons bounce into view with springy motion. Perfect for app icon showcases and onboarding screen animations.",
+      "categories": [
+        "Social media",
+        "Icons"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/bouncy-icons/"
+    },
+    {
+      "title": "Gradient Background",
+      "description": "A simple animated gradient background template that shifts through colors in a slow continuous loop. Works as a versatile backdrop for almost any composition.",
+      "categories": [
+        "Backgrounds"
+      ],
+      "primaryCategory": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "url": "https://jitter.video/template/gradient-background/"
+    },
+    {
+      "title": "The Harvest: Banana Spin",
+      "description": "A typographic animation where a banana spins through bold serif lettering. Great for food and drink promos and playful brand moments.",
+      "categories": [
+        "Logos",
+        "Ads",
+        "Branding",
+        "Text",
+        "The Harvest"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/the-harvest-banana-spin/"
+    },
+    {
+      "title": "Bento: Modular Showreel",
+      "description": "A bento grid showreel template from Rico that presents multiple pieces of work in a dynamic modular layout. Great for creative studios and agencies with a range of projects to show.",
+      "categories": [
+        "Showreels"
+      ],
+      "primaryCategory": "Showreels",
+      "categorySlug": "showreels",
+      "url": "https://jitter.video/template/bento-modular-showreel/"
+    },
+    {
+      "title": "The Vault: Payment Notifications",
+      "description": "An animated template showing multiple payment notifications arriving in a stacked sequence. Good for fintech app UI demos and payment system showcases.",
+      "categories": [
+        "UI elements",
+        "The Vault"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/the-vault-payment-notifications/"
+    },
+    {
+      "title": "Progress Donut",
+      "description": "An animated donut chart template that fills around its ring to show progress. Good for dashboard UI demos and metric visualization content.",
+      "categories": [
+        "UI elements",
+        "Icons"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/progress-donut/"
+    },
+    {
+      "title": "Instruction Card",
+      "description": "An animated instruction card template that presents steps one at a time in a clear layout. Great for onboarding flows and how-to content.",
+      "categories": [],
+      "primaryCategory": "General",
+      "categorySlug": "general",
+      "url": "https://jitter.video/template/instruction-card/"
+    },
+    {
+      "title": "Stacked Chart: Cascade",
+      "description": "Chart layers that cascade into place one after another. Great for building anticipation around data reveals and layered metrics.",
+      "categories": [
+        "Charts"
+      ],
+      "primaryCategory": "Charts",
+      "categorySlug": "charts",
+      "url": "https://jitter.video/template/stacked-chart-cascade/"
+    },
+    {
+      "title": "Black App Store Badge",
+      "description": "An animated black Apple App Store badge template. Good for app launch announcements and mobile product promotions.",
+      "categories": [
+        "Icons",
+        "Buttons"
+      ],
+      "primaryCategory": "Icons",
+      "categorySlug": "icons",
+      "url": "https://jitter.video/template/black-app-store-badge/"
+    },
+    {
+      "title": "Live Memoji",
+      "description": "An animated Memoji template with expressive movement. Good for personal brand content and Apple-ecosystem product demos.",
+      "categories": [
+        "Social media",
+        "Icons"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/live-memoji/"
+    },
+    {
+      "title": "The Stack: Release Notes",
+      "description": "An animated release notes template that presents product updates as a stack of cards. A more visual alternative to a static changelog post.",
+      "categories": [
+        "Social media",
+        "The Stack"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-stack-release-notes/"
+    },
+    {
+      "title": "The Harvest: Peach Plunge",
+      "description": "A typographic poster perfect for food and drink campaigns and editorial-style promos.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Text",
+        "The Harvest"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-harvest-peach-plunge/"
+    },
+    {
+      "title": "Push Notification [Android]",
+      "description": "An Android push notification template with a realistic slide-in animation. Good for Android app demos and cross-platform UI presentations.",
+      "categories": [
+        "Devices"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/push-notification-android/"
+    },
+    {
+      "title": "Adobe After Effects Logo",
+      "description": "An animated After Effects logo template. Good for motion design tutorials and animation content where the logo should reflect the craft.",
+      "categories": [
+        "Logos",
+        "Icons"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/adobe-after-effects-logo/"
+    },
+    {
+      "title": "Gradients: Kaleidoscope",
+      "description": "A kaleidoscope gradient template with rotating patterns that shift in a loop. Good for vibrant backgrounds and experimental motion design.",
+      "categories": [
+        "Backgrounds",
+        "Gradient templates"
+      ],
+      "primaryCategory": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "url": "https://jitter.video/template/gradients-kaleidoscope/"
+    },
+    {
+      "title": "3 Toggle Switch Buttons",
+      "description": "A template with three animated toggles that can activate in sequence. Good for settings panels and permission screen UI demonstrations.",
+      "categories": [
+        "UI elements",
+        "Buttons"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/3-toggle-switch-buttons/"
+    },
+    {
+      "title": "Fluted Glass Background [iOS]",
+      "description": "A fluted glass iPhone background effect that distorts visuals with a refractive, ribbed texture. Ideal for modern UI animations and product reveals.",
+      "categories": [
+        "Jitter AI",
+        "Devices",
+        "Backgrounds"
+      ],
+      "primaryCategory": "Jitter AI",
+      "categorySlug": "jitter-ai",
+      "url": "https://jitter.video/template/fluted-glass-background-ios/"
+    },
+    {
+      "title": "Color Keying Effect",
+      "description": "A color keying effect that isolates and replaces a specific color in your footage. Ideal for compositing and green screen-style animations.",
+      "categories": [
+        "Jitter AI",
+        "Ads"
+      ],
+      "primaryCategory": "Jitter AI",
+      "categorySlug": "jitter-ai",
+      "url": "https://jitter.video/template/color-keying-effect/"
+    },
+    {
+      "title": "The Route: Destinations Map",
+      "description": "An animated map template where routes draw themselves between locations. Great for travel app showcases and content where the geography itself is part of the story.",
+      "categories": [
+        "The Route"
+      ],
+      "primaryCategory": "The Route",
+      "categorySlug": "the-route",
+      "url": "https://jitter.video/template/the-route-destinations-map/"
+    },
+    {
+      "title": "Motion Blur",
+      "description": "A blur-in text template inspired by fintech and app marketing. Great for app promos and any brand delivering a clean, confident message.",
+      "categories": [
+        "Video titles",
+        "Ads",
+        "Text",
+        "Custom text effects"
+      ],
+      "primaryCategory": "Video titles",
+      "categorySlug": "video-titles",
+      "url": "https://jitter.video/template/motion-blur-text/"
+    },
+    {
+      "title": "The Harvest: Raspberry Glide",
+      "description": "A typographic animation with layered lettering on a dark, slow motion background. Great for product promos and premium food and drink content.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Text",
+        "The Harvest"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-harvest-raspberry-glide/"
+    },
+    {
+      "title": "Blurry Text Spin",
+      "description": "A blurred, rotating text reveal template inspired by spatial audio and music app promos. Great for feature announcements and any brand introducing something new.",
+      "categories": [
+        "Video titles",
+        "Ads",
+        "Branding",
+        "Text",
+        "Custom text effects"
+      ],
+      "primaryCategory": "Video titles",
+      "categorySlug": "video-titles",
+      "url": "https://jitter.video/template/blurry-text-spin/"
+    },
+    {
+      "title": "Morph: Dots To Text",
+      "description": "An animation template where dots gradually rearrange themselves to spell out text. A distinctive way to open a reel or introduce a brand name without a standard text reveal.",
+      "categories": [
+        "Logos",
+        "Video titles",
+        "Text",
+        "Morph"
+      ],
+      "primaryCategory": "Logos",
+      "categorySlug": "logos",
+      "url": "https://jitter.video/template/morph-dots-to-text/"
+    },
+    {
+      "title": "Animated iPad Mockup",
+      "description": "An iPad mockup template with animated content displayed on screen. Great for tablet app presentations and digital product showcases.",
+      "categories": [
+        "Devices",
+        "Showreels"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/animated-ipad-mockup/"
+    },
+    {
+      "title": "Moving Dots",
+      "description": "A template with a field of dots drifting in a continuous loop. Ideal for subtle animated backgrounds and ambient visual textures that add depth without drawing too much attention.",
+      "categories": [
+        "Backgrounds"
+      ],
+      "primaryCategory": "Backgrounds",
+      "categorySlug": "backgrounds",
+      "url": "https://jitter.video/template/moving-dots/"
+    },
+    {
+      "title": "The Crust: Lunch Time",
+      "description": "A bold, oversized typography template inspired by bakery signage and packaging design. Great for product launches and any restaurant or food brand that wants a punchy title moment.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Text",
+        "The Crust"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-crust-lunch-time/"
+    },
+    {
+      "title": "Donut Chart: 3 Parts",
+      "description": "An animated donut chart template with three segments that fill in sequence. Good for percentage breakdowns and category comparisons.",
+      "categories": [
+        "Charts"
+      ],
+      "primaryCategory": "Charts",
+      "categorySlug": "charts",
+      "url": "https://jitter.video/template/donut-chart-3-parts/"
+    },
+    {
+      "title": "Instagram Story [iOS]",
+      "description": "An iOS Instagram story template with animated UI elements and accurate framing. Ideal for social media content that needs to look like it was made by someone who cares about the details.",
+      "categories": [
+        "Devices",
+        "Social media"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/instagram-story-ios/"
+    },
+    {
+      "title": "Save The Date",
+      "description": "An animated save-the-date template with a clean elegant reveal. Great for event invitations and launch announcements where you want the first impression to feel considered.",
+      "categories": [
+        "Text"
+      ],
+      "primaryCategory": "Text",
+      "categorySlug": "text",
+      "url": "https://jitter.video/template/save-the-date/"
+    },
+    {
+      "title": "Gradient Website [Dribbble]",
+      "description": "A gradient website animation template with flowing sections inspired by Dribbble-quality design. Good for web design portfolios and colorful UI presentations.",
+      "categories": [
+        "Websites"
+      ],
+      "primaryCategory": "Websites",
+      "categorySlug": "websites",
+      "url": "https://jitter.video/template/gradient-website-dribbble/"
+    },
+    {
+      "title": "Splitting Cube: Perfect Loop",
+      "description": "A template where a cube splits apart and reassembles in a seamless loop. Good for abstract motion graphics and geometric animation showcases.",
+      "categories": [
+        "UI elements"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/splitting-cube-perfect-loop/"
+    },
+    {
+      "title": "Liquid Glass Toggle",
+      "description": "A toggle template with a liquid glass aesthetic and a fluid state change animation. Good for iOS 26-inspired UI demos and modern interface presentations.",
+      "categories": [
+        "UI elements",
+        "Buttons",
+        "The Click"
+      ],
+      "primaryCategory": "UI elements",
+      "categorySlug": "ui-elements",
+      "url": "https://jitter.video/template/liquid-glass-toggle/"
+    },
+    {
+      "title": "HomePod mini [Apple Event]",
+      "description": "An animated HomePod mini template in the style of an Apple keynote. Good for smart home product showcases and Apple ecosystem content.",
+      "categories": [
+        "Ads"
+      ],
+      "primaryCategory": "Ads",
+      "categorySlug": "ads",
+      "url": "https://jitter.video/template/homepod-mini-apple-event/"
+    },
+    {
+      "title": "The Track: Tagline",
+      "description": "A bold typographic reveal that drops a sports product onto a dark stage. Great for product drops, campaign launches, and high-impact brand moments.",
+      "categories": [
+        "Social media",
+        "Ads",
+        "Branding",
+        "The Track"
+      ],
+      "primaryCategory": "Social media",
+      "categorySlug": "social-media",
+      "url": "https://jitter.video/template/the-track-tagline/"
+    },
+    {
+      "title": "Mobile Screens: Grid",
+      "description": "A template showing multiple mobile screens arranged and animated in a grid layout. Useful for showcasing several UI designs or app features at the same time.",
+      "categories": [
+        "Devices",
+        "Showreels"
+      ],
+      "primaryCategory": "Devices",
+      "categorySlug": "devices",
+      "url": "https://jitter.video/template/mobile-screens-grid/"
+    }
+  ]
+}

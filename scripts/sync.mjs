@@ -483,16 +483,22 @@ function validateRepo(manifest) {
     errors.push("Missing skills/super-video/overrides/preferences.md");
   }
 
-  const companions = ["editroom", "capcut-jianying", "manim-motion-canvas", "whisper-esrgan-colab", "motionvid-templates"];
+  const companions = ["editroom", "capcut-jianying", "manim-motion-canvas", "whisper-esrgan-colab", "motion-blueprints"];
   for (const c of companions) {
     const p = path.join(ROOT, "skills/super-video/companions", c, "SKILL.md");
     if (!fs.existsSync(p)) errors.push(`Missing companion skill: ${c}/SKILL.md`);
   }
 
-  const mvIndex = path.join(ROOT, "skills/super-video/companions/motionvid-templates/INDEX.md");
-  const mvCatalog = path.join(ROOT, "skills/super-video/companions/motionvid-templates/catalog.json");
-  if (!fs.existsSync(mvIndex)) errors.push("Missing companions/motionvid-templates/INDEX.md");
-  if (!fs.existsSync(mvCatalog)) errors.push("Missing companions/motionvid-templates/catalog.json");
+  const bpChecks = [
+    "skills/super-video/companions/motion-blueprints/INDEX.md",
+    "skills/super-video/companions/motion-blueprints/motionvid/catalog.json",
+    "skills/super-video/companions/motion-blueprints/jitter/catalog.json",
+    "skills/super-video/companions/motion-blueprints/reactbits/catalog.json",
+    "skills/super-video/companions/motion-blueprints/remotion-starters.md",
+  ];
+  for (const rel of bpChecks) {
+    if (!fs.existsSync(path.join(ROOT, rel))) errors.push(`Missing ${rel}`);
+  }
 
   const lockPath = path.join(ROOT, manifest.lockFile);
   if (!fs.existsSync(lockPath)) {
@@ -531,7 +537,7 @@ function validateRepo(manifest) {
     process.exit(1);
   }
   const count = Object.keys(manifest.engines).length;
-  console.log(`Validation passed: core SKILL.md, overrides, 5 companions (incl. MotionVid catalog), lockfile, and all ${count} engines verified.`);
+  console.log(`Validation passed: core SKILL.md, overrides, 5 companions (incl. motion-blueprints 4-source library), lockfile, and all ${count} engines verified.`);
 }
 
 function main() {
@@ -543,8 +549,13 @@ function main() {
     return;
   }
 
-  if (args.includes("--motionvid")) {
-    execFileSync(process.execPath, [path.join(__dirname, "sync-motionvid.mjs")], {
+  if (args.includes("--blueprints")) {
+    const forward = [];
+    const onlyIdx = args.indexOf("--only");
+    if (onlyIdx !== -1 && args[onlyIdx + 1]) {
+      forward.push("--only", args[onlyIdx + 1]);
+    }
+    execFileSync(process.execPath, [path.join(__dirname, "sync-blueprints.mjs"), ...forward], {
       cwd: ROOT,
       stdio: "inherit",
     });

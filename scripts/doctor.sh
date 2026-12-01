@@ -50,7 +50,7 @@ fi
 
 echo ""
 echo "=== Companion Skills ==="
-for comp in editroom capcut-jianying manim-motion-canvas whisper-esrgan-colab motionvid-templates; do
+for comp in editroom capcut-jianying manim-motion-canvas whisper-esrgan-colab motion-blueprints; do
   if [ -f "$REPO_DIR/skills/super-video/companions/$comp/SKILL.md" ]; then
     echo "[OK]      companion/$comp"
   else
@@ -58,11 +58,20 @@ for comp in editroom capcut-jianying manim-motion-canvas whisper-esrgan-colab mo
     ERRORS=$((ERRORS + 1))
   fi
 done
-if [ -f "$REPO_DIR/skills/super-video/companions/motionvid-templates/catalog.json" ]; then
-  MV_COUNT=$(node -e 'console.log(JSON.parse(require("fs").readFileSync(process.argv[1],"utf8")).totalCount || 0)' "$REPO_DIR/skills/super-video/companions/motionvid-templates/catalog.json")
-  echo "[OK]      motionvid-templates catalog ($MV_COUNT templates)"
+BP_DIR="$REPO_DIR/skills/super-video/companions/motion-blueprints"
+if [ -f "$BP_DIR/INDEX.md" ] && [ -f "$BP_DIR/motionvid/catalog.json" ] && [ -f "$BP_DIR/jitter/catalog.json" ] && [ -f "$BP_DIR/reactbits/catalog.json" ] && [ -f "$BP_DIR/remotion-starters.json" ]; then
+  BP_SUMMARY=$(node -e '
+    const fs = require("fs");
+    const d = process.argv[1];
+    const mv = JSON.parse(fs.readFileSync(d + "/motionvid/catalog.json", "utf8")).totalCount || 0;
+    const jt = JSON.parse(fs.readFileSync(d + "/jitter/catalog.json", "utf8")).totalCount || 0;
+    const rb = JSON.parse(fs.readFileSync(d + "/reactbits/catalog.json", "utf8")).totalCount || 0;
+    const rm = JSON.parse(fs.readFileSync(d + "/remotion-starters.json", "utf8")).totalCount || 0;
+    console.log(`MotionVid=${mv}, Jitter=${jt}, ReactBits=${rb}, RemotionStarters=${rm}`);
+  ' "$BP_DIR")
+  echo "[OK]      motion-blueprints ($BP_SUMMARY)"
 else
-  echo "[MISSING] motionvid-templates/catalog.json"
+  echo "[MISSING] motion-blueprints sub-catalogs incomplete"
   ERRORS=$((ERRORS + 1))
 fi
 
