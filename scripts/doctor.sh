@@ -50,7 +50,7 @@ fi
 
 echo ""
 echo "=== Companion Skills ==="
-for comp in editroom capcut-jianying manim-motion-canvas whisper-esrgan-colab; do
+for comp in editroom capcut-jianying manim-motion-canvas whisper-esrgan-colab motionvid-templates; do
   if [ -f "$REPO_DIR/skills/super-video/companions/$comp/SKILL.md" ]; then
     echo "[OK]      companion/$comp"
   else
@@ -58,6 +58,13 @@ for comp in editroom capcut-jianying manim-motion-canvas whisper-esrgan-colab; d
     ERRORS=$((ERRORS + 1))
   fi
 done
+if [ -f "$REPO_DIR/skills/super-video/companions/motionvid-templates/catalog.json" ]; then
+  MV_COUNT=$(node -e 'console.log(JSON.parse(require("fs").readFileSync(process.argv[1],"utf8")).totalCount || 0)' "$REPO_DIR/skills/super-video/companions/motionvid-templates/catalog.json")
+  echo "[OK]      motionvid-templates catalog ($MV_COUNT templates)"
+else
+  echo "[MISSING] motionvid-templates/catalog.json"
+  ERRORS=$((ERRORS + 1))
+fi
 
 echo ""
 echo "=== Vendored Engines (sources.lock.json) ==="

@@ -97,3 +97,7 @@
 19. **dnd-skill-library (selected video packs)** (`skills/super-video/engines/dnd-packs/`)
     - Source: https://github.com/DrStrangeVN/dnd-skill-library
     - License: MIT
+
+20. **MotionVid Template Catalog (reference blueprints)** (`skills/super-video/companions/motionvid-templates/`)
+    - Source: https://motionvid.ai/templates
+    - Scope: Public template metadata and text motion choreography summaries indexed for inspiration and clean-room code rebuilds in HyperFrames, Muse `code-to-video`, or Remotion (no proprietary video/asset files redistributed).
