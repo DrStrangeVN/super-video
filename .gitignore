@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+__pycache__/
+*.pyc
+.tmp/
+video-work/
+out/
+renders/
+qa/
+*.log

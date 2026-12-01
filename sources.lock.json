@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-01T07:57:27.548Z",
+  "engines": {
+    "auto-editor": {
+      "type": "git",
+      "repo": "https://github.com/WyattBlue/auto-editor.git",
+      "license": "Unlicense",
+      "entrySkill": "INDEX.md",
+      "branch": "master",
+      "sha": "ed80cb2738e15eee751d931b5f63e0cc99707dcf",
+      "commitDate": "2026-11-30T18:28:26-05:00",
+      "fileCount": 6
+    },
+    "colab-operator": {
+      "type": "git",
+      "repo": "https://github.com/googlecolab/google-colab-cli.git",
+      "license": "Apache-2.0",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "f7a72a3abd1f1fafa7ababed1c9e693e1c2057f1",
+      "commitDate": "2026-11-30T23:01:33-08:00",
+      "fileCount": 1
+    },
+    "davinci-resolve-mcp": {
+      "type": "git",
+      "repo": "https://github.com/samuelgursky/davinci-resolve-mcp.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "5a6931d8b8801bcc73fa948ef39d7d4cb8e51f8c",
+      "commitDate": "2026-11-30T19:05:36-05:00",
+      "fileCount": 17
+    },
+    "dnd-packs": {
+      "type": "git",
+      "repo": "https://github.com/DrStrangeVN/dnd-skill-library.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "master",
+      "sha": "fd0c17a5d9cb97d169946224d87d6c089fbe2c75",
+      "commitDate": "2026-11-30T12:45:19+07:00",
+      "fileCount": 220
+    },
+    "gbro-collage-broll": {
+      "type": "git",
+      "repo": "https://github.com/pyang5166/gbro-collage-broll.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "a1a4ee2e2abf7d44e460026b706d0c72c2cf8a91",
+      "commitDate": "2026-07-15T20:50:46+08:00",
+      "fileCount": 10
+    },
+    "gflow-cli": {
+      "type": "git",
+      "repo": "https://github.com/ffroliva/gflow-cli.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "develop",
+      "sha": "06a21bafbe09ab17703b7104e03e1885beeca88f",
+      "commitDate": "2026-11-30T22:00:31Z",
+      "fileCount": 9
+    },
+    "hyperframes": {
+      "type": "git",
+      "repo": "https://github.com/heygen-com/hyperframes.git",
+      "license": "Apache-2.0",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "f3aad750f96436be8c35e9419951ea3cd3929981",
+      "commitDate": "2026-12-01T06:45:44Z",
+      "fileCount": 348
+    },
+    "hyperframes-launches": {
+      "type": "git-index",
+      "repo": "https://github.com/heygen-com/hyperframes-launches.git",
+      "license": "Apache-2.0",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "d7ac35069d74a3a437780579b3b7fe2f3eeace5f",
+      "commitDate": "2026-09-26T03:36:50-04:00",
+      "fileCount": 1
+    },
+    "magicui": {
+      "type": "git",
+      "repo": "https://github.com/magicuidesign/magicui.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "1278d872938a718a27fd026da314f3c0f48d85e6",
+      "commitDate": "2026-11-28T01:10:46+09:00",
+      "fileCount": 3
+    },
+    "motionmaxxing": {
+      "type": "git",
+      "repo": "https://github.com/Tejashmakwana/motionmaxxing.git",
+      "license": "Apache-2.0",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c",
+      "commitDate": "2026-10-06T23:50:42+05:30",
+      "fileCount": 57
+    },
+    "muse-animated-short": {
+      "type": "git",
+      "repo": "https://github.com/sonlovinbot-team/Muse-animated-short-film.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "72561de52eb8e9ee240f5f79d0485e8d584912a8",
+      "commitDate": "2026-10-31T12:45:34+07:00",
+      "fileCount": 22
+    },
+    "muse-code-to-video": {
+      "type": "local",
+      "repo": "local://muse-core/skills/code-to-video",
+      "license": "Apache-2.0 AND MIT AND OFL-1.1",
+      "entrySkill": "SKILL.md",
+      "version": "local-2026-12-01",
+      "fileCount": 32
+    },
+    "muse-video-prompt": {
+      "type": "git",
+      "repo": "https://github.com/masonmosen/muse-video-prompt-skill.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "master",
+      "sha": "0885b51e9b96da786939882751d929c186e9378b",
+      "commitDate": "2026-11-05T08:30:23Z",
+      "fileCount": 13
+    },
+    "premiere-pro-mcp": {
+      "type": "git",
+      "repo": "https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "b644313abcd92b6bd0529dfa56542c314a580b8d",
+      "commitDate": "2026-11-28T00:11:02Z",
+      "fileCount": 1
+    },
+    "remotion": {
+      "type": "git",
+      "repo": "https://github.com/remotion-dev/skills.git",
+      "license": "NOASSERTION",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "commitDate": "2026-11-30T16:04:41+01:00",
+      "fileCount": 264
+    },
+    "seecut": {
+      "type": "git",
+      "repo": "https://github.com/YeJe-cpu/SeeCut.git",
+      "license": "NOASSERTION",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "b05d7ed27404a064060e0d370402f562b0c0c02e",
+      "commitDate": "2026-10-30T17:46:33+08:00",
+      "fileCount": 37
+    },
+    "vibe-motion": {
+      "type": "git",
+      "repo": "https://github.com/vibe-motion/skills.git",
+      "license": "NOASSERTION",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "f558ec411484b7b20893dff0a1d4408dd386044c",
+      "commitDate": "2026-11-11T13:40:28+08:00",
+      "fileCount": 89
+    },
+    "video-shotcraft": {
+      "type": "git",
+      "repo": "https://github.com/Vincentwei1021/video-shotcraft.git",
+      "license": "Apache-2.0",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "28c4648da7ad101cfdce7dd0576d646dca8dc439",
+      "commitDate": "2026-11-29T14:01:36+08:00",
+      "fileCount": 647
+    },
+    "video-use": {
+      "type": "git",
+      "repo": "https://github.com/browser-use/video-use.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "43cfc566833548093455c9d4a46bd69913b7e552",
+      "commitDate": "2026-10-08T15:16:59-07:00",
+      "fileCount": 31
+    }
+  },
+  "trackedRuntimes": {
+    "editroom": {
+      "repo": "https://github.com/robbietilton/Editroom.git",
+      "branch": "main",
+      "role": "macOS native 23MB editor with 40+ MCP interfaces",
+      "sha": "e921fc78e79e65e98599dcf1c695d35995ca7f78"
+    },
+    "faster-whisper": {
+      "repo": "https://github.com/SYSTRAN/faster-whisper.git",
+      "branch": "master",
+      "role": "CTranslate2 word-level speech transcription",
+      "sha": "6cb639e70786aea42b9233006ae60eaf07190bdb"
+    },
+    "gsap": {
+      "repo": "https://github.com/greensock/GSAP.git",
+      "branch": "master",
+      "role": "Default web/HyperFrames animation engine",
+      "sha": "5e6c35ff8eedea12d4f229129def635277d8b0f2"
+    },
+    "manim-3b1b": {
+      "repo": "https://github.com/3b1b/manim.git",
+      "branch": "master",
+      "role": "3Blue1Brown ManimGL original engine",
+      "sha": "fafa083a4fb274bba9cabde0b6e2f50ba6da0622"
+    },
+    "manim-community": {
+      "repo": "https://github.com/ManimCommunity/manim.git",
+      "branch": "main",
+      "role": "Community math & explainer animation runtime",
+      "sha": "637c86fd63af247eee6adde55fb9280a8e2ac422"
+    },
+    "motion-canvas": {
+      "repo": "https://github.com/motion-canvas/motion-canvas.git",
+      "branch": "main",
+      "role": "TypeScript technical explainer animations + visual timeline",
+      "sha": "7b91435c301d530351dcf5ebb91dd139c002e405"
+    },
+    "pyCapCut": {
+      "repo": "https://github.com/GuanYixuan/pyCapCut.git",
+      "branch": "main",
+      "role": "Python CapCut international draft automation",
+      "sha": "ec61408d9f039c4045f946370bb35746b89b2479"
+    },
+    "pyJianYingDraft": {
+      "repo": "https://github.com/GuanYixuan/pyJianYingDraft.git",
+      "branch": "main",
+      "role": "Python Jianying draft automation",
+      "sha": "1e228479dda361e312e85f6037002346cf6dca9a"
+    },
+    "real-esrgan": {
+      "repo": "https://github.com/xinntao/Real-ESRGAN.git",
+      "branch": "master",
+      "role": "AI video/image upscaling & restoration",
+      "sha": "a4abfb2979a7bbff3f69f58f58ae324608821e27"
+    },
+    "remotion-core": {
+      "repo": "https://github.com/remotion-dev/remotion.git",
+      "branch": "main",
+      "role": "React programmatic video renderer",
+      "sha": "8fd574efdaa6fb43a1643b997bd57114077158bc"
+    }
+  }
+}

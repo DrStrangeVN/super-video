@@ -1,0 +1,330 @@
+{
+  "enginesDir": "skills/super-video/engines",
+  "lockFile": "sources.lock.json",
+  "watchFile": "UPSTREAM-WATCH.md",
+  "engines": {
+    "hyperframes": {
+      "type": "git",
+      "repo": "https://github.com/heygen-com/hyperframes.git",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "sparsePaths": ["skills", ".agents/skills"],
+      "copies": [
+        { "from": "skills", "to": "skills" },
+        { "from": ".agents/skills", "to": "agent-skills" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "hyperframes-launches": {
+      "type": "git-index",
+      "repo": "https://github.com/heygen-com/hyperframes-launches.git",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "entrySkill": "INDEX.md"
+    },
+    "muse-code-to-video": {
+      "type": "local",
+      "localPath": "~/.local/share/muse/skills/bundled/muse-core/skills/code-to-video",
+      "repo": "local://muse-core/skills/code-to-video",
+      "license": "Apache-2.0 AND MIT AND OFL-1.1",
+      "copies": [
+        { "from": ".", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "remotion": {
+      "type": "git",
+      "repo": "https://github.com/remotion-dev/skills.git",
+      "branch": "main",
+      "license": "NOASSERTION",
+      "sparsePaths": ["skills"],
+      "copies": [
+        { "from": "skills", "to": "." }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "video-shotcraft": {
+      "type": "git",
+      "repo": "https://github.com/Vincentwei1021/video-shotcraft.git",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "excludeDirs": [".git", ".github", "node_modules", "examples", "demo", "demos", "public/videos", "assets", "gallery"],
+      "copies": [
+        { "from": ".", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "motionmaxxing": {
+      "type": "git",
+      "repo": "https://github.com/Tejashmakwana/motionmaxxing.git",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "excludeDirs": [".git", ".github", "node_modules", "docs/media", "studies", "runtime/hero3d/vendor"],
+      "copies": [
+        { "from": ".", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "vibe-motion": {
+      "type": "git",
+      "repo": "https://github.com/vibe-motion/skills.git",
+      "branch": "main",
+      "license": "NOASSERTION",
+      "copies": [
+        { "from": ".", "to": "." }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "magicui": {
+      "type": "git",
+      "repo": "https://github.com/magicuidesign/magicui.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills/magic-ui"],
+      "copies": [
+        { "from": "skills/magic-ui", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "video-use": {
+      "type": "git",
+      "repo": "https://github.com/browser-use/video-use.git",
+      "branch": "main",
+      "license": "MIT",
+      "excludeDirs": [".git", ".github", "tests", "static"],
+      "copies": [
+        { "from": ".", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "auto-editor": {
+      "type": "git",
+      "repo": "https://github.com/WyattBlue/auto-editor.git",
+      "branch": "master",
+      "license": "Unlicense",
+      "sparsePaths": ["skills"],
+      "copies": [
+        { "from": "skills", "to": "." }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "seecut": {
+      "type": "git",
+      "repo": "https://github.com/YeJe-cpu/SeeCut.git",
+      "branch": "main",
+      "license": "NOASSERTION",
+      "copies": [
+        { "from": "skill/seecut", "to": "." },
+        { "from": "README.md", "to": "UPSTREAM_README.md" }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "gbro-collage-broll": {
+      "type": "git",
+      "repo": "https://github.com/pyang5166/gbro-collage-broll.git",
+      "branch": "main",
+      "license": "MIT",
+      "copies": [
+        { "from": ".", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "gflow-cli": {
+      "type": "git",
+      "repo": "https://github.com/ffroliva/gflow-cli.git",
+      "branch": "develop",
+      "license": "MIT",
+      "sparsePaths": ["plugins/gflow/skills"],
+      "copies": [
+        { "from": "plugins/gflow/skills", "to": "." }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "muse-video-prompt": {
+      "type": "git",
+      "repo": "https://github.com/masonmosen/muse-video-prompt-skill.git",
+      "branch": "master",
+      "license": "MIT",
+      "copies": [
+        { "from": ".", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "muse-animated-short": {
+      "type": "git",
+      "repo": "https://github.com/sonlovinbot-team/Muse-animated-short-film.git",
+      "branch": "main",
+      "license": "MIT",
+      "copies": [
+        { "from": ".", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "davinci-resolve-mcp": {
+      "type": "git",
+      "repo": "https://github.com/samuelgursky/davinci-resolve-mcp.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": [".agents/skills"],
+      "copies": [
+        { "from": ".agents/skills", "to": "." }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "premiere-pro-mcp": {
+      "type": "git",
+      "repo": "https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills/premiere-pro-mcp"],
+      "copies": [
+        { "from": "skills/premiere-pro-mcp", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "colab-operator": {
+      "type": "git",
+      "repo": "https://github.com/googlecolab/google-colab-cli.git",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "sparsePaths": ["skills/colab-operator"],
+      "copies": [
+        { "from": "skills/colab-operator", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "dnd-packs": {
+      "type": "git",
+      "repo": "https://github.com/DrStrangeVN/dnd-skill-library.git",
+      "branch": "master",
+      "license": "MIT",
+      "sparsePaths": ["opuscar", "video-production", "backend-api/vieneu-api-client"],
+      "copies": [
+        { "from": "video-production/motion-video", "to": "core-workflows/motion-video" },
+        { "from": "video-production/local-real-estate-video", "to": "core-workflows/local-real-estate-video" },
+        { "from": "video-production/vieneu-tts", "to": "core-workflows/vieneu-tts" },
+        { "from": "backend-api/vieneu-api-client", "to": "core-workflows/vieneu-api-client" },
+        { "from": "video-production/remotion-general", "to": "core-workflows/remotion-general" },
+        { "from": "video-production/hyperframes-general", "to": "core-workflows/hyperframes-general" },
+        { "from": "video-production/dark-wisdom", "to": "core-workflows/dark-wisdom" },
+        { "from": "video-production/magic-moment-video", "to": "core-workflows/magic-moment-video" },
+        { "from": "video-production/motion-canvas", "to": "core-workflows/motion-canvas" },
+        { "from": "video-production/math-explainer-3b1b-video", "to": "core-workflows/math-explainer-3b1b-video" },
+        { "from": "video-production/manim", "to": "core-workflows/manim" },
+        { "from": "video-production/opuscar-telestrator", "to": "core-workflows/opuscar-telestrator" },
+
+        { "from": "opuscar", "to": "opuscar" },
+
+        { "from": "video-production/opus55-motion-graphics", "to": "opus55/opus55-motion-graphics" },
+        { "from": "video-production/opus55-3d-scenes", "to": "opus55/opus55-3d-scenes" },
+        { "from": "video-production/opus55-explainers", "to": "opus55/opus55-explainers" },
+        { "from": "video-production/opus-motion-canvas", "to": "opus55/opus-motion-canvas" },
+        { "from": "video-production/opus-motion-shader", "to": "opus55/opus-motion-shader" },
+        { "from": "video-production/opus-motion-svg-gsap", "to": "opus55/opus-motion-svg-gsap" },
+        { "from": "video-production/opus-motion-threejs", "to": "opus55/opus-motion-threejs" },
+
+        { "from": "video-production/cinematic-explainer-video", "to": "templates-vertical/cinematic-explainer-video" },
+        { "from": "video-production/ecommerce-explainer-video", "to": "templates-vertical/ecommerce-explainer-video" },
+        { "from": "video-production/english-listening-video", "to": "templates-vertical/english-listening-video" },
+        { "from": "video-production/english-mistakes-video", "to": "templates-vertical/english-mistakes-video" },
+        { "from": "video-production/engraving-editorial-video", "to": "templates-vertical/engraving-editorial-video" },
+        { "from": "video-production/farm-product-promo-video", "to": "templates-vertical/farm-product-promo-video" },
+        { "from": "video-production/history-explainer-video", "to": "templates-vertical/history-explainer-video" },
+        { "from": "video-production/law-explainer-video", "to": "templates-vertical/law-explainer-video" },
+        { "from": "video-production/office-skills-video", "to": "templates-vertical/office-skills-video" },
+        { "from": "video-production/paper-collage-doc-video", "to": "templates-vertical/paper-collage-doc-video" },
+        { "from": "video-production/paper-explainer-video", "to": "templates-vertical/paper-explainer-video" },
+        { "from": "video-production/travel-itinerary-video", "to": "templates-vertical/travel-itinerary-video" },
+        { "from": "video-production/ugc-product-video", "to": "templates-vertical/ugc-product-video" },
+        { "from": "video-production/ugc-review-video", "to": "templates-vertical/ugc-review-video" },
+        { "from": "video-production/ugc-try-on-video", "to": "templates-vertical/ugc-try-on-video" },
+        { "from": "video-production/ugc-tutorial-video", "to": "templates-vertical/ugc-tutorial-video" },
+        { "from": "video-production/ugc-unboxing-video", "to": "templates-vertical/ugc-unboxing-video" },
+        { "from": "video-production/ugc-website-video", "to": "templates-vertical/ugc-website-video" },
+
+        { "from": "video-production/ffmpeg-pro", "to": "post-audio-sub/ffmpeg-pro" },
+        { "from": "video-production/video-sound-design", "to": "post-audio-sub/video-sound-design" },
+        { "from": "video-production/subtitle-pro", "to": "post-audio-sub/subtitle-pro" },
+        { "from": "video-production/video-upscaling", "to": "post-audio-sub/video-upscaling" },
+        { "from": "video-production/video-color-grading", "to": "post-audio-sub/video-color-grading" },
+        { "from": "video-production/voice-performance-direction", "to": "post-audio-sub/voice-performance-direction" },
+
+        { "from": "video-production/video-gen-prompting", "to": "ai-prompting/video-gen-prompting" },
+        { "from": "video-production/veo-video-prompting", "to": "ai-prompting/veo-video-prompting" },
+        { "from": "video-production/sora-video-prompting", "to": "ai-prompting/sora-video-prompting" },
+        { "from": "video-production/seedance-video-prompting", "to": "ai-prompting/seedance-video-prompting" },
+        { "from": "video-production/grok-video-prompting", "to": "ai-prompting/grok-video-prompting" },
+        { "from": "video-production/hunyuan-video-prompting", "to": "ai-prompting/hunyuan-video-prompting" },
+        { "from": "video-production/ltx-video-prompting", "to": "ai-prompting/ltx-video-prompting" },
+
+        { "from": "video-production/yt-script", "to": "youtube-growth/yt-script" },
+        { "from": "video-production/yt-package", "to": "youtube-growth/yt-package" },
+        { "from": "video-production/yt-shorts", "to": "youtube-growth/yt-shorts" },
+        { "from": "video-production/yt-audit", "to": "youtube-growth/yt-audit" },
+        { "from": "video-production/yt-retention", "to": "youtube-growth/yt-retention" },
+        { "from": "video-production/yt-seo", "to": "youtube-growth/yt-seo" },
+        { "from": "video-production/yt-viral", "to": "youtube-growth/yt-viral" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    }
+  },
+  "trackedRuntimes": {
+    "remotion-core": {
+      "repo": "https://github.com/remotion-dev/remotion.git",
+      "branch": "main",
+      "role": "React programmatic video renderer"
+    },
+    "motion-canvas": {
+      "repo": "https://github.com/motion-canvas/motion-canvas.git",
+      "branch": "main",
+      "role": "TypeScript technical explainer animations + visual timeline"
+    },
+    "gsap": {
+      "repo": "https://github.com/greensock/GSAP.git",
+      "branch": "master",
+      "role": "Default web/HyperFrames animation engine"
+    },
+    "manim-community": {
+      "repo": "https://github.com/ManimCommunity/manim.git",
+      "branch": "main",
+      "role": "Community math & explainer animation runtime"
+    },
+    "manim-3b1b": {
+      "repo": "https://github.com/3b1b/manim.git",
+      "branch": "master",
+      "role": "3Blue1Brown ManimGL original engine"
+    },
+    "editroom": {
+      "repo": "https://github.com/robbietilton/Editroom.git",
+      "branch": "main",
+      "role": "macOS native 23MB editor with 40+ MCP interfaces"
+    },
+    "pyJianYingDraft": {
+      "repo": "https://github.com/GuanYixuan/pyJianYingDraft.git",
+      "branch": "main",
+      "role": "Python Jianying draft automation"
+    },
+    "pyCapCut": {
+      "repo": "https://github.com/GuanYixuan/pyCapCut.git",
+      "branch": "main",
+      "role": "Python CapCut international draft automation"
+    },
+    "faster-whisper": {
+      "repo": "https://github.com/SYSTRAN/faster-whisper.git",
+      "branch": "master",
+      "role": "CTranslate2 word-level speech transcription"
+    },
+    "real-esrgan": {
+      "repo": "https://github.com/xinntao/Real-ESRGAN.git",
+      "branch": "master",
+      "role": "AI video/image upscaling & restoration"
+    }
+  }
+}
