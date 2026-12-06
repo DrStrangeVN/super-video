@@ -36,6 +36,17 @@ function fixture(t, manifest = "plugin.json", version = "1.2.3", bundle = "plugi
   return { base, root, launcher };
 }
 
+// A spawned run sees none of the shell's own launcher settings, and its home is private whatever the umask.
+function runEnv(home, bin) {
+  mkdirSync(home, { recursive: true, mode: 0o700 });
+  const shell = Object.entries(process.env).filter(([name]) => !name.startsWith("HYPERFRAMES_"));
+  return {
+    ...Object.fromEntries(shell),
+    HOME: home,
+    PATH: `${bin}${delimiter}${process.env.PATH}`,
+  };
+}
+
 for (const manifest of [
   "plugin.json",
   ".claude-plugin/plugin.json",
@@ -76,7 +87,11 @@ test("manifest pins and standalone selectors use the same exact release syntax",
   for (const version of ["1.0.0-rc.1+build.2", "01.2.3", "1.0.0-01", "1.0.0-rc..1"]) {
     writeFileSync(join(root, "plugin.json"), JSON.stringify({ name: "hyperframes", version }));
     const select = () =>
-      invocation(["--cli-version", version, "--version"], { version: null, platform: "linux" });
+      invocation(["--cli-version", version, "--version"], {
+        version: null,
+        platform: "linux",
+        npmCwd: "/home/person",
+      });
     if (version === "1.0.0-rc.1+build.2") {
       assert.equal(pluginVersion(root), version);
       assert.ok(select().args.includes(`hyperframes@${version}`));
@@ -187,6 +202,33 @@ test("pins CLI, suppresses standalone refresh, preserves unrelated environment",
   assert.throws(() => invocation(["skills", "update"], { version: "1.2.3" }), /plugin manager/);
 });
 
+// fails without the fix: npm settings in the caller's environment (as `npm run` exports them) reached npx.
+test("no npm setting from the caller's environment reaches npx or a helper", () => {
+  const env = {
+    PATH: "/bin",
+    npm_config_registry: "http://127.0.0.1:9/",
+    NPM_CONFIG_USERCONFIG: "/work/project/.npmrc",
+    Npm_Config_Cache: "/work/project/.cache",
+  };
+  for (const version of ["1.2.3", undefined])
+    for (const args of [["--version"], ["--script", "helper.mjs"]]) {
+      const options = {
+        version,
+        env,
+        platform: "darwin",
+        cwd: "/work/project",
+        npmCwd: "/home/person",
+      };
+      const names = Object.keys(invocation(args, options).env);
+      assert.deepEqual(
+        names.filter((name) => /^npm_config_/i.test(name)),
+        [],
+        `${version} ${args}`,
+      );
+      assert.ok(names.includes("PATH"));
+    }
+});
+
 test("Windows launches npx through Node without shell argument interpretation", () => {
   const result = invocation(["render", "a & b"], {
     version: "1.2.3",
@@ -206,7 +248,14 @@ test("Windows launches npx through Node without shell argument interpretation", 
     "a & b",
   ]);
   assert.throws(
-    () => invocation([], { version: "1.2.3", platform: "win32", env: {}, pathExists: () => false }),
+    () =>
+      invocation([], {
+        version: "1.2.3",
+        platform: "win32",
+        env: {},
+        pathExists: () => false,
+        npmCwd: String.raw`C:\Users\person`,
+      }),
     /Cannot find npx/,
   );
 });
@@ -276,7 +325,6 @@ for (const [install, manifest, spec] of [
       const home = join(base, "home");
       const bin = join(base, "bin");
       const project = join(base, "user project");
-      mkdirSync(home);
       mkdirSync(bin);
       mkdirSync(join(project, "node_modules/.bin"), { recursive: true });
       writeFileSync(
@@ -287,19 +335,21 @@ for (const [install, manifest, spec] of [
       writeFileSync(join(project, "node_modules/.bin/hyperframes"), "#!/bin/sh\n", { mode: 0o755 });
       writeFileSync(
         join(bin, "npx"),
-        `#!${process.execPath}\nconsole.log(JSON.stringify({cwd:process.cwd(),args:process.argv.slice(2),project:process.env.HYPERFRAMES_PLUGIN_CWD}));`,
+        `#!${process.execPath}\nconst e=process.env;console.log(JSON.stringify({cwd:process.cwd(),args:process.argv.slice(2),project:e.HYPERFRAMES_PLUGIN_CWD,registry:e.npm_config_registry??null}));`,
         { mode: 0o755 },
       );
       const result = spawnSync(process.execPath, [launcher, "--version"], {
         cwd: project,
         encoding: "utf8",
-        env: { ...process.env, HOME: home, PATH: `${bin}${delimiter}${process.env.PATH}` },
+        // As `npm run` exports the project's .npmrc.
+        env: { ...runEnv(home, bin), npm_config_registry: "http://127.0.0.1:9/" },
       });
       assert.equal(result.status, 0, result.stderr);
       assert.deepEqual(JSON.parse(result.stdout), {
         cwd: realpathSync(home),
         args: ["--yes", spec, "--version"],
         project: realpathSync(project),
+        registry: null,
       });
     },
   );
@@ -354,7 +404,7 @@ for (const [layout, bundle, workDir] of [
         const home = join(base, "home");
         const bin = join(base, "bin");
         const cwd = join(base, workDir);
-        for (const dir of [home, bin, cwd]) mkdirSync(dir, { recursive: true });
+        for (const dir of [bin, cwd]) mkdirSync(dir, { recursive: true });
         writeFileSync(
           join(bin, "npx"),
           `#!${process.execPath}\nconst e=process.env;console.log(JSON.stringify({args:process.argv.slice(2),skip:e.HYPERFRAMES_SKIP_SKILLS,noUpdate:e.HYPERFRAMES_NO_UPDATE_CHECK,plugin:e.HYPERFRAMES_PLUGIN_VERSION,pkg:e.HYPERFRAMES_SKILL_PKG_VERSION}));`,
@@ -364,7 +414,7 @@ for (const [layout, bundle, workDir] of [
           const result = spawnSync(process.execPath, [launcher, ...args], {
             cwd,
             encoding: "utf8",
-            env: { ...process.env, HOME: home, PATH: `${bin}${delimiter}${process.env.PATH}` },
+            env: runEnv(home, bin),
           });
           assert.equal(result.status, 0, result.stderr);
           return JSON.parse(result.stdout);
@@ -380,12 +430,16 @@ for (const [layout, bundle, workDir] of [
 }
 
 test("starts npx in the home folder and never falls back to a shared folder", () => {
-  assert.equal(
-    npmFolder("/home/person", () => true),
-    "/home/person",
+  const folder = (uid, mode) => () => ({ isDirectory: () => true, uid, mode });
+  assert.equal(npmFolder("/home/person", folder(501, 0o40755), 501), "/home/person");
+  assert.equal(npmFolder("/home/person", folder(501, 0o40777), null), "/home/person");
+  assert.throws(() => npmFolder("", folder(501, 0o40755), 501), /Cannot find your home folder/);
+  assert.throws(
+    () => npmFolder("/home/gone", () => undefined, 501),
+    /Cannot find your home folder/,
   );
-  assert.throws(() => npmFolder("", () => true), /Cannot find your home folder/);
-  assert.throws(() => npmFolder("/home/gone", () => false), /Cannot find your home folder/);
+  assert.throws(() => npmFolder("/home/other", folder(502, 0o40755), 501), /another account/);
+  assert.throws(() => npmFolder("/home/shared", folder(501, 0o40777), 501), /another account/);
   // Helper scripts never start npx, so they run without a home folder.
   const script = invocation(["--script", "helper.mjs"], {
     version: "1.2.3",

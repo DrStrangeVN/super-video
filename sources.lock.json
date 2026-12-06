@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T07:57:27.548Z",
+  "updatedAt": "2026-12-06T07:52:09.461Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -8,8 +8,8 @@
       "license": "Unlicense",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "ed80cb2738e15eee751d931b5f63e0cc99707dcf",
-      "commitDate": "2026-11-30T18:28:26-05:00",
+      "sha": "1d679c922b4148d989c2da5b2c378bdcaf347dcb",
+      "commitDate": "2026-12-05T13:25:19-05:00",
       "fileCount": 6
     },
     "colab-operator": {
@@ -18,8 +18,8 @@
       "license": "Apache-2.0",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "f7a72a3abd1f1fafa7ababed1c9e693e1c2057f1",
-      "commitDate": "2026-11-30T23:01:33-08:00",
+      "sha": "e8c602a92302388b72ee2af14549ece191826757",
+      "commitDate": "2026-12-04T16:18:33-08:00",
       "fileCount": 1
     },
     "davinci-resolve-mcp": {
@@ -28,8 +28,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "5a6931d8b8801bcc73fa948ef39d7d4cb8e51f8c",
-      "commitDate": "2026-11-30T19:05:36-05:00",
+      "sha": "cd4a2924a1dab022dea7761e6aef0ef3ce79065f",
+      "commitDate": "2026-12-05T22:57:07-05:00",
       "fileCount": 17
     },
     "dnd-packs": {
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "develop",
-      "sha": "06a21bafbe09ab17703b7104e03e1885beeca88f",
-      "commitDate": "2026-11-30T22:00:31Z",
+      "sha": "3d146624a8f99b9c5c870901b74f680f69bb960b",
+      "commitDate": "2026-12-05T23:06:43Z",
       "fileCount": 9
     },
     "hyperframes": {
@@ -68,9 +68,9 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "f3aad750f96436be8c35e9419951ea3cd3929981",
-      "commitDate": "2026-12-01T06:45:44Z",
-      "fileCount": 348
+      "sha": "45ec3d06d0f53483d36d4184686058de238809e6",
+      "commitDate": "2026-12-06T07:26:00Z",
+      "fileCount": 349
     },
     "hyperframes-launches": {
       "type": "git-index",
@@ -88,8 +88,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "1278d872938a718a27fd026da314f3c0f48d85e6",
-      "commitDate": "2026-11-28T01:10:46+09:00",
+      "sha": "2ef6969696aa8ddea19dbaf9a77536285e318694",
+      "commitDate": "2026-12-02T08:48:30+09:00",
       "fileCount": 3
     },
     "motionmaxxing": {
@@ -117,7 +117,7 @@
       "repo": "local://muse-core/skills/code-to-video",
       "license": "Apache-2.0 AND MIT AND OFL-1.1",
       "entrySkill": "SKILL.md",
-      "version": "local-2026-12-01",
+      "version": "local-2026-12-06",
       "fileCount": 32
     },
     "muse-video-prompt": {
@@ -126,8 +126,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "master",
-      "sha": "0885b51e9b96da786939882751d929c186e9378b",
-      "commitDate": "2026-11-05T08:30:23Z",
+      "sha": "e184502501b0c2599117d5b6d1540797922c9792",
+      "commitDate": "2026-12-02T11:25:45+08:00",
       "fileCount": 13
     },
     "premiere-pro-mcp": {
@@ -176,9 +176,9 @@
       "license": "Apache-2.0",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "28c4648da7ad101cfdce7dd0576d646dca8dc439",
-      "commitDate": "2026-11-29T14:01:36+08:00",
-      "fileCount": 647
+      "sha": "4f563b92a0faa6d401ed67249c369609cc304c60",
+      "commitDate": "2026-12-05T22:35:03+08:00",
+      "fileCount": 646
     },
     "video-use": {
       "type": "git",
@@ -196,7 +196,7 @@
       "repo": "https://github.com/robbietilton/Editroom.git",
       "branch": "main",
       "role": "macOS native 23MB editor with 40+ MCP interfaces",
-      "sha": "e921fc78e79e65e98599dcf1c695d35995ca7f78"
+      "sha": "be096b18e2dc76661791dbb8ea8196050cb5001e"
     },
     "faster-whisper": {
       "repo": "https://github.com/SYSTRAN/faster-whisper.git",
@@ -240,6 +240,12 @@
       "role": "Python Jianying draft automation",
       "sha": "1e228479dda361e312e85f6037002346cf6dca9a"
     },
+    "react-bits": {
+      "repo": "https://github.com/DavidHDev/react-bits.git",
+      "branch": "main",
+      "role": "Animated React/GSAP/Tailwind text, shader & UI components",
+      "sha": "5427a690fb5f489113f83cbfbde0f29e7f345e0c"
+    },
     "real-esrgan": {
       "repo": "https://github.com/xinntao/Real-ESRGAN.git",
       "branch": "master",
@@ -250,7 +256,7 @@
       "repo": "https://github.com/remotion-dev/remotion.git",
       "branch": "main",
       "role": "React programmatic video renderer",
-      "sha": "8fd574efdaa6fb43a1643b997bd57114077158bc"
+      "sha": "e23559c407c47c3bd79fc147e2ff16d621fad9fb"
     }
   }
 }

@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "playbooks": {
+    "hyperframes-html-video": {
+      "name": "Lane 1A: HyperFrames HTML/CSS/GSAP Code Video",
+      "file": "engines/hyperframes/INDEX.md"
+    },
+    "muse-code-video": {
+      "name": "Lane 1B: Muse Code-to-Video (Blind VQA + SFX)",
+      "file": "engines/muse-code-to-video/SKILL.md"
+    },
+    "remotion-programmatic": {
+      "name": "Lane 1C: Remotion React Programmatic Video",
+      "file": "engines/remotion/INDEX.md"
+    },
+    "video-shotcraft-promo": {
+      "name": "Lane 1D: Video Shotcraft Product Promos",
+      "file": "engines/video-shotcraft/SKILL.md"
+    },
+    "motion-craft-blueprints": {
+      "name": "Lane 2: Motion Craft, Blueprints & Manim Explainers",
+      "file": "companions/motion-blueprints/SKILL.md"
+    },
+    "footage-auto-cut": {
+      "name": "Lane 3: Footage Auto-Cut, Auto-Editor & CapCut/Editroom",
+      "file": "engines/auto-editor/INDEX.md"
+    },
+    "ai-video-gen": {
+      "name": "Lane 4: AI Video Gen (Google Flow Veo / B-Roll)",
+      "file": "engines/gflow-cli/INDEX.md"
+    },
+    "pro-nle-mcp": {
+      "name": "Lane 5: DaVinci Resolve & Premiere Pro MCP",
+      "file": "engines/davinci-resolve-mcp/INDEX.md"
+    },
+    "audio-gpu-offload": {
+      "name": "Lane 6: Whisper Captions, ESRGAN & Colab GPU",
+      "file": "companions/whisper-esrgan-colab/SKILL.md"
+    },
+    "tri-production-packs": {
+      "name": "Lane 7: Trí Channel Production Packs",
+      "file": "engines/dnd-packs/INDEX.md"
+    }
+  },
+  "archetypes": [
+    {
+      "id": "hyperframes-promo-motion",
+      "title": "Code-First HTML/GSAP Motion Graphics & Promos",
+      "primaryPlaybook": "hyperframes-html-video",
+      "keywords": ["hyperframes", "gsap", "tao video", "tao video moi", "sinh video", "video gioi thieu", "code to video", "html video", "motion graphics", "slideshow"],
+      "templateRefs": ["overrides/preferences.md"],
+      "engineRefs": ["engines/hyperframes/INDEX.md", "engines/hyperframes-launches/INDEX.md", "engines/motionmaxxing/SKILL.md"]
+    },
+    {
+      "id": "muse-canvas-blind-qa",
+      "title": "Pure f(t) Canvas/SVG Code-to-Video with Blind VQA Loop",
+      "primaryPlaybook": "muse-code-video",
+      "keywords": ["muse", "canvas video", "blind qa", "vqa", "f(t)", "sfx.py"],
+      "templateRefs": ["overrides/preferences.md"],
+      "engineRefs": ["engines/muse-code-to-video/SKILL.md", "engines/motionmaxxing/SKILL.md"]
+    },
+    {
+      "id": "remotion-react-video",
+      "title": "Remotion React Data Stories, SaaS Templates & Captions",
+      "primaryPlaybook": "remotion-programmatic",
+      "keywords": ["remotion", "react video", "data story", "saas video", "tiktok captions"],
+      "templateRefs": ["overrides/preferences.md"],
+      "engineRefs": ["engines/remotion/INDEX.md", "engines/magicui/SKILL.md"]
+    },
+    {
+      "id": "shotcraft-product-launch",
+      "title": "Video Shotcraft Cinematic UI Promos (124 Shot Cards)",
+      "primaryPlaybook": "video-shotcraft-promo",
+      "keywords": ["shotcraft", "product demo", "ui promo", "ink press", "launch promo"],
+      "templateRefs": ["overrides/preferences.md"],
+      "engineRefs": ["engines/video-shotcraft/SKILL.md", "engines/hyperframes-launches/INDEX.md"]
+    },
+    {
+      "id": "motion-blueprints-manim",
+      "title": "Motion Blueprints (MotionVid/Jitter/ReactBits) & Manim Math",
+      "primaryPlaybook": "motion-craft-blueprints",
+      "keywords": ["manim", "motion canvas", "math video", "blueprint", "jitter", "reactbits", "vibe motion", "motionvid"],
+      "templateRefs": ["overrides/preferences.md", "companions/manim-motion-canvas/SKILL.md"],
+      "engineRefs": ["companions/motion-blueprints/SKILL.md", "engines/vibe-motion/INDEX.md", "engines/motionmaxxing/SKILL.md"]
+    },
+    {
+      "id": "talking-head-autocut-nle",
+      "title": "Auto-Editor Silence Cut, SeeCut, CapCut & Editroom",
+      "primaryPlaybook": "footage-auto-cut",
+      "keywords": ["auto-editor", "seecut", "capcut", "jianying", "editroom", "talking head", "silence cut", "cat khoang lang"],
+      "templateRefs": ["overrides/preferences.md", "companions/capcut-jianying/SKILL.md", "companions/editroom/SKILL.md"],
+      "engineRefs": ["engines/auto-editor/INDEX.md", "engines/seecut/SKILL.md", "engines/video-use/SKILL.md"]
+    },
+    {
+      "id": "ai-veo-flow-broll",
+      "title": "Google Flow Veo 3.1 / Omni & Paper-Collage B-Roll",
+      "primaryPlaybook": "ai-video-gen",
+      "keywords": ["veo", "google flow", "gflow", "ai video", "b-roll", "collage", "nano banana", "omni"],
+      "templateRefs": ["overrides/preferences.md"],
+      "engineRefs": ["engines/gflow-cli/INDEX.md", "engines/gbro-collage-broll/SKILL.md", "engines/muse-video-prompt/SKILL.md"]
+    },
+    {
+      "id": "davinci-premiere-nle-mcp",
+      "title": "DaVinci Resolve Studio & Premiere Pro MCP Control",
+      "primaryPlaybook": "pro-nle-mcp",
+      "keywords": ["davinci", "resolve", "premiere", "fusion", "color grading", "timeline mcp"],
+      "templateRefs": ["overrides/preferences.md"],
+      "engineRefs": ["engines/davinci-resolve-mcp/INDEX.md", "engines/premiere-pro-mcp/SKILL.md"]
+    },
+    {
+      "id": "whisper-esrgan-colab-gpu",
+      "title": "Faster-Whisper Timestamps, Real-ESRGAN 4K & Colab GPU",
+      "primaryPlaybook": "audio-gpu-offload",
+      "keywords": ["whisper", "faster-whisper", "esrgan", "upscale", "4k", "colab", "gpu", "lufs"],
+      "templateRefs": ["overrides/preferences.md"],
+      "engineRefs": ["companions/whisper-esrgan-colab/SKILL.md", "engines/colab-operator/SKILL.md"]
+    },
+    {
+      "id": "tri-channel-production",
+      "title": "Trí Channel Packs (Học Bóng Rổ, BĐS Dark Map, Dark Wisdom, OpusCar)",
+      "primaryPlaybook": "tri-production-packs",
+      "keywords": ["bong ro", "hoc bong ro", "bds", "bat dong san", "vieneu", "dark wisdom", "opuscar", "telestrator", "motion-video"],
+      "templateRefs": ["overrides/preferences.md"],
+      "engineRefs": ["engines/dnd-packs/INDEX.md"]
+    }
+  ]
+}

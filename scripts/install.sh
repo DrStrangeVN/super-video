@@ -101,7 +101,7 @@ fi
 
 BIN_DIR="$REAL_HOME/.local/bin"
 mkdir -p "$BIN_DIR"
-rm -f "$BIN_DIR/super-video-doctor" "$BIN_DIR/super-video-update" "$BIN_DIR/super-video-sync"
+rm -f "$BIN_DIR/super-video-doctor" "$BIN_DIR/super-video-update" "$BIN_DIR/super-video-sync" "$BIN_DIR/super-video-recommend"
 
 cat > "$BIN_DIR/super-video-doctor" <<EOF
 #!/usr/bin/env bash
@@ -118,13 +118,19 @@ cat > "$BIN_DIR/super-video-sync" <<EOF
 exec node "$REPO_DIR/scripts/sync.mjs" "\$@"
 EOF
 
-chmod +x "$BIN_DIR/super-video-doctor" "$BIN_DIR/super-video-update" "$BIN_DIR/super-video-sync"
+cat > "$BIN_DIR/super-video-recommend" <<EOF
+#!/usr/bin/env bash
+exec node "$REPO_DIR/scripts/recommend.mjs" "\$@"
+EOF
+
+chmod +x "$BIN_DIR/super-video-doctor" "$BIN_DIR/super-video-update" "$BIN_DIR/super-video-sync" "$BIN_DIR/super-video-recommend"
 
 if [ "$HOME" != "$REAL_HOME" ] && [ -d "$HOME/.local/bin" ]; then
   if [ "$(cd "$HOME/.local/bin" && pwd -P)" != "$(cd "$BIN_DIR" && pwd -P)" ]; then
     ln -sfn "$BIN_DIR/super-video-doctor" "$HOME/.local/bin/super-video-doctor"
     ln -sfn "$BIN_DIR/super-video-update" "$HOME/.local/bin/super-video-update"
     ln -sfn "$BIN_DIR/super-video-sync" "$HOME/.local/bin/super-video-sync"
+    ln -sfn "$BIN_DIR/super-video-recommend" "$HOME/.local/bin/super-video-recommend"
   fi
 fi
 
