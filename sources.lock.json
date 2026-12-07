@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T11:12:01.195Z",
+  "updatedAt": "2026-12-07T01:36:49.044Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -8,8 +8,8 @@
       "license": "Unlicense",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "1d679c922b4148d989c2da5b2c378bdcaf347dcb",
-      "commitDate": "2026-12-05T13:25:19-05:00",
+      "sha": "a1add51acef8d0f4f87741f784806e2aa883bd64",
+      "commitDate": "2026-12-06T20:11:05-05:00",
       "fileCount": 6
     },
     "colab-operator": {
@@ -28,8 +28,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "cd4a2924a1dab022dea7761e6aef0ef3ce79065f",
-      "commitDate": "2026-12-05T22:57:07-05:00",
+      "sha": "4130b7750169167bcce36d0214028674a78cb43c",
+      "commitDate": "2026-12-06T20:01:33-05:00",
       "fileCount": 17
     },
     "dnd-packs": {
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "develop",
-      "sha": "4830e31aa434faf2c721320d56499d0d17e3fc7d",
-      "commitDate": "2026-12-06T11:05:50Z",
+      "sha": "12c8ddf5ff329a7736cc36773afc2d460fa77158",
+      "commitDate": "2026-12-06T23:11:58Z",
       "fileCount": 9
     },
     "hyperframes": {
@@ -68,8 +68,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "9ff5d718b696ff4bd96e7467ece9140168f8034a",
-      "commitDate": "2026-12-06T10:07:45Z",
+      "sha": "f1c6312d0b647f94426a70f409bcb6e103ece2a9",
+      "commitDate": "2026-12-07T00:42:59Z",
       "fileCount": 349
     },
     "hyperframes-launches": {
@@ -196,7 +196,7 @@
       "repo": "https://github.com/robbietilton/Editroom.git",
       "branch": "main",
       "role": "macOS native 23MB editor with 40+ MCP interfaces",
-      "sha": "be096b18e2dc76661791dbb8ea8196050cb5001e"
+      "sha": "9d7f5f1376bef7716e969c78d4264930d123b2bf"
     },
     "faster-whisper": {
       "repo": "https://github.com/SYSTRAN/faster-whisper.git",
@@ -244,7 +244,7 @@
       "repo": "https://github.com/DavidHDev/react-bits.git",
       "branch": "main",
       "role": "Animated React/GSAP/Tailwind text, shader & UI components",
-      "sha": "5427a690fb5f489113f83cbfbde0f29e7f345e0c"
+      "sha": "c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3"
     },
     "real-esrgan": {
       "repo": "https://github.com/xinntao/Real-ESRGAN.git",
