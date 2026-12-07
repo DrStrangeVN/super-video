@@ -44,7 +44,7 @@ Read **only** the specific `SKILL.md` needed for the current task.
 
 | Skill | Entry | Purpose |
 |---|---|---|
-| `remotion-license` | [remotion-license/SKILL.md](remotion-license/SKILL.md) | Find Remotion license information, FAQs, terms, and where to buy a license. |
+| `remotion-license` | [remotion-license/SKILL.md](remotion-license/SKILL.md) | Answer Remotion licensing questions, open checkout for a configured license, and manage project members and invitations. |
 
 ## remotion-maps
 

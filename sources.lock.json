@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T01:36:49.044Z",
+  "updatedAt": "2026-12-07T12:25:02.290Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -18,8 +18,8 @@
       "license": "Apache-2.0",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "e8c602a92302388b72ee2af14549ece191826757",
-      "commitDate": "2026-12-04T16:18:33-08:00",
+      "sha": "3754c41f37bfdafd82023ae6855420853a27306c",
+      "commitDate": "2026-12-06T22:40:49-08:00",
       "fileCount": 1
     },
     "davinci-resolve-mcp": {
@@ -28,8 +28,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "4130b7750169167bcce36d0214028674a78cb43c",
-      "commitDate": "2026-12-06T20:01:33-05:00",
+      "sha": "68b08b9d25b37ae7175e91073581acf1cbf95204",
+      "commitDate": "2026-12-06T21:06:25-05:00",
       "fileCount": 17
     },
     "dnd-packs": {
@@ -68,8 +68,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "f1c6312d0b647f94426a70f409bcb6e103ece2a9",
-      "commitDate": "2026-12-07T00:42:59Z",
+      "sha": "98ef190ac7d1598af29afa31aabb733274f6fc4c",
+      "commitDate": "2026-12-07T11:57:12Z",
       "fileCount": 349
     },
     "hyperframes-launches": {
@@ -146,9 +146,9 @@
       "license": "NOASSERTION",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-      "commitDate": "2026-11-30T16:04:41+01:00",
-      "fileCount": 264
+      "sha": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+      "commitDate": "2026-12-07T11:56:42+01:00",
+      "fileCount": 256
     },
     "seecut": {
       "type": "git",
@@ -256,7 +256,7 @@
       "repo": "https://github.com/remotion-dev/remotion.git",
       "branch": "main",
       "role": "React programmatic video renderer",
-      "sha": "e23559c407c47c3bd79fc147e2ff16d621fad9fb"
+      "sha": "5e8e894d7221e01a503751e29291c54ae4b3538f"
     }
   }
 }
