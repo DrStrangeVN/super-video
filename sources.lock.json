@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T12:25:02.290Z",
+  "updatedAt": "2026-12-08T01:36:17.587Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -8,8 +8,8 @@
       "license": "Unlicense",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "a1add51acef8d0f4f87741f784806e2aa883bd64",
-      "commitDate": "2026-12-06T20:11:05-05:00",
+      "sha": "9b027459deaee13d62a250ffbfc531e438b35dfb",
+      "commitDate": "2026-12-07T17:15:20-05:00",
       "fileCount": 6
     },
     "colab-operator": {
@@ -18,8 +18,8 @@
       "license": "Apache-2.0",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "3754c41f37bfdafd82023ae6855420853a27306c",
-      "commitDate": "2026-12-06T22:40:49-08:00",
+      "sha": "10b320144b073b6fba0d637b873aada12f609e5c",
+      "commitDate": "2026-12-07T11:25:59-08:00",
       "fileCount": 1
     },
     "davinci-resolve-mcp": {
@@ -28,8 +28,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "68b08b9d25b37ae7175e91073581acf1cbf95204",
-      "commitDate": "2026-12-06T21:06:25-05:00",
+      "sha": "1576aaed199df10b085478818f468ea969e716c9",
+      "commitDate": "2026-12-07T14:17:05-05:00",
       "fileCount": 17
     },
     "dnd-packs": {
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "develop",
-      "sha": "12c8ddf5ff329a7736cc36773afc2d460fa77158",
-      "commitDate": "2026-12-06T23:11:58Z",
+      "sha": "5d35f16c9c433a3708f7f29bed4b037dac371291",
+      "commitDate": "2026-12-08T01:20:42Z",
       "fileCount": 9
     },
     "hyperframes": {
@@ -68,8 +68,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "98ef190ac7d1598af29afa31aabb733274f6fc4c",
-      "commitDate": "2026-12-07T11:57:12Z",
+      "sha": "111fae503c788e6795fba45a3a77cf6bc54f02b6",
+      "commitDate": "2026-12-08T01:00:58Z",
       "fileCount": 349
     },
     "hyperframes-launches": {
@@ -256,7 +256,7 @@
       "repo": "https://github.com/remotion-dev/remotion.git",
       "branch": "main",
       "role": "React programmatic video renderer",
-      "sha": "5e8e894d7221e01a503751e29291c54ae4b3538f"
+      "sha": "6bfe51c0154564f7f307886a1ba39d4afc3bf5b3"
     }
   }
 }
