@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T01:36:17.587Z",
+  "updatedAt": "2026-12-08T13:49:53.459Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -8,8 +8,8 @@
       "license": "Unlicense",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "9b027459deaee13d62a250ffbfc531e438b35dfb",
-      "commitDate": "2026-12-07T17:15:20-05:00",
+      "sha": "b60a952bcaec36701732057e80083236816121e3",
+      "commitDate": "2026-12-08T01:04:53-05:00",
       "fileCount": 6
     },
     "colab-operator": {
@@ -18,8 +18,8 @@
       "license": "Apache-2.0",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "10b320144b073b6fba0d637b873aada12f609e5c",
-      "commitDate": "2026-12-07T11:25:59-08:00",
+      "sha": "833100995c0ca537db89cb9912fdb785254d311d",
+      "commitDate": "2026-12-08T01:14:02-08:00",
       "fileCount": 1
     },
     "davinci-resolve-mcp": {
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "develop",
-      "sha": "5d35f16c9c433a3708f7f29bed4b037dac371291",
-      "commitDate": "2026-12-08T01:20:42Z",
+      "sha": "72c88efb48203cf3f0cd74e7b19c432c190d3c2a",
+      "commitDate": "2026-12-08T13:31:07Z",
       "fileCount": 9
     },
     "hyperframes": {
@@ -68,8 +68,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "111fae503c788e6795fba45a3a77cf6bc54f02b6",
-      "commitDate": "2026-12-08T01:00:58Z",
+      "sha": "ca7744fd14c3d2ac246f9ddfa6e3e2c6af0df9ef",
+      "commitDate": "2026-12-08T12:13:27Z",
       "fileCount": 349
     },
     "hyperframes-launches": {
@@ -196,7 +196,7 @@
       "repo": "https://github.com/robbietilton/Editroom.git",
       "branch": "main",
       "role": "macOS native 23MB editor with 40+ MCP interfaces",
-      "sha": "9d7f5f1376bef7716e969c78d4264930d123b2bf"
+      "sha": "ff533da6df93f3e0d5d624f9b625f0d6078e012a"
     },
     "faster-whisper": {
       "repo": "https://github.com/SYSTRAN/faster-whisper.git",
@@ -256,7 +256,7 @@
       "repo": "https://github.com/remotion-dev/remotion.git",
       "branch": "main",
       "role": "React programmatic video renderer",
-      "sha": "6bfe51c0154564f7f307886a1ba39d4afc3bf5b3"
+      "sha": "3c5054da90aa5650844326f0f7d857f411bfdf2f"
     }
   }
 }
