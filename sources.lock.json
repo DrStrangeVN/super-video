@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T17:30:57.527Z",
+  "updatedAt": "2026-12-11T01:37:22.372Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -28,8 +28,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "1cd70e4543062e90c0bba04710f67ca0a72b95c5",
-      "commitDate": "2026-12-10T04:58:47-05:00",
+      "sha": "d0ef8256e57a5514fc640ddb9b29bf83fab545c7",
+      "commitDate": "2026-12-10T19:47:40-05:00",
       "fileCount": 17
     },
     "dnd-packs": {
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "develop",
-      "sha": "fcbf06dc9171cba3f235e8f3f95f071969a8fc8f",
-      "commitDate": "2026-12-09T15:02:16Z",
+      "sha": "956097e4bacdd943416d9d411b844eabf8d1fc2b",
+      "commitDate": "2026-12-10T23:48:03Z",
       "fileCount": 9
     },
     "hyperframes": {
@@ -68,8 +68,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "221e7ce5fe2a79fe3d23cfb86aac122c4f796a07",
-      "commitDate": "2026-12-10T15:16:53Z",
+      "sha": "b4f72bf12b999429bb2d512420575be7fad3443d",
+      "commitDate": "2026-12-11T01:08:43Z",
       "fileCount": 349
     },
     "hyperframes-launches": {
@@ -256,7 +256,7 @@
       "repo": "https://github.com/remotion-dev/remotion.git",
       "branch": "main",
       "role": "React programmatic video renderer",
-      "sha": "0c983095c39afb3ba814b454dac5ce346ef60f4e"
+      "sha": "d4997d9247e472f8f4fc275a032e15d5b9a204bb"
     }
   }
 }
