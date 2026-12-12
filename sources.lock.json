@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T18:52:56.770Z",
+  "updatedAt": "2026-12-12T01:37:09.890Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -28,8 +28,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "800864f4d0b55d38cd68f2cf6663136047a570b5",
-      "commitDate": "2026-12-11T06:36:47-05:00",
+      "sha": "6da7b99016501228b47eda92325817fbac314e53",
+      "commitDate": "2026-12-11T19:10:20-05:00",
       "fileCount": 17
     },
     "dnd-packs": {
@@ -68,8 +68,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "150542e6e68f5559a22f35a9c617e993d3446fd0",
-      "commitDate": "2026-12-11T17:54:38Z",
+      "sha": "2c4becf30e48515b7da2dca1524c4d3d948e967d",
+      "commitDate": "2026-12-12T00:54:19Z",
       "fileCount": 349
     },
     "hyperframes-launches": {
@@ -196,7 +196,7 @@
       "repo": "https://github.com/robbietilton/Editroom.git",
       "branch": "main",
       "role": "macOS native 23MB editor with 40+ MCP interfaces",
-      "sha": "0cac533fc6843a4e7a00d8d76fc001758f3bb39d"
+      "sha": "272ebfa5eecb0b397d5cfa0dadcb19d5bf48b395"
     },
     "faster-whisper": {
       "repo": "https://github.com/SYSTRAN/faster-whisper.git",
@@ -256,7 +256,7 @@
       "repo": "https://github.com/remotion-dev/remotion.git",
       "branch": "main",
       "role": "React programmatic video renderer",
-      "sha": "75df476a2ead91fab6756b27337a4db41ff20cb2"
+      "sha": "0105051984155e424cd72ed16858f833008e7ee3"
     }
   }
 }
