@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T17:33:06.237Z",
+  "updatedAt": "2026-12-13T01:36:53.346Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -28,8 +28,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "0528504f5485e58dfa662418e13b2099172cf086",
-      "commitDate": "2026-12-12T05:28:58-05:00",
+      "sha": "3730ae4fa22cac950ecdba3d56c5066f0a647961",
+      "commitDate": "2026-12-12T20:27:34-05:00",
       "fileCount": 17
     },
     "dnd-packs": {
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "develop",
-      "sha": "07c619457d5df5395e2f9a89e5460a976cf05b8f",
-      "commitDate": "2026-12-12T17:31:23Z",
+      "sha": "7617d622db29792724894394bbd8254d8d37fc83",
+      "commitDate": "2026-12-13T01:18:28Z",
       "fileCount": 9
     },
     "hyperframes": {
@@ -68,8 +68,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "b221a4a7a73a32d8d6f6a6a1a28d05967656e76a",
-      "commitDate": "2026-12-12T16:41:54Z",
+      "sha": "5b96931e7dbee9be07ce252a2589004bf6a0972b",
+      "commitDate": "2026-12-13T01:10:51Z",
       "fileCount": 349
     },
     "hyperframes-launches": {
@@ -196,7 +196,7 @@
       "repo": "https://github.com/robbietilton/Editroom.git",
       "branch": "main",
       "role": "macOS native 23MB editor with 40+ MCP interfaces",
-      "sha": "272ebfa5eecb0b397d5cfa0dadcb19d5bf48b395"
+      "sha": "bc3d5ae551944d31cfa7006bb8499877ae6366d5"
     },
     "faster-whisper": {
       "repo": "https://github.com/SYSTRAN/faster-whisper.git",
