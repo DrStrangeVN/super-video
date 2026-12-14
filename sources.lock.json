@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T01:36:23.488Z",
+  "updatedAt": "2026-12-14T18:13:57.067Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -8,8 +8,8 @@
       "license": "Unlicense",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "7f5646c63548b1eefd3fbc6d7b0cf6fd58e6ca0d",
-      "commitDate": "2026-12-13T17:45:51-05:00",
+      "sha": "b62d9ef124d1adfd17311b280301a61734b99feb",
+      "commitDate": "2026-12-14T11:33:08-05:00",
       "fileCount": 6
     },
     "colab-operator": {
@@ -28,8 +28,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "d9a36920d58b644e1e55f0ec80e35ec42cc3f0b8",
-      "commitDate": "2026-12-13T20:01:57-05:00",
+      "sha": "e93b925924a44ffe4e2e7560ed0bf90b2c645698",
+      "commitDate": "2026-12-14T12:58:08-05:00",
       "fileCount": 17
     },
     "dnd-packs": {
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "develop",
-      "sha": "9bec5324b07b2ab533220bf22b6fd1b272e09446",
-      "commitDate": "2026-12-13T23:20:17Z",
+      "sha": "12a2914acbbf63a8e4a7f7cb052652a123cbff2e",
+      "commitDate": "2026-12-14T15:39:27Z",
       "fileCount": 9
     },
     "hyperframes": {
@@ -68,9 +68,9 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "da5eaa9b98b5f7ba3230a75299e98dae30610bf4",
-      "commitDate": "2026-12-13T23:23:35Z",
-      "fileCount": 349
+      "sha": "e0a4b0c22b87814ccaff510751074a779c33cd75",
+      "commitDate": "2026-12-14T17:13:56Z",
+      "fileCount": 387
     },
     "hyperframes-launches": {
       "type": "git-index",
@@ -146,8 +146,8 @@
       "license": "NOASSERTION",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
-      "commitDate": "2026-12-07T11:56:42+01:00",
+      "sha": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "commitDate": "2026-12-14T15:18:01+01:00",
       "fileCount": 256
     },
     "seecut": {
@@ -176,8 +176,8 @@
       "license": "Apache-2.0",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "a05b9b1bd88404db8608b97ee55fb20e5b506db2",
-      "commitDate": "2026-12-13T16:14:39+08:00",
+      "sha": "16e66b021d9d33096c06a45afcfe5615e581dc72",
+      "commitDate": "2026-12-14T15:24:27+08:00",
       "fileCount": 654
     },
     "video-use": {
@@ -256,7 +256,7 @@
       "repo": "https://github.com/remotion-dev/remotion.git",
       "branch": "main",
       "role": "React programmatic video renderer",
-      "sha": "1402acd644f01f0e0fec2df408af22825b178c2b"
+      "sha": "85ef3353ed0670aae7be891701a4e4b568ce837f"
     }
   }
 }

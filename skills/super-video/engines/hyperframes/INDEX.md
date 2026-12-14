@@ -19,6 +19,7 @@ Read **only** the specific `SKILL.md` needed for the current task.
 
 | Skill | Entry | Purpose |
 |---|---|---|
+| `agent-wrapped` | [skills/community/agent-wrapped/SKILL.md](skills/community/agent-wrapped/SKILL.md) | Make a personal Wrapped video from local agent history, memories or supplied notes. Use for “make my Wrapped”, Claude Wrapped, Claude Code Wrapped, Codex Wrapped, ChatGPT Wrapped and editable HyperFrames year-in-review v |
 | `figma` | [skills/figma/SKILL.md](skills/figma/SKILL.md) | Bring Figma into a HyperFrames video - rendered assets, brand tokens, components, storyboard frames as reconstructed motion (frames read as states, not slides), shaders and connector-assisted motion. Use when the person  |
 | `hyperframes-cli` | [skills/hyperframes-cli/SKILL.md](skills/hyperframes-cli/SKILL.md) | HyperFrames CLI - scaffold, check frames, edit timelines, preview, render, share and project history; read JSON and recover from failures. |
 | `hyperframes-registry` | [skills/hyperframes-registry/SKILL.md](skills/hyperframes-registry/SKILL.md) | About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlays, 3D, camera moves. Use it before hand-building any named v |

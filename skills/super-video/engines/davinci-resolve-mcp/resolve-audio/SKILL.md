@@ -54,13 +54,16 @@ can use live UI; direct DB maintenance remains offline. See
 
 - **`audio_plan`** (pure Node) — `list_templates`, `select_template`,
   `track_plan`, `analyze_coverage`, `check_loudness` (R128 −23 / ATSC −24 /
-  streaming −14 targets). Plan the layout before building it live.
+  streaming −14 targets). Plan the layout before building it live. Clips for
+  `analyze_coverage` carry `start`, `duration` and `track`, in seconds.
 - **`fairlight`** — bus routing has **no scripting API**; it patches the
   `FLStudioModelBA` blob. `read_buses_from_blob` (offline); `read_buses_from_db`,
   `expand_buses`, `export_template`/`import_template`, `backup`, `restore` (DB
   path — needs `better-sqlite3`). Writes need Resolve quit plus
   `iConfirmProjectClosed:true` and snapshot the Project.db first, like other DB
-  patches.
+  patches. Pass `timeline` when several timelines have a mixer; `expand_buses`
+  from another timeline replaces the target's whole mixer and needs
+  `replaceTargetMixer:true`.
 - **`audio`** — offline ffmpeg: `split` (silence/TC/intervals), `trim`,
   `convert` (needs ffmpeg on PATH — GPL, not bundled). Align/loudness-measure not
   yet vendored.
