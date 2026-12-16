@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T22:25:41.283Z",
+  "updatedAt": "2026-12-16T13:51:13.347Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "develop",
-      "sha": "3d084aaa3d2fdb26b7b67b0a420df47119ddb223",
-      "commitDate": "2026-12-15T22:21:18Z",
+      "sha": "18d31daa3e833d06f62da235c986c7d23006abc5",
+      "commitDate": "2026-12-16T08:52:51Z",
       "fileCount": 9
     },
     "hyperframes": {
@@ -68,8 +68,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "30545857db2c7aa7f423e45d57d28b39428b9e11",
-      "commitDate": "2026-12-15T21:37:14Z",
+      "sha": "a81aca21b25e88d5cd2ba88ab9eb04d11d36822c",
+      "commitDate": "2026-12-16T13:37:49Z",
       "fileCount": 391
     },
     "hyperframes-launches": {
@@ -136,8 +136,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "18b3f710c3aa5b2afc981ea53b60eca77b9c9abf",
-      "commitDate": "2026-12-15T11:15:41-08:00",
+      "sha": "66931f5eb0481dcb36633adaa244e8b9114874d0",
+      "commitDate": "2026-12-15T19:11:56-08:00",
       "fileCount": 1
     },
     "remotion": {
@@ -244,7 +244,7 @@
       "repo": "https://github.com/DavidHDev/react-bits.git",
       "branch": "main",
       "role": "Animated React/GSAP/Tailwind text, shader & UI components",
-      "sha": "004aaf75e1490ef0dae42e8d104fb9aa82a9b884"
+      "sha": "6d8aba2fb120c47160fa415418daff032386372a"
     },
     "real-esrgan": {
       "repo": "https://github.com/xinntao/Real-ESRGAN.git",
@@ -256,7 +256,7 @@
       "repo": "https://github.com/remotion-dev/remotion.git",
       "branch": "main",
       "role": "React programmatic video renderer",
-      "sha": "8a5448d24580cd523fdfdf364f85917f7a9b8873"
+      "sha": "4bf7bf1652bb06b80940d165c9a06e7c246d5fcc"
     }
   }
 }
