@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T09:04:34.927Z",
+  "updatedAt": "2026-12-18T01:39:21.645Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -8,8 +8,8 @@
       "license": "Unlicense",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "988078a1d0f1cb37eac89f05feb22c43755c1a68",
-      "commitDate": "2026-12-15T01:43:52-05:00",
+      "sha": "7fcfede0d4a4a068dec5f887ae6ba59366ddb146",
+      "commitDate": "2026-12-17T15:01:10-05:00",
       "fileCount": 6
     },
     "colab-operator": {
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "develop",
-      "sha": "4bc97c4c9f5cc00b050706a4071b57167ea1079a",
-      "commitDate": "2026-12-17T00:01:05Z",
+      "sha": "122b6979d416d5194954fb100b7d8ca81a42e249",
+      "commitDate": "2026-12-17T20:29:57Z",
       "fileCount": 9
     },
     "hyperframes": {
@@ -68,8 +68,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "83b6c94fb76ebbee87f352df4d2669a1212dae1c",
-      "commitDate": "2026-12-17T07:25:02Z",
+      "sha": "53de54da1687be447312fdbf0efaf11ea837fdc8",
+      "commitDate": "2026-12-17T20:23:29Z",
       "fileCount": 393
     },
     "hyperframes-launches": {
@@ -176,8 +176,8 @@
       "license": "Apache-2.0",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "16e66b021d9d33096c06a45afcfe5615e581dc72",
-      "commitDate": "2026-12-14T15:24:27+08:00",
+      "sha": "94b137823f3ecc727b72b15bab47877f99f4d2b2",
+      "commitDate": "2026-12-17T23:52:50+08:00",
       "fileCount": 654
     },
     "video-use": {
@@ -196,13 +196,13 @@
       "repo": "https://github.com/robbietilton/Editroom.git",
       "branch": "main",
       "role": "macOS native 23MB editor with 40+ MCP interfaces",
-      "sha": "11069a5dcaf68a9f82f3f2ce0cb40884ef02cd19"
+      "sha": "59d1b2160ae1c8a39be2fde7c57ef291912ecae3"
     },
     "faster-whisper": {
       "repo": "https://github.com/SYSTRAN/faster-whisper.git",
       "branch": "master",
       "role": "CTranslate2 word-level speech transcription",
-      "sha": "6cb639e70786aea42b9233006ae60eaf07190bdb"
+      "sha": "995f3adf91af05bd1f2c1c0646f383e2aa58e918"
     },
     "gsap": {
       "repo": "https://github.com/greensock/GSAP.git",
@@ -244,7 +244,7 @@
       "repo": "https://github.com/DavidHDev/react-bits.git",
       "branch": "main",
       "role": "Animated React/GSAP/Tailwind text, shader & UI components",
-      "sha": "19594c3e432b26bc2d598ef387d9ea78fb366396"
+      "sha": "b00cef80adb56762db207caf80dece9e4768de61"
     },
     "real-esrgan": {
       "repo": "https://github.com/xinntao/Real-ESRGAN.git",
@@ -256,7 +256,7 @@
       "repo": "https://github.com/remotion-dev/remotion.git",
       "branch": "main",
       "role": "React programmatic video renderer",
-      "sha": "384f10e62e105f1d48e6e910fea159a4fcaa976f"
+      "sha": "8c6d22a02788e1cdb1dbef964059b6e1ebb16b26"
     }
   }
 }
