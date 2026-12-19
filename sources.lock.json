@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T08:59:54.375Z",
+  "updatedAt": "2026-12-19T01:42:20.963Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "develop",
-      "sha": "122b6979d416d5194954fb100b7d8ca81a42e249",
-      "commitDate": "2026-12-17T20:29:57Z",
+      "sha": "5cf80402682f7532267b7f076cea8d2d2f4ceb74",
+      "commitDate": "2026-12-18T18:32:28Z",
       "fileCount": 9
     },
     "hyperframes": {
@@ -68,8 +68,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "cbd684ee73f2d182aa18659bffe5d449bb2e3b33",
-      "commitDate": "2026-12-18T01:56:41-05:00",
+      "sha": "ab9b8658b6294b601f4c0da86b4b8ae0956c5ee3",
+      "commitDate": "2026-12-18T23:47:06Z",
       "fileCount": 393
     },
     "hyperframes-launches": {
@@ -196,7 +196,7 @@
       "repo": "https://github.com/robbietilton/Editroom.git",
       "branch": "main",
       "role": "macOS native 23MB editor with 40+ MCP interfaces",
-      "sha": "2037bbf3423337486b1bf5c7b2a6a049b36b1371"
+      "sha": "d6427de6c4b187e712a49e058fef199cccad85e6"
     },
     "faster-whisper": {
       "repo": "https://github.com/SYSTRAN/faster-whisper.git",
@@ -244,7 +244,7 @@
       "repo": "https://github.com/DavidHDev/react-bits.git",
       "branch": "main",
       "role": "Animated React/GSAP/Tailwind text, shader & UI components",
-      "sha": "b00cef80adb56762db207caf80dece9e4768de61"
+      "sha": "14b5503e0fe85fa507300b71ca108facbaeb1932"
     },
     "real-esrgan": {
       "repo": "https://github.com/xinntao/Real-ESRGAN.git",
@@ -256,7 +256,7 @@
       "repo": "https://github.com/remotion-dev/remotion.git",
       "branch": "main",
       "role": "React programmatic video renderer",
-      "sha": "04a0d2e3c5b3212bcc0f8682fe56762fc8ada6cb"
+      "sha": "b27bb46ad5855edfa2f3fbde5d47fad18c40e931"
     }
   }
 }
