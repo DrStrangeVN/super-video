@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T08:48:20.301Z",
+  "updatedAt": "2026-12-20T01:38:50.729Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -8,8 +8,8 @@
       "license": "Unlicense",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "0844058681b6459e37e1960682f7d141f248de9e",
-      "commitDate": "2026-12-19T02:18:03-05:00",
+      "sha": "c2a1c6216f7b5863e14334d9d8e21ce7410e501a",
+      "commitDate": "2026-12-19T15:59:35-05:00",
       "fileCount": 6
     },
     "colab-operator": {
@@ -28,8 +28,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "f5071a298f4d8d76fab285832a1f420206f81a3c",
-      "commitDate": "2026-12-18T22:14:51-05:00",
+      "sha": "0b150f773b4edbbf5e9944a76c6fc0c430107828",
+      "commitDate": "2026-12-19T05:29:39-05:00",
       "fileCount": 17
     },
     "dnd-packs": {
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "develop",
-      "sha": "5cf80402682f7532267b7f076cea8d2d2f4ceb74",
-      "commitDate": "2026-12-18T18:32:28Z",
+      "sha": "81985ea0cd579c37ca0cea293211390d83c1842d",
+      "commitDate": "2026-12-19T21:29:07Z",
       "fileCount": 9
     },
     "hyperframes": {
@@ -68,8 +68,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "fc4ac1048f857239ebbe74eb6a17999130c07502",
-      "commitDate": "2026-12-19T08:35:52Z",
+      "sha": "d48f4622f22542a1f20e76ad808de9d431f65e45",
+      "commitDate": "2026-12-20T00:51:46Z",
       "fileCount": 393
     },
     "hyperframes-launches": {
@@ -88,8 +88,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "1675105373fda92091ead415113de76af5482c91",
-      "commitDate": "2026-12-19T01:48:10-05:00",
+      "sha": "1a684cb05da6194f3658c143435fb223cfbcf20d",
+      "commitDate": "2026-12-19T14:38:46-05:00",
       "fileCount": 3
     },
     "motionmaxxing": {
@@ -202,7 +202,7 @@
       "repo": "https://github.com/SYSTRAN/faster-whisper.git",
       "branch": "master",
       "role": "CTranslate2 word-level speech transcription",
-      "sha": "995f3adf91af05bd1f2c1c0646f383e2aa58e918"
+      "sha": "a2c9cae2717c23cc62daf01c0975b9b8e4ce4445"
     },
     "gsap": {
       "repo": "https://github.com/greensock/GSAP.git",
@@ -256,7 +256,7 @@
       "repo": "https://github.com/remotion-dev/remotion.git",
       "branch": "main",
       "role": "React programmatic video renderer",
-      "sha": "d9e394fc688d35288814e18ed7c04a7fd596e373"
+      "sha": "f7bf0e882db6f7b06e0069bb418c6792f1ec2473"
     }
   }
 }
