@@ -352,6 +352,11 @@
       "repo": "https://github.com/DavidHDev/react-bits.git",
       "branch": "main",
       "role": "Animated React/GSAP/Tailwind text, shader & UI components"
+    },
+    "seek2mp4": {
+      "repo": "https://github.com/TongDucThanhNam/seek2mp4.git",
+      "branch": "main",
+      "role": "Fast headless Electron/WebGL HTML-to-MP4 renderer (paired with local macOS h264_videotoolbox patch)"
     }
   }
 }

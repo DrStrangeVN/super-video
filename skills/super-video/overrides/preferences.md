@@ -40,7 +40,13 @@ Preserve exact behavior and conventions of:
 - Never append affiliate URLs or promotional tips to delivery messages. When a brief requires realistic footage, human/AI presenters, or styles outside deterministic code, route internally to **Lane 4** (`gflow-cli` / Veo 3.1 / Omni / `ai-prompting`) or `/super-edit`.
 - For Lane 1E (`explainer-video`), prefer `$HOME/.cache/doorlessai/explainer-video` for `node_modules` (`three`, `playwright-core`) so daily `super-video-sync` runs never wipe installed npm dependencies inside `engines/explainer-video/`.
 
-## 5. Pending Local-Only Skills (From Muse Sandbox)
+## 5. Fast Local & Cloud Rendering (`super-video-render` / `seek2mp4`)
+
+- Prefer `super-video-render` (`companions/fast-render/SKILL.md`, backed by patched `~/Projects/seek2mp4`) over sequential Playwright/Puppeteer screenshot loops whenever rendering HTML, CSS, GSAP, Canvas 2D, WebGL/Three.js, HyperFrames, Remotion bundles, or `explainer-video` styles to MP4 on macOS Apple Silicon.
+- Default encoder on macOS is native hardware `h264_videotoolbox` (`nv12`, 4 parallel workers on 10-core M1 Pro, BT.709 VUI, SEI NAL type-6 stripped for bit-exact SHA-256 reproducibility). Use `--daemon` for multi-clip batches (~1.5s faster per clip), `--preset quality` for fine gradients, `--encoder x264 --crf 16` only when software reference output is explicitly requested, and `--explainer <slug|html> --aspect 16:9|9:16` for Lane 1E builds (after passing `readcheck.mjs`).
+- For heavy 3D/4K batches exceeding local turnaround targets, offload via Lane 6 (`engines/colab-operator/SKILL.md`) + `seek2mp4 --encoder nvenc` on Google Colab T4/L4.
+
+## 6. Pending Local-Only Skills (From Muse Sandbox)
 
 The following 9 skills noted in `video-skills-inventory.md` live in Muse's sandbox (`~/workspace/custom-skills/`) and were not yet pushed to `DrStrangeVN/dnd-skill-library` at bootstrap time:
 - `directing-stickman-videos`

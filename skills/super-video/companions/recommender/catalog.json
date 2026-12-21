@@ -41,6 +41,10 @@
       "name": "Lane 6: Whisper Captions, ESRGAN & Colab GPU",
       "file": "companions/whisper-esrgan-colab/SKILL.md"
     },
+    "fast-html-render": {
+      "name": "Lane 6: Fast HTML/WebGL/Explainer MP4 Renderer (seek2mp4 + VideoToolbox)",
+      "file": "companions/fast-render/SKILL.md"
+    },
     "tri-production-packs": {
       "name": "Lane 7: Trí Channel Production Packs",
       "file": "engines/dnd-packs/INDEX.md"
@@ -53,7 +57,7 @@
       "primaryPlaybook": "hyperframes-html-video",
       "keywords": ["hyperframes", "gsap", "tao video", "tao video moi", "sinh video", "video gioi thieu", "code to video", "html video", "motion graphics", "slideshow"],
       "templateRefs": ["overrides/preferences.md"],
-      "engineRefs": ["engines/hyperframes/INDEX.md", "engines/hyperframes-launches/INDEX.md", "engines/motionmaxxing/SKILL.md"]
+      "engineRefs": ["engines/hyperframes/INDEX.md", "engines/hyperframes-launches/INDEX.md", "engines/motionmaxxing/SKILL.md", "companions/fast-render/SKILL.md"]
     },
     {
       "id": "muse-canvas-blind-qa",
@@ -69,7 +73,7 @@
       "primaryPlaybook": "remotion-programmatic",
       "keywords": ["remotion", "react video", "data story", "saas video", "tiktok captions"],
       "templateRefs": ["overrides/preferences.md"],
-      "engineRefs": ["engines/remotion/INDEX.md", "engines/magicui/SKILL.md"]
+      "engineRefs": ["engines/remotion/INDEX.md", "engines/magicui/SKILL.md", "companions/fast-render/SKILL.md"]
     },
     {
       "id": "shotcraft-product-launch",
@@ -107,7 +111,8 @@
       "engineRefs": [
         "engines/explainer-video/skills/explainer-video/SKILL.md",
         "engines/explainer-video/skills/explainer-video/references/style-catalog.md",
-        "engines/explainer-video/skills/explainer-video/references/dual-aspect-qa.md"
+        "engines/explainer-video/skills/explainer-video/references/dual-aspect-qa.md",
+        "companions/fast-render/SKILL.md"
       ]
     },
     {
@@ -149,6 +154,26 @@
       "keywords": ["whisper", "faster-whisper", "esrgan", "upscale", "4k", "colab", "gpu", "lufs"],
       "templateRefs": ["overrides/preferences.md"],
       "engineRefs": ["companions/whisper-esrgan-colab/SKILL.md", "engines/colab-operator/SKILL.md"]
+    },
+    {
+      "id": "fast-html-http-render",
+      "title": "Fast Hardware HTML/HTTP/WebGL/Explainer to MP4 (seek2mp4 + VideoToolbox)",
+      "primaryPlaybook": "fast-html-render",
+      "keywords": [
+        "seek2mp4",
+        "super-video-render",
+        "render nhanh",
+        "fast render",
+        "videotoolbox",
+        "h264_videotoolbox",
+        "render html",
+        "render http",
+        "html to mp4",
+        "nvenc",
+        "motion blur subframes"
+      ],
+      "templateRefs": ["overrides/preferences.md"],
+      "engineRefs": ["companions/fast-render/SKILL.md", "engines/colab-operator/SKILL.md"]
     },
     {
       "id": "tri-channel-production",

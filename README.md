@@ -19,10 +19,13 @@ super-video/
 │   │   ├── capcut-jianying/SKILL.md    # pyJianYingDraft & pyCapCut draft export
 │   │   ├── manim-motion-canvas/SKILL.md# ManimCommunity / 3b1b / Motion Canvas guide
 │   │   ├── whisper-esrgan-colab/SKILL.md # Faster-Whisper + Real-ESRGAN + Colab L4/A100
+│   │   ├── fast-render/SKILL.md        # Unified hardware HTML/WebGL/Explainer->MP4 (seek2mp4 + VideoToolbox)
 │   │   └── motion-blueprints/          # Unified motion library (MotionVid + Jitter + ReactBits + Remotion starters)
 │   └── engines/                        # Read-only vendored upstream snapshots (auto-synced)
 ├── scripts/
 │   ├── sync.mjs                        # Sparse-clone & sync engines, generate INDEX.md & UPSTREAM-WATCH.md
+│   ├── fast-render.mjs                 # Unified super-video-render CLI (HTML/HTTP/Remotion/HyperFrames/Explainer)
+│   ├── recommend.mjs                   # Intent recommender CLI (super-video-recommend)
 │   ├── install.sh                      # Symlink skill across agents + archive conflicting duplicates + install CLI wrappers
 │   ├── update.sh                       # Pull latest repo + optional upstream sync + doctor
 │   └── doctor.sh                       # Verify symlinks, engines, companions, and local video runtimes
@@ -44,7 +47,7 @@ super-video/
 | **3** | `video-use`, `auto-editor`, `seecut`, `capcut-jianying`, `editroom` | Talking-head auto-cut, silence stripping, NLE XML & CapCut/JianYing drafts, macOS Editroom MCP |
 | **4** | `gflow-cli`, `gbro-collage-broll`, `muse-video-prompt`, `muse-animated-short`, `ai-prompting` | Google Flow (Veo 3.1 / Omni / Nano Banana MCP), paper-collage B-roll, Muse Video & model prompting |
 | **5** | `davinci-resolve-mcp`, `premiere-pro-mcp` | Direct timeline, color, audio & delivery automation via MCP |
-| **6** | `colab-operator`, `whisper-esrgan-colab`, `post-audio-sub` | Faster-Whisper timestamps, Real-ESRGAN HD/4K restore on Colab L4/A100, FFmpeg & `-14 LUFS` |
+| **6** | `fast-render`, `colab-operator`, `whisper-esrgan-colab`, `post-audio-sub` | Hardware HTML/WebGL/Explainer->MP4 (`super-video-render` / `seek2mp4` + `h264_videotoolbox`), Faster-Whisper, Real-ESRGAN on Colab L4/A100, FFmpeg & `-14 LUFS` |
 | **7** | `dnd-packs` (`core-workflows`, `opuscar`, `opus55`, `templates-vertical`, `youtube-growth`) | Production channel packs, 16 Opuscar styles, Opus55 packs, 12 vertical templates, 6 UGC modes, YT growth |
 
 > Video reverse-engineering / shot-by-shot forensics cross-links to `/super-rea` (Lane 3 `rea-video`) or `engines/hyperframes/skills/reverse-any-video/SKILL.md`.
@@ -61,6 +64,8 @@ cd super-video
 - `super-video-doctor`
 - `super-video-update`
 - `super-video-sync`
+- `super-video-recommend`
+- `super-video-render`
 
 ## Daily Usage & Maintenance
 
@@ -68,6 +73,7 @@ Invoke `/super-video <goal>` in any coding agent.
 
 ```bash
 super-video-doctor             # Check symlinks, locked engines, companions, and local runtimes
+super-video-render --explainer macbook-3d-showcase -o demo.mp4 --aspect 16:9  # Fast VideoToolbox MP4 render
 super-video-update --sync      # Pull latest super-video + re-sync upstream engines locally
 super-video-sync --engine remotion  # Sync a single upstream engine
 super-video-sync --blueprints       # Refresh MotionVid + Jitter + ReactBits + Remotion starters
@@ -78,5 +84,5 @@ super-video-sync --validate         # Offline integrity & schema check
 
 - **Git engines** sync via shallow sparse-checkout (`--depth 1 --filter=blob:none`) into `skills/super-video/engines/<name>/`, stripping demo images/GIFs/audio/video and files > 2 MB during sync so the repository stays lean (~10–15 MB) while preserving 100% of skills and executable scripts.
 - **`muse-code-to-video`** syncs from the local Muse Core bundle when running on a machine with Muse installed, and preserves its vendored snapshot automatically in CI (`--ci`).
-- **Tracked runtime repositories** (`remotion`, `motion-canvas`, `GSAP`, `ManimCommunity`, `3b1b/manim`, `Editroom`, `pyJianYingDraft`, `pyCapCut`, `faster-whisper`, `Real-ESRGAN`) are checked via `git ls-remote` on every sync and logged in `UPSTREAM-WATCH.md`.
+- **Tracked runtime repositories** (`remotion`, `motion-canvas`, `GSAP`, `ManimCommunity`, `3b1b/manim`, `Editroom`, `pyJianYingDraft`, `pyCapCut`, `faster-whisper`, `Real-ESRGAN`, `react-bits`, `seek2mp4`) are checked via `git ls-remote` on every sync and logged in `UPSTREAM-WATCH.md`.
 - User customizations belong strictly in `skills/super-video/SKILL.md`, `skills/super-video/overrides/`, and `skills/super-video/companions/` so upstream updates never overwrite local rules.

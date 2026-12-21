@@ -512,7 +512,7 @@ function validateRepo(manifest) {
     errors.push("Missing skills/super-video/overrides/preferences.md");
   }
 
-  const companions = ["editroom", "capcut-jianying", "manim-motion-canvas", "whisper-esrgan-colab", "motion-blueprints"];
+  const companions = ["editroom", "capcut-jianying", "manim-motion-canvas", "whisper-esrgan-colab", "motion-blueprints", "fast-render"];
   for (const c of companions) {
     const p = path.join(ROOT, "skills/super-video/companions", c, "SKILL.md");
     if (!fs.existsSync(p)) errors.push(`Missing companion skill: ${c}/SKILL.md`);
@@ -560,13 +560,26 @@ function validateRepo(manifest) {
     }
   }
 
+  for (const mjs of ["sync.mjs", "recommend.mjs", "fast-render.mjs"]) {
+    const p = path.join(ROOT, "scripts", mjs);
+    if (!fs.existsSync(p)) {
+      errors.push(`Missing script: scripts/${mjs}`);
+    } else {
+      try {
+        run(process.execPath, ["--check", p]);
+      } catch (err) {
+        errors.push(`Node syntax check failed for scripts/${mjs}: ${err.message}`);
+      }
+    }
+  }
+
   if (errors.length > 0) {
     console.error("Validation failed:");
     for (const e of errors) console.error(`  - ${e}`);
     process.exit(1);
   }
   const count = Object.keys(manifest.engines).length;
-  console.log(`Validation passed: core SKILL.md, overrides, 5 companions (incl. motion-blueprints 4-source library), lockfile, and all ${count} engines verified.`);
+  console.log(`Validation passed: core SKILL.md, overrides, ${companions.length} companions (incl. motion-blueprints & fast-render), lockfile, and all ${count} engines verified.`);
 }
 
 function main() {

@@ -107,3 +107,7 @@
 21. **Explainer Video Studio (`doorlessai/explainer-video`)** (`skills/super-video/engines/explainer-video/`)
     - Source: https://github.com/doorlessai/explainer-video
     - License: MIT (Author: Crazy Mei / `doorlessai`)
+
+22. **seek2mp4** (Tracked runtime & `super-video-render` backend via `skills/super-video/companions/fast-render/`)
+    - Source: https://github.com/TongDucThanhNam/seek2mp4
+    - License: Apache-2.0 (Author: Tong Duc Thanh Nam)

@@ -28,7 +28,7 @@ One entry point for all video creation, editing, motion design, AI video generat
 | **3: Footage & Auto-Cut** | Talking-head auto-editing (`seecut`, `video-use`), silence/dead-air removal + NLE XML (`auto-editor`), CapCut/JianYing draft generation, macOS Editroom 40+ MCP | `engines/video-use/SKILL.md` · `engines/auto-editor/INDEX.md` · `engines/seecut/SKILL.md` · `companions/capcut-jianying/SKILL.md` · `companions/editroom/SKILL.md` | `seecut` watches its own cut; `auto-editor` exports FCPXML/Premiere/Resolve |
 | **4: AI Video Gen & B-Roll** | Google Flow Veo 3.1 / Omni / Nano Banana MCP (`gflow-cli`), paper-collage B-roll (`gbro-collage-broll`), Muse Video prompting/short films, model-specific prompting | `engines/gflow-cli/INDEX.md` · `engines/gbro-collage-broll/SKILL.md` · `engines/muse-video-prompt/SKILL.md` · `engines/muse-animated-short/SKILL.md` · `engines/dnd-packs/INDEX.md` | In `dnd-packs/INDEX.md`, open only `ai-prompting/*` |
 | **5: Pro NLE MCP Control** | Direct timeline editing, color grading, Fusion, audio, conform & delivery inside DaVinci Resolve Studio or Adobe Premiere Pro | `engines/davinci-resolve-mcp/INDEX.md` · `engines/premiere-pro-mcp/SKILL.md` | Requires host NLE + MCP bridge active |
-| **6: Audio, Subtitles & Cloud GPU** | Faster-Whisper word-level timestamps, Real-ESRGAN 4K upscaling, Google Colab L4/A100 GPU offload, FFmpeg/sound/color/LUFS specs | `engines/colab-operator/SKILL.md` · `companions/whisper-esrgan-colab/SKILL.md` · `engines/dnd-packs/INDEX.md` | In `dnd-packs/INDEX.md`, open only `post-audio-sub/*` |
+| **6: Audio, Fast Render & Cloud GPU** | Hardware HTML/WebGL/Explainer->MP4 (`fast-render` / `super-video-render` + `h264_videotoolbox`), Faster-Whisper timestamps, Real-ESRGAN 4K, Colab GPU offload, FFmpeg/LUFS | `companions/fast-render/SKILL.md` · `engines/colab-operator/SKILL.md` · `companions/whisper-esrgan-colab/SKILL.md` · `engines/dnd-packs/INDEX.md` | Use `super-video-render` for fast local MP4 exports; open `post-audio-sub/*` in `dnd-packs` |
 | **7: Trí Production Packs** | Học Bóng Rổ vertical motion (`motion-video`), BĐS OSM dark map (`local-real-estate-video`), VieNeu TTS, `dark-wisdom`, `magic-moment-video`, `opuscar` (16 styles), `opus55`, 12 vertical templates, 6 UGC modes, YouTube growth | `engines/dnd-packs/INDEX.md` | Read `core-workflows/`, `opuscar/`, `opus55/`, `templates-vertical/`, or `youtube-growth/` as needed |
 | **Cross-Link: Video Forensics** | Shot-by-shot teardown of a reference video (filmed vs AI vs 3D vs coded), audio stems, remake blueprint | `engines/hyperframes/skills/reverse-any-video/SKILL.md` (or invoke `/super-rea` Lane 3 `rea-video`) | Use `rea-video` when full `VIDEO.md` forensics is needed |
 
@@ -39,11 +39,13 @@ One entry point for all video creation, editing, motion design, AI video generat
 - **Talking-head + word-synced motion B-roll:** Lane 6 (`whisper-esrgan-colab` / Faster-Whisper) for millisecond timestamps → Lane 3 (`seecut` or `auto-editor`) to tighten speech → Lane 4 (`gbro-collage-broll` / `gflow-cli`) + Lane 2 (`vibe-motion`) for overlays → Lane 3 (`capcut-jianying`) or Lane 5 (`davinci-resolve-mcp`) for final timeline polish.
 - **Heavy AI restore / upscale / transcription:** Offload `Real-ESRGAN` or large `faster-whisper` batches to Colab L4/A100 via Lane 6 (`engines/colab-operator/SKILL.md`).
 - **Codebase / topic -> 3D YouTube explainer (`$0` AI cost):** Lane 1E (`explainer-video`) with dual-aspect (`16:9` + `9:16`) `readcheck.mjs` collision/motion QA + procedural Foley (`-14 LUFS`); escalate only realistic/presenter scenes to Lane 4 (`gflow-cli` / Veo) instead of external third-party sponsor fallbacks.
+- **Fast HTML/WebGL/Explainer -> MP4:** Author in Lane 1A/1B/1C/1D/1E (pass `readcheck.mjs` or `vqa.py` first) → export via `super-video-render` (`companions/fast-render/SKILL.md`, `h264_videotoolbox` + `--daemon` for batches; Colab T4 `nvenc` for heavy 3D queues).
 - **Trí production channel runs:** Start in `overrides/preferences.md` + Lane 7 (`dnd-packs/core-workflows/`), pull motion/QA patterns from Lane 1A/1B/1D/1E as needed, and verify final loudness (`-14 LUFS`) + visual frames before handoff.
 
 ## Maintenance
 
 - Health check: `super-video-doctor`
+- Fast hardware render: `super-video-render --help`
 - Pull repo & re-sync upstreams: `super-video-update --sync`
 - Refresh 4-source blueprints: `super-video-sync --blueprints`
 - Sync one engine: `super-video-sync --engine <name>`

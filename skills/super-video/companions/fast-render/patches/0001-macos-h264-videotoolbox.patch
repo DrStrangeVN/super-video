@@ -1,0 +1,364 @@
+From cacbac987cb71e7f4254c61d8f7be132236f0bac Mon Sep 17 00:00:00 2001
+From: DR STRANGE <160754110+DrStrangeVN@users.noreply.github.com>
+Date: Mon, 21 Dec 2026 22:29:19 +0700
+Subject: [PATCH] feat(macos): add Apple Silicon h264_videotoolbox hardware
+ encoder with deterministic SEI stripping
+
+---
+ electron/cpu-acc.cjs      |  2 +-
+ electron/native-acc.cjs   |  2 +-
+ scripts/bench.mjs         |  2 +-
+ src/cli.ts                |  4 +--
+ src/index.ts              | 68 ++++++++++++++++++++++++++++++++++-----
+ src/setup.ts              | 27 ++++++++++------
+ test/cpu-backend.test.mjs |  3 ++
+ test/unit.test.mjs        | 32 ++++++++++++++++--
+ 8 files changed, 116 insertions(+), 24 deletions(-)
+
+diff --git a/electron/cpu-acc.cjs b/electron/cpu-acc.cjs
+index 86ef788..67e97a1 100644
+--- a/electron/cpu-acc.cjs
++++ b/electron/cpu-acc.cjs
+@@ -437,7 +437,7 @@ function createCpuAddon() {
+       readMs: e.stats.readMs,
+       finalEpoch: e.epoch,
+       pendingYuv: e.pending.length,
+-      gpuRenderer: CPU_RENDERER_LABEL + ' [' + e.kernels.kind + ']'
++      gpuRenderer: (cpuWebglOnGpu() ? cpuGpuWebglLabel() : CPU_RENDERER_LABEL) + ' [' + e.kernels.kind + ']'
+     };
+   };
+ 
+diff --git a/electron/native-acc.cjs b/electron/native-acc.cjs
+index ef04842..ea51d41 100644
+--- a/electron/native-acc.cjs
++++ b/electron/native-acc.cjs
+@@ -515,7 +515,7 @@ async function createNativeAccumulator({ W, H, sub, ditherSeed, encoder, fps, qp
+         ? 0
+         : (ovEnv !== undefined && ovEnv !== '' && Number.isFinite(Number(ovEnv))
+             ? Math.min(4, Math.max(0, Math.floor(Number(ovEnv))))
+-            : (args.includes('h264_qsv') ? 1 : 0));
++            : (args.includes('h264_qsv') || args.includes('h264_videotoolbox') ? 1 : 0));
+       checkBacklog();
+       curLane.expect = args.length > 0;
+       if (!curLane.expect) curLane.resolveSpawned();
+diff --git a/scripts/bench.mjs b/scripts/bench.mjs
+index ea782d6..45ca811 100644
+--- a/scripts/bench.mjs
++++ b/scripts/bench.mjs
+@@ -44,7 +44,7 @@ Options:
+   --no-composite-transforms  Disable automatic will-change: transform promotion (on by default)
+   --composite-transforms     Explicitly enable automatic transform compositing (default)
+   --atlas                    Subframe Atlas (--subframes 2+) or Temporal Frame Atlas (sub=1 / --nvof)
+-  --encoder <mode>           auto | nvenc | qsv | amf | x264 (default: auto)
++  --encoder <mode>           auto | nvenc | qsv | amf | videotoolbox | x264 (default: auto)
+   --preset <mode>            NVENC preset: fast | balanced | quality (default: balanced)
+   --warm <n>                 Benchmark n warm runs via createRenderer() persistent pool
+   --stream                   Benchmark live Fragmented MP4 renderStream() with TTFB measurement
+diff --git a/src/cli.ts b/src/cli.ts
+index ce046ef..c4ff8a1 100644
+--- a/src/cli.ts
++++ b/src/cli.ts
+@@ -90,11 +90,11 @@ Render options:
+   --no-composite-transforms   Disable automatic will-change: transform promotion (on by default;
+                               pass this to force per-frame DOM re-rasterization)
+   --composite-transforms      Explicitly enable automatic transform compositing (default)
+-  --encoder <mode>            auto | nvenc | qsv | amf | x264 (default: auto)
++  --encoder <mode>            auto | nvenc | qsv | amf | videotoolbox | x264 (default: auto)
+   --preset <mode>             Hardware preset: fast | balanced | quality (default: balanced)
+   --audio [auto|none|<path>]  Mux audio: AAC/MP4 natively or .mp3/.wav/.ogg via FFmpeg (default: none; bare --audio = auto)
+   --load-timeout <ms>         Timeout in ms for page load and window.ready (default: 30000; fonts capped at 10000)
+-  --qp <n>                    Constant QP (default: 11 for NVENC, 14 for QSV/AMF)
++  --qp <n>                    Constant QP (default: 11 for NVENC, 14 for QSV/AMF/VideoToolbox)
+   --crf <n>                   x264 CRF value (default: 16)
+   --ffmpeg <path>             Path to ffmpeg binary (or set SEEK2MP4_FFMPEG)
+   --stats                     Print per-segment timings after rendering
+diff --git a/src/index.ts b/src/index.ts
+index 49fc5dd..36e1ad2 100644
+--- a/src/index.ts
++++ b/src/index.ts
+@@ -60,7 +60,7 @@ import {
+   type SegmentStats
+ } from './pool.js';
+ 
+-export type EncoderChoice = 'auto' | 'nvenc' | 'qsv' | 'amf' | 'x264';
++export type EncoderChoice = 'auto' | 'nvenc' | 'qsv' | 'amf' | 'videotoolbox' | 'x264';
+ export type SeekMode = 'auto' | 'custom' | 'media' | 'remotion' | 'hyperframes' | 'fx-bridge' | 'virtual-time';
+ 
+ /** Remotion bundle options (the entry is the bundle's index.html, e.g. from `npx remotion bundle`). */
+@@ -114,7 +114,7 @@ function seekModeWire(seek: SeekMode | undefined, remotion: RemotionOptions | un
+ }
+ export type BlurMode = 'subframe' | 'optical-flow';
+ export type NvencPreset = 'fast' | 'balanced' | 'quality';
+-export type ResolvedEncoder = 'nvenc' | 'qsv' | 'amf' | 'x264';
++export type ResolvedEncoder = 'nvenc' | 'qsv' | 'amf' | 'videotoolbox' | 'x264';
+ export type AudioOption = 'none' | 'auto' | (string & {});
+ 
+ export interface AudioTrackSummary {
+@@ -424,8 +424,8 @@ function validateOptions(opts: RenderOptions): void {
+     throw new Error(`Invalid preset (${preset}): must be "fast", "balanced", or "quality".`);
+   }
+   const enc = opts.encoder ?? 'auto';
+-  if (enc !== 'auto' && enc !== 'nvenc' && enc !== 'qsv' && enc !== 'amf' && enc !== 'x264') {
+-    throw new Error(`Invalid encoder (${enc}): must be "auto", "nvenc", "qsv", "amf", or "x264".`);
++  if (enc !== 'auto' && enc !== 'nvenc' && enc !== 'qsv' && enc !== 'amf' && enc !== 'videotoolbox' && enc !== 'x264') {
++    throw new Error(`Invalid encoder (${enc}): must be "auto", "nvenc", "qsv", "amf", "videotoolbox", or "x264".`);
+   }
+   if (opts.audio !== undefined && (typeof opts.audio !== 'string' || !opts.audio.trim())) {
+     throw new Error('Invalid audio option: expected "none", "auto", or a path to an audio/MP4 file.');
+@@ -723,7 +723,13 @@ export function computeDefaultWorkers(input: DefaultWorkersInput): number {
+     // (h264_nvenc on a Colab/cloud NVIDIA GPU, QSV, AMF) frees it: simulated on 2 cores with a
+     // near-free encoder, 2 workers beat 1 by ~1.3x (5.7-6.5 s vs 7.8-8.2 s, 6 s 1080x1920@60).
+     const reserveForX264 = input.encoder === 'x264' && (input.subframes ?? 1) <= 1;
+-    let w = reserveForX264 ? logical - 1 : logical;
++    let w = input.encoder === 'videotoolbox'
++      // Apple Silicon Media Engine + P-core sweet spot: each Electron worker drives ~2 heavy
++      // threads (Blink/Skia + compositor/Metal) and shares the hardware H.264 engine. Measured on
++      // Apple M1 Pro (10 cores = 8P+2E): 4 workers beat 6w (+13-36%) and 8w (+32%) across DOM,
++      // Canvas 2D, WebGL, and Three.js by avoiding E-core spill and Media Engine contention.
++      ? Math.max(1, Math.min(logical, 6, Math.max(2, Math.floor(logical * 0.45))))
++      : (reserveForX264 ? logical - 1 : logical);
+     w = Math.max(1, Math.min(8, w));
+     if (typeof input.segments === 'number' && input.segments > 0) w = Math.min(w, input.segments);
+     return w;
+@@ -884,6 +890,24 @@ export function probeAmf(ffmpegBin: string): boolean {
+   }
+ }
+ 
++export function probeVideotoolbox(ffmpegBin: string): boolean {
++  if (process.platform !== 'darwin') return false;
++  try {
++    execFileSync(
++      ffmpegBin,
++      [
++        '-v', 'error', '-f', 'lavfi', '-i', 'color=c=black:s=256x256:r=30:d=0.04',
++        '-frames:v', '1', '-pix_fmt', 'yuv420p', '-c:v', 'h264_videotoolbox',
++        '-profile:v', 'high', '-q:v', '72', '-bf', '0', '-allow_sw', '0', '-f', 'null', '-'
++      ],
++      { stdio: 'ignore', windowsHide: true, timeout: 10000 }
++    );
++    return true;
++  } catch {
++    return false;
++  }
++}
++
+ export interface EncoderProbes {
+   hasNativeNvenc: () => boolean;
+   /** Encoder the native engine drives through Media Foundation (see nativeMfEncoder), if any. */
+@@ -891,12 +915,13 @@ export interface EncoderProbes {
+   probeNvenc: () => boolean;
+   probeQsv: () => boolean;
+   probeAmf: () => boolean;
++  probeVideotoolbox?: () => boolean;
+ }
+ 
+ /**
+  * Resolves an EncoderChoice using the priority chain:
+  *   auto: native NVENC -> native Media Foundation (Intel QuickSync, AMD) -> ffmpeg h264_nvenc ->
+- *   Intel QuickSync (h264_qsv) -> AMD AMF (h264_amf) -> libx264.
++ *   Intel QuickSync (h264_qsv) -> AMD AMF (h264_amf) -> Apple VideoToolbox (h264_videotoolbox) -> libx264.
+  * The native encoders come first because they need no ffmpeg.
+  */
+ export function resolveEncoderChoice(
+@@ -914,7 +939,10 @@ export function resolveEncoderChoice(
+     if (probes.probeAmf()) {
+       return { encoder: 'amf', fallbackNote: 'seek2mp4: h264_nvenc/h264_qsv unavailable, using AMD AMF (h264_amf).' };
+     }
+-    return { encoder: 'x264', fallbackNote: 'seek2mp4: hardware H.264 encoders (nvenc/qsv/amf) unavailable, falling back to libx264.' };
++    if (probes.probeVideotoolbox?.()) {
++      return { encoder: 'videotoolbox' };
++    }
++    return { encoder: 'x264', fallbackNote: 'seek2mp4: hardware H.264 encoders (nvenc/qsv/amf/videotoolbox) unavailable, falling back to libx264.' };
+   }
+   if (choice === 'qsv') {
+     if (probes.nativeMf?.() === 'qsv') return { encoder: 'qsv' };
+@@ -930,6 +958,12 @@ export function resolveEncoderChoice(
+     }
+     return { encoder: 'amf' };
+   }
++  if (choice === 'videotoolbox') {
++    if (!probes.probeVideotoolbox?.()) {
++      throw new Error('Encoder "videotoolbox" (h264_videotoolbox) is unavailable on this machine (requires macOS Apple VideoToolbox).');
++    }
++    return { encoder: 'videotoolbox' };
++  }
+   return { encoder: choice };
+ }
+ 
+@@ -975,6 +1009,23 @@ export function buildFfmpegArgs(
+       '-c:v', 'h264_amf', '-quality', amfQuality,
+       '-rc', 'cqp', '-qp_i', String(qp), '-qp_p', String(qp), '-bf', '0'
+     ];
++  } else if (encoder === 'videotoolbox') {
++    // Apple Silicon Media Engine hardware H.264 encoder: -q:v is 1..100 (higher = better quality,
++    // inverse of QP). Default qp=14 maps to q:v 72 (balanced), 68 (fast), 78 (quality).
++    // Native VideoToolbox surfaces are biplanar NV12 (+9% measured throughput vs yuv420p).
++    // Strip H.264 SEI (NAL type 6): VideoToolbox embeds per-session non-deterministic SEI bytes
++    // while video slices themselves are bit-exact; removing type 6 makes MP4 SHA-256 deterministic.
++    const vtQ = Math.max(20, Math.min(95, Math.round(92 - qp * 1.4) + (preset === 'quality' ? 6 : preset === 'fast' ? -4 : 0)));
++    codecArgs = [
++      '-c:v', 'h264_videotoolbox',
++      '-profile:v', 'high',
++      '-q:v', String(vtQ),
++      '-bf', '0',
++      '-allow_sw', '0',
++      ...(preset === 'quality' ? ['-spatial_aq', '1'] : ['-prio_speed', '1']),
++      '-bsf:v', 'filter_units=remove_types=6'
++    ];
++    outPixFmt = 'nv12';
+   } else {
+     // libx264 competes with page compositing for the same cores, and 'medium' (~19 ms per
+     // 1080x1920 frame on 2 threads) was the slowest stage of the whole pipeline, on the CPU backend
+@@ -1684,7 +1735,8 @@ function resolveRuntimeConfig(opts: {
+     nativeMf: () => nativeMfEncoder(gpuCaps),
+     probeNvenc: () => probeCache()?.nvenc ?? probeNvenc(ensureFfmpeg()),
+     probeQsv: () => probeCache()?.qsv ?? probeQsv(ensureFfmpeg()),
+-    probeAmf: () => probeCache()?.amf ?? probeAmf(ensureFfmpeg())
++    probeAmf: () => probeCache()?.amf ?? probeAmf(ensureFfmpeg()),
++    probeVideotoolbox: () => probeCache()?.videotoolbox ?? probeVideotoolbox(ensureFfmpeg())
+   });
+   if (resolvedEnc.fallbackNote) process.stderr.write(resolvedEnc.fallbackNote + '\n');
+   const encoder: ResolvedEncoder = resolvedEnc.encoder;
+diff --git a/src/setup.ts b/src/setup.ts
+index 66db3e8..019cc41 100644
+--- a/src/setup.ts
++++ b/src/setup.ts
+@@ -20,7 +20,7 @@ import {
+   spawnGroupOptions,
+   waitProcessGroupsExit
+ } from './env.js';
+-import { getGpuCapabilities, getGpuFingerprint, invalidateGpuCapsCache, nativeMfEncoder, probeAmf, probeNvenc, probeQsv, type GpuCapabilities } from './index.js';
++import { getGpuCapabilities, getGpuFingerprint, invalidateGpuCapsCache, nativeMfEncoder, probeAmf, probeNvenc, probeQsv, probeVideotoolbox, type GpuCapabilities } from './index.js';
+ 
+ const EVENT_PREFIX = '__SEEK2MP4_EVENT__ ';
+ const MIN_NODE = [22, 12] as const;
+@@ -98,7 +98,7 @@ function indent(text: string): string {
+   return text.split('\n').map((l) => '        ' + l).join('\n');
+ }
+ 
+-function ffmpegEncoders(ffmpegBin: string): { version: string; x264: boolean; nvencListed: boolean; qsvListed: boolean; amfListed: boolean } {
++function ffmpegEncoders(ffmpegBin: string): { version: string; x264: boolean; nvencListed: boolean; qsvListed: boolean; amfListed: boolean; videotoolboxListed: boolean } {
+   const ver = spawnSync(ffmpegBin, ['-hide_banner', '-version'], { encoding: 'utf8', windowsHide: true, timeout: 15000 });
+   const enc = spawnSync(ffmpegBin, ['-hide_banner', '-encoders'], { encoding: 'utf8', windowsHide: true, timeout: 15000 });
+   const version = (ver.stdout || '').split(/\r?\n/)[0]?.replace(/\s*Copyright.*$/, '').replace(/^ffmpeg version /, '').trim() || 'unknown version';
+@@ -108,7 +108,8 @@ function ffmpegEncoders(ffmpegBin: string): { version: string; x264: boolean; nv
+     x264: /\blibx264\b/.test(list),
+     nvencListed: /\bh264_nvenc\b/.test(list),
+     qsvListed: /\bh264_qsv\b/.test(list),
+-    amfListed: /\bh264_amf\b/.test(list)
++    amfListed: /\bh264_amf\b/.test(list),
++    videotoolboxListed: /\bh264_videotoolbox\b/.test(list)
+   };
+ }
+ 
+@@ -241,6 +242,7 @@ interface EncoderProbeCache {
+   nvenc: boolean;
+   qsv: boolean;
+   amf: boolean;
++  videotoolbox?: boolean;
+ }
+ 
+ /**
+@@ -260,14 +262,19 @@ export function encoderProbeKey(ffmpegBin: string): string {
+  * Hardware-encoder availability recorded by the last successful setup for this exact ffmpeg binary
+  * and GPU driver, or null (probe live). SEEK2MP4_ENCODER_PROBE_CACHE=0 always probes live.
+  */
+-export function readCachedEncoderProbe(ffmpegBin: string): { nvenc: boolean; qsv: boolean; amf: boolean } | null {
++export function readCachedEncoderProbe(ffmpegBin: string): { nvenc: boolean; qsv: boolean; amf: boolean; videotoolbox?: boolean } | null {
+   if (process.env.SEEK2MP4_ENCODER_PROBE_CACHE === '0') return null;
+   try {
+     const state = JSON.parse(fs.readFileSync(setupStatePath(), 'utf8')) as SetupState;
+     if (state.v !== 1 || state.packageVersion !== packageVersion()) return null;
+     const c = state.encoderProbe;
+     if (!c || typeof c.key !== 'string' || c.key !== encoderProbeKey(ffmpegBin)) return null;
+-    return { nvenc: c.nvenc === true, qsv: c.qsv === true, amf: c.amf === true };
++    return {
++      nvenc: c.nvenc === true,
++      qsv: c.qsv === true,
++      amf: c.amf === true,
++      ...(typeof c.videotoolbox === 'boolean' ? { videotoolbox: c.videotoolbox } : {})
++    };
+   } catch {
+     return null;
+   }
+@@ -565,13 +572,15 @@ export async function runSetup(options: SetupOptions = {}): Promise<SetupReport>
+   };
+   try {
+     const bin = resolveFfmpeg(options.ffmpegPath);
+-    const { version, x264, nvencListed, qsvListed, amfListed } = ffmpegEncoders(bin);
++    const { version, x264, nvencListed, qsvListed, amfListed, videotoolboxListed } = ffmpegEncoders(bin);
+     const qsv = qsvListed && probeQsv(bin);
+     const amf = amfListed && probeAmf(bin);
+     const nvenc = nvencListed && probeNvenc(bin);
+-    try { encoderProbe = { key: encoderProbeKey(bin), nvenc, qsv, amf }; } catch {}
+-    const encoders = `h264_nvenc ${nvenc ? 'yes' : 'no'}, h264_qsv ${qsv ? 'yes' : 'no'}, h264_amf ${amf ? 'yes' : 'no'}, libx264 ${x264 ? 'yes' : 'no'}`;
+-    if (!x264 && !nvenc && !qsv && !amf) {
++    const videotoolbox = process.platform === 'darwin' && videotoolboxListed && probeVideotoolbox(bin);
++    try { encoderProbe = { key: encoderProbeKey(bin), nvenc, qsv, amf, videotoolbox }; } catch {}
++    const vtEntry = process.platform === 'darwin' || videotoolbox ? `, h264_videotoolbox ${videotoolbox ? 'yes' : 'no'}` : '';
++    const encoders = `h264_nvenc ${nvenc ? 'yes' : 'no'}, h264_qsv ${qsv ? 'yes' : 'no'}, h264_amf ${amf ? 'yes' : 'no'}${vtEntry}, libx264 ${x264 ? 'yes' : 'no'}`;
++    if (!x264 && !nvenc && !qsv && !amf && !videotoolbox) {
+       checks.push({
+         id: 'ffmpeg', status: directEncode ? 'warn' : 'fail',
+         summary: `ffmpeg ${version} has no working H.264 encoder`, detail: `${bin}\nUse a full build such as gyan.dev "release essentials".`, fix: ffmpegFix
+diff --git a/test/cpu-backend.test.mjs b/test/cpu-backend.test.mjs
+index deb4ce5..b72f33a 100644
+--- a/test/cpu-backend.test.mjs
++++ b/test/cpu-backend.test.mjs
+@@ -60,6 +60,9 @@ describe('CPU backend defaults', () => {
+     assert.equal(computeDefaultWorkers({ ...base, encoder: 'nvenc', nvencEngines: 1, logicalCores: 2, subframes: 1 }), 2);
+     assert.equal(computeDefaultWorkers({ ...base, encoder: 'nvenc', nvencEngines: 1, logicalCores: 4, subframes: 1 }), 4);
+     assert.equal(computeDefaultWorkers({ ...base, encoder: 'x264', logicalCores: 2, subframes: 1 }), 1);
++    assert.equal(computeDefaultWorkers({ ...base, encoder: 'videotoolbox', logicalCores: 10, subframes: 1 }), 4);
++    assert.equal(computeDefaultWorkers({ ...base, encoder: 'videotoolbox', logicalCores: 8, subframes: 1 }), 3);
++    assert.equal(computeDefaultWorkers({ ...base, encoder: 'videotoolbox', logicalCores: 16, subframes: 1 }), 6);
+   });
+ 
+   it('segment length depends only on duration and subframes, never on the worker count', () => {
+diff --git a/test/unit.test.mjs b/test/unit.test.mjs
+index 086cb3c..8ee3fe2 100644
+--- a/test/unit.test.mjs
++++ b/test/unit.test.mjs
+@@ -676,9 +676,37 @@ describe('Multi-vendor encoder resolution & FFmpeg args (NVENC / QSV / AMF / x26
+     assert.throws(() => resolveEncoderChoice('amf', {
+       hasNativeNvenc: () => false, probeNvenc: () => false, probeQsv: () => false, probeAmf: () => false
+     }), /h264_amf/i);
+-  });
+ 
+-  it('builds correct FFmpeg BT.709 args for nvenc, qsv, amf, and x264 across presets', () => {
++    const autoVt = resolveEncoderChoice('auto', {
++      hasNativeNvenc: () => false, probeNvenc: () => false, probeQsv: () => false, probeAmf: () => false, probeVideotoolbox: () => true
++    });
++    assert.equal(autoVt.encoder, 'videotoolbox');
++    assert.equal(autoVt.fallbackNote, undefined);
++
++    const okVt = resolveEncoderChoice('videotoolbox', {
++      hasNativeNvenc: () => false, probeNvenc: () => false, probeQsv: () => false, probeAmf: () => false, probeVideotoolbox: () => true
++    });
++    assert.equal(okVt.encoder, 'videotoolbox');
++    assert.throws(() => resolveEncoderChoice('videotoolbox', {
++      hasNativeNvenc: () => false, probeNvenc: () => false, probeQsv: () => false, probeAmf: () => false, probeVideotoolbox: () => false
++    }), /h264_videotoolbox/i);
++  });
++
++  it('builds correct FFmpeg BT.709 args for nvenc, qsv, amf, videotoolbox, and x264 across presets', () => {
++    const vtBal = buildFfmpegArgs('ffmpeg', 1920, 1080, 60, 'videotoolbox', 14, 16, 'out.mp4', 'balanced');
++    assert.ok(vtBal.includes('h264_videotoolbox'));
++    assert.equal(vtBal[vtBal.indexOf('-q:v') + 1], '72');
++    assert.equal(vtBal[vtBal.indexOf('-bf') + 1], '0');
++    assert.equal(vtBal[vtBal.indexOf('-allow_sw') + 1], '0');
++    assert.equal(vtBal[vtBal.indexOf('-prio_speed') + 1], '1');
++    assert.equal(vtBal[vtBal.indexOf('-bsf:v') + 1], 'filter_units=remove_types=6');
++    assert.equal(vtBal[vtBal.lastIndexOf('-pix_fmt') + 1], 'nv12');
++    assert.equal(vtBal[vtBal.lastIndexOf('-color_primaries') + 1], 'bt709');
++    const vtFast = buildFfmpegArgs('ffmpeg', 1920, 1080, 60, 'videotoolbox', 14, 16, 'out.mp4', 'fast');
++    assert.equal(vtFast[vtFast.indexOf('-q:v') + 1], '68');
++    const vtQual = buildFfmpegArgs('ffmpeg', 1920, 1080, 60, 'videotoolbox', 14, 16, 'out.mp4', 'quality');
++    assert.equal(vtQual[vtQual.indexOf('-q:v') + 1], '78');
++    assert.equal(vtQual[vtQual.indexOf('-spatial_aq') + 1], '1');
+     const qsvFast = buildFfmpegArgs('ffmpeg', 1920, 1080, 60, 'qsv', 16, 18, 'out.mp4', 'fast');
+     assert.ok(qsvFast.includes('h264_qsv'));
+     assert.equal(qsvFast[qsvFast.indexOf('-preset') + 1], 'veryfast');
+-- 
+2.54.0 (Apple Git-157)
+

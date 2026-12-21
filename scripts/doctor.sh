@@ -50,7 +50,7 @@ fi
 
 echo ""
 echo "=== Companion Skills ==="
-for comp in editroom capcut-jianying manim-motion-canvas whisper-esrgan-colab motion-blueprints; do
+for comp in editroom capcut-jianying manim-motion-canvas whisper-esrgan-colab motion-blueprints fast-render; do
   if [ -f "$REPO_DIR/skills/super-video/companions/$comp/SKILL.md" ]; then
     echo "[OK]      companion/$comp"
   else
@@ -121,6 +121,15 @@ check_cmd "INFO   " auto-editor "silence/dead-air cutting"
 check_cmd "INFO   " gflow "Google Flow Veo/Omni CLI"
 check_cmd "INFO   " colab "Google Colab GPU offload"
 check_cmd "INFO   " faster-whisper "local word-level transcription"
+check_cmd "INFO   " super-video-render "unified fast HTML/Explainer MP4 renderer"
+
+if [ -f "$REAL_HOME/Projects/seek2mp4/dist/cli.js" ]; then
+  echo "[OK]      seek2mp4 ($REAL_HOME/Projects/seek2mp4/dist/cli.js)"
+elif command -v seek2mp4 >/dev/null 2>&1; then
+  echo "[OK]      seek2mp4 ($(command -v seek2mp4))"
+else
+  echo "[INFO   ] seek2mp4 missing (clone ~/Projects/seek2mp4 for h264_videotoolbox fast rendering)"
+fi
 
 if [ -d "/Applications/Editroom.app" ]; then
   echo "[OK]      Editroom.app (/Applications/Editroom.app)"
