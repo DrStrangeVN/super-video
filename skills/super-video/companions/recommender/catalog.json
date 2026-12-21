@@ -17,6 +17,10 @@
       "name": "Lane 1D: Video Shotcraft Product Promos",
       "file": "engines/video-shotcraft/SKILL.md"
     },
+    "explainer-video-studio": {
+      "name": "Lane 1E: Explainer Video Studio (132 YouTube 3D/Canvas Styles)",
+      "file": "engines/explainer-video/skills/explainer-video/SKILL.md"
+    },
     "motion-craft-blueprints": {
       "name": "Lane 2: Motion Craft, Blueprints & Manim Explainers",
       "file": "companions/motion-blueprints/SKILL.md"
@@ -74,6 +78,37 @@
       "keywords": ["shotcraft", "product demo", "ui promo", "ink press", "launch promo"],
       "templateRefs": ["overrides/preferences.md"],
       "engineRefs": ["engines/video-shotcraft/SKILL.md", "engines/hyperframes-launches/INDEX.md"]
+    },
+    {
+      "id": "explainer-youtube-3d-styles",
+      "title": "Explainer Video Studio — 132 YouTube 3D/Canvas & Dev Launch Styles",
+      "primaryPlaybook": "explainer-video-studio",
+      "keywords": [
+        "explainer-video",
+        "explainer video",
+        "video giai thich",
+        "vox",
+        "kurzgesagt",
+        "fern",
+        "lemmino",
+        "branch education",
+        "oversimplified",
+        "ted-ed",
+        "3d explainer",
+        "youtube explainer",
+        "faceless youtube",
+        "three.js video",
+        "threejs video",
+        "macbook 3d",
+        "saas spatial tour",
+        "readcheck"
+      ],
+      "templateRefs": ["overrides/preferences.md"],
+      "engineRefs": [
+        "engines/explainer-video/skills/explainer-video/SKILL.md",
+        "engines/explainer-video/skills/explainer-video/references/style-catalog.md",
+        "engines/explainer-video/skills/explainer-video/references/dual-aspect-qa.md"
+      ]
     },
     {
       "id": "motion-blueprints-manim",

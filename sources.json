@@ -56,6 +56,28 @@
       ],
       "entrySkill": "SKILL.md"
     },
+    "explainer-video": {
+      "type": "git",
+      "repo": "https://github.com/doorlessai/explainer-video.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["core", "skills", "styles"],
+      "excludeDirs": [
+        ".git",
+        ".github",
+        "node_modules",
+        "docs",
+        ".claude-plugin",
+        ".cursor-plugin",
+        "core/scripts",
+        "core/tests",
+        "core/trailer"
+      ],
+      "copies": [
+        { "from": ".", "to": "." }
+      ],
+      "entrySkill": "skills/explainer-video/SKILL.md"
+    },
     "motionmaxxing": {
       "type": "git",
       "repo": "https://github.com/Tejashmakwana/motionmaxxing.git",

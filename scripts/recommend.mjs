@@ -43,6 +43,7 @@ function runSelfTest(catalog) {
   const probes = [
     { query: "tạo video giới thiệu bằng HyperFrames GSAP", expect: "hyperframes-promo-motion" },
     { query: "tạo video bằng Remotion React data story", expect: "remotion-react-video" },
+    { query: "làm video giải thích 3D phong cách Vox Kurzgesagt explainer video", expect: "explainer-youtube-3d-styles" },
     { query: "video toán học Manim explainer", expect: "motion-blueprints-manim" },
     { query: "sinh video AI bằng Veo Google Flow b-roll", expect: "ai-veo-flow-broll" },
     { query: "chỉnh timeline DaVinci Resolve color grading", expect: "davinci-premiere-nle-mcp" },

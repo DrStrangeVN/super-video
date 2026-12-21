@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T01:37:56.260Z",
+  "updatedAt": "2026-12-21T02:06:43.602Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -42,6 +42,16 @@
       "commitDate": "2026-11-30T12:45:19+07:00",
       "fileCount": 220
     },
+    "explainer-video": {
+      "type": "git",
+      "repo": "https://github.com/doorlessai/explainer-video.git",
+      "license": "MIT",
+      "entrySkill": "skills/explainer-video/SKILL.md",
+      "branch": "main",
+      "sha": "54a75ec737d3f184998b5efeff1e823d6253c048",
+      "commitDate": "2026-12-20T19:40:13+08:00",
+      "fileCount": 440
+    },
     "gbro-collage-broll": {
       "type": "git",
       "repo": "https://github.com/pyang5166/gbro-collage-broll.git",
@@ -68,8 +78,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "a6cbef2a173da2b06e209a8bb0775ac2b831c86f",
-      "commitDate": "2026-12-21T01:07:46Z",
+      "sha": "6ec9f25f576be3f4aefb21a1f32df5a7aacd9206",
+      "commitDate": "2026-12-21T01:29:26Z",
       "fileCount": 393
     },
     "hyperframes-launches": {
@@ -196,7 +206,7 @@
       "repo": "https://github.com/robbietilton/Editroom.git",
       "branch": "main",
       "role": "macOS native 23MB editor with 40+ MCP interfaces",
-      "sha": "d6427de6c4b187e712a49e058fef199cccad85e6"
+      "sha": "16773e91a2023870c2df6fa128df4c9150e39c41"
     },
     "faster-whisper": {
       "repo": "https://github.com/SYSTRAN/faster-whisper.git",
@@ -220,7 +230,7 @@
       "repo": "https://github.com/ManimCommunity/manim.git",
       "branch": "main",
       "role": "Community math & explainer animation runtime",
-      "sha": "637c86fd63af247eee6adde55fb9280a8e2ac422"
+      "sha": "35026a5d073736effdf02e243f48777664698ea7"
     },
     "motion-canvas": {
       "repo": "https://github.com/motion-canvas/motion-canvas.git",

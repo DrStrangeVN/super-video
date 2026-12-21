@@ -103,3 +103,7 @@
     - **Jitter** (`https://jitter.video/templates/llms.txt`): Public UI/motion template catalog indexed for pattern reference.
     - **ReactBits** (`https://github.com/DavidHDev/react-bits`): Open-source React/GSAP/Tailwind animation component index.
     - **Remotion Templates** (`https://www.remotion.dev/templates`): Official Remotion video starter repository directory.
+
+21. **Explainer Video Studio (`doorlessai/explainer-video`)** (`skills/super-video/engines/explainer-video/`)
+    - Source: https://github.com/doorlessai/explainer-video
+    - License: MIT (Author: Crazy Mei / `doorlessai`)
