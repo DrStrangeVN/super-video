@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T02:06:43.602Z",
+  "updatedAt": "2026-12-21T09:55:13.584Z",
   "engines": {
     "auto-editor": {
       "type": "git",
@@ -78,8 +78,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "6ec9f25f576be3f4aefb21a1f32df5a7aacd9206",
-      "commitDate": "2026-12-21T01:29:26Z",
+      "sha": "8fc8907f6b62c041173272555c8cafc97810bebd",
+      "commitDate": "2026-12-21T09:36:47Z",
       "fileCount": 393
     },
     "hyperframes-launches": {
@@ -186,8 +186,8 @@
       "license": "Apache-2.0",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "71d8bb7baa8c06a1bf74e2b6b6ce25169f314dc1",
-      "commitDate": "2026-12-20T22:49:34+08:00",
+      "sha": "ea1eaab4ede71761e7c12ae0ddfb00d364e845b0",
+      "commitDate": "2026-12-21T14:24:04+08:00",
       "fileCount": 654
     },
     "video-use": {
@@ -206,7 +206,7 @@
       "repo": "https://github.com/robbietilton/Editroom.git",
       "branch": "main",
       "role": "macOS native 23MB editor with 40+ MCP interfaces",
-      "sha": "16773e91a2023870c2df6fa128df4c9150e39c41"
+      "sha": "57d74532d8021ad9e33625a2b871875117e76988"
     },
     "faster-whisper": {
       "repo": "https://github.com/SYSTRAN/faster-whisper.git",
@@ -230,7 +230,7 @@
       "repo": "https://github.com/ManimCommunity/manim.git",
       "branch": "main",
       "role": "Community math & explainer animation runtime",
-      "sha": "35026a5d073736effdf02e243f48777664698ea7"
+      "sha": "8c3e74176c9c974782133c90a1ba874908e4dd9c"
     },
     "motion-canvas": {
       "repo": "https://github.com/motion-canvas/motion-canvas.git",
@@ -266,7 +266,7 @@
       "repo": "https://github.com/remotion-dev/remotion.git",
       "branch": "main",
       "role": "React programmatic video renderer",
-      "sha": "f7bf0e882db6f7b06e0069bb418c6792f1ec2473"
+      "sha": "a3dc72ccdc88de30220736610f95471898947736"
     }
   }
 }
