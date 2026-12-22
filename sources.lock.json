@@ -1,7 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T01:38:14.859Z",
+  "updatedAt": "2026-12-22T06:58:51.607Z",
   "engines": {
+    "anything2explainer": {
+      "type": "git",
+      "repo": "https://github.com/Vincentwei1021/anything2explainer.git",
+      "license": "NOASSERTION",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "2380a4d964b43343c6016fdc233cabff783c64a0",
+      "commitDate": "2026-12-21T14:24:14+08:00",
+      "fileCount": 78
+    },
     "auto-editor": {
       "type": "git",
       "repo": "https://github.com/WyattBlue/auto-editor.git",

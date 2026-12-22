@@ -41,7 +41,7 @@ super-video/
 | **1A** | `hyperframes` + `hyperframes-launches` | HTML/CSS/GSAP programmatic video & HeyGen launch shot-sequencing index |
 | **1B** | `muse-code-to-video` | Pure `f(t)` starter + `sfx.py`/`mix.py` + blind-reviewer `vqa.py` QA loop |
 | **1C** | `remotion` | Official 14-skill React video suite (`remotion-dev/skills`) |
-| **1D** | `video-shotcraft` | 124 shot cards, Ink Press template, real UI capture & beat sync |
+| **1D** | `video-shotcraft` + `anything2explainer` | 124 shot cards, Ink Press template, real UI capture, beat sync & black-canvas narrated Remotion explainers |
 | **1E** | `explainer-video` | 132 deterministic Three.js/WebGL/Canvas YouTube 3D & dev launch styles, dual-aspect `readcheck` QA, procedural Foley + `-14 LUFS`, editable thumbnails |
 | **2** | `motionmaxxing`, `vibe-motion`, `magicui`, `motion-blueprints`, `manim-motion-canvas` | Anti-slop motion polish, 17 effects, SaaS UI, MotionVid + Jitter + ReactBits + Remotion starters, math/code explainers |
 | **3** | `video-use`, `auto-editor`, `seecut`, `capcut-jianying`, `editroom` | Talking-head auto-cut, silence stripping, NLE XML & CapCut/JianYing drafts, macOS Editroom MCP |

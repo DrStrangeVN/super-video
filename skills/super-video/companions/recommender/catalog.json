@@ -17,6 +17,10 @@
       "name": "Lane 1D: Video Shotcraft Product Promos",
       "file": "engines/video-shotcraft/SKILL.md"
     },
+    "anything2explainer-remotion": {
+      "name": "Lane 1D: Anything2Explainer Black-Canvas Remotion Explainers",
+      "file": "engines/anything2explainer/SKILL.md"
+    },
     "explainer-video-studio": {
       "name": "Lane 1E: Explainer Video Studio (132 YouTube 3D/Canvas Styles)",
       "file": "engines/explainer-video/skills/explainer-video/SKILL.md"
@@ -82,6 +86,14 @@
       "keywords": ["shotcraft", "product demo", "ui promo", "ink press", "launch promo"],
       "templateRefs": ["overrides/preferences.md"],
       "engineRefs": ["engines/video-shotcraft/SKILL.md", "engines/hyperframes-launches/INDEX.md"]
+    },
+    {
+      "id": "anything2explainer-narrated",
+      "title": "Anything2Explainer Black-Canvas Narrated Remotion Explainers",
+      "primaryPlaybook": "anything2explainer-remotion",
+      "keywords": ["anything2explainer", "black canvas explainer", "topic to explainer", "narrated explainer", "chapter progress bar", "remotion explainer"],
+      "templateRefs": ["overrides/preferences.md"],
+      "engineRefs": ["engines/anything2explainer/SKILL.md", "engines/remotion/INDEX.md", "companions/fast-render/SKILL.md"]
     },
     {
       "id": "explainer-youtube-3d-styles",

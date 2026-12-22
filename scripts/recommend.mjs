@@ -49,6 +49,7 @@ function runSelfTest(catalog) {
     { query: "chỉnh timeline DaVinci Resolve color grading", expect: "davinci-premiere-nle-mcp" },
     { query: "render nhanh html sang mp4 bang seek2mp4 videotoolbox", expect: "fast-html-http-render" },
     { query: "dựng video Học Bóng Rổ VieNeu TTS", expect: "tri-channel-production" },
+    { query: "tạo video giải thích nền đen có giọng đọc bằng anything2explainer remotion explainer", expect: "anything2explainer-narrated" },
   ];
   for (const p of probes) {
     const out = recommend(catalog, p);

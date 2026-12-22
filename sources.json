@@ -56,6 +56,17 @@
       ],
       "entrySkill": "SKILL.md"
     },
+    "anything2explainer": {
+      "type": "git",
+      "repo": "https://github.com/Vincentwei1021/anything2explainer.git",
+      "branch": "main",
+      "license": "NOASSERTION",
+      "excludeDirs": [".git", ".github", "assets", "examples"],
+      "copies": [
+        { "from": ".", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
     "explainer-video": {
       "type": "git",
       "repo": "https://github.com/doorlessai/explainer-video.git",

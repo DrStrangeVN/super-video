@@ -111,3 +111,7 @@
 22. **seek2mp4** (Tracked runtime & `super-video-render` backend via `skills/super-video/companions/fast-render/`)
     - Source: https://github.com/TongDucThanhNam/seek2mp4
     - License: Apache-2.0 (Author: Tong Duc Thanh Nam)
+
+23. **anything2explainer** (`skills/super-video/engines/anything2explainer/`)
+    - Source: https://github.com/Vincentwei1021/anything2explainer
+    - License: NOASSERTION (see upstream repository)
