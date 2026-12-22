@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T06:58:51.607Z",
+  "updatedAt": "2026-12-22T09:42:48.421Z",
   "engines": {
     "anything2explainer": {
       "type": "git",
@@ -18,8 +18,8 @@
       "license": "Unlicense",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "c2a1c6216f7b5863e14334d9d8e21ce7410e501a",
-      "commitDate": "2026-12-19T15:59:35-05:00",
+      "sha": "8f4e1655fd99a095e969d1be16caeefe9e90a5aa",
+      "commitDate": "2026-12-22T00:48:01-05:00",
       "fileCount": 6
     },
     "colab-operator": {
@@ -78,8 +78,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "develop",
-      "sha": "3c529e2e4d33402e9db5b31d457da37ff5b31c5c",
-      "commitDate": "2026-12-22T01:35:28Z",
+      "sha": "f9787817e593196a6d40d13a8283f0f85d5d7591",
+      "commitDate": "2026-12-22T07:24:30Z",
       "fileCount": 9
     },
     "hyperframes": {
@@ -88,8 +88,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "368cc09054650d2027cf3bfdf539c83ce23a1fa2",
-      "commitDate": "2026-12-22T00:52:50Z",
+      "sha": "2910c1dc5d00cb15cda9293da663b1d167ee7c6d",
+      "commitDate": "2026-12-22T09:20:47Z",
       "fileCount": 393
     },
     "hyperframes-launches": {
@@ -108,8 +108,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "7b802517918514fc6b7778eb667b6fa1a219a207",
-      "commitDate": "2026-12-21T18:31:23-05:00",
+      "sha": "2e61cc201b84d3011f607d28859ea0d2eb81793d",
+      "commitDate": "2026-12-21T23:39:28-05:00",
       "fileCount": 3
     },
     "motionmaxxing": {
@@ -216,7 +216,7 @@
       "repo": "https://github.com/robbietilton/Editroom.git",
       "branch": "main",
       "role": "macOS native 23MB editor with 40+ MCP interfaces",
-      "sha": "a02c89efc7525117f2fa9a309fed577da1a4e374"
+      "sha": "df2ddc482615bbdc1fa5a6fd6fdb4072c8f7b77a"
     },
     "faster-whisper": {
       "repo": "https://github.com/SYSTRAN/faster-whisper.git",
@@ -240,7 +240,7 @@
       "repo": "https://github.com/ManimCommunity/manim.git",
       "branch": "main",
       "role": "Community math & explainer animation runtime",
-      "sha": "b38f40505dc340af2d242fa8d1e743826d959d6d"
+      "sha": "6c65d5d56c81291bcfc0ac359bda5ebb573bf8c7"
     },
     "motion-canvas": {
       "repo": "https://github.com/motion-canvas/motion-canvas.git",
@@ -276,13 +276,13 @@
       "repo": "https://github.com/remotion-dev/remotion.git",
       "branch": "main",
       "role": "React programmatic video renderer",
-      "sha": "4d51623ce1351334950e35cb29d9e6f2698d38e8"
+      "sha": "b6d1ca99aa1889de56704c09ff063f9262ef7a15"
     },
     "seek2mp4": {
       "repo": "https://github.com/TongDucThanhNam/seek2mp4.git",
       "branch": "main",
       "role": "Fast headless Electron/WebGL HTML-to-MP4 renderer (paired with local macOS h264_videotoolbox patch)",
-      "sha": "15b069ec21604b6d3e8f2c4e8d1d35154e7f8bf8"
+      "sha": "57ee16435f0555340e19e1f9fea9fdd4666dbe62"
     }
   }
 }
