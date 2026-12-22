@@ -14,7 +14,7 @@ Read **only** the specific `SKILL.md` needed for the current task.
 
 | Skill | Entry | Purpose |
 |---|---|---|
-| `remotion-captions` | [remotion-captions/SKILL.md](remotion-captions/SKILL.md) | Transcribing, displaying and animating captions |
+| `remotion-captions` | [remotion-captions/SKILL.md](remotion-captions/SKILL.md) | Add and style captions |
 
 ## remotion-create
 
@@ -32,31 +32,31 @@ Read **only** the specific `SKILL.md` needed for the current task.
 
 | Skill | Entry | Purpose |
 |---|---|---|
-| `remotion-elements` | [remotion-elements/SKILL.md](remotion-elements/SKILL.md) | Installs Elements, reusable video components such as titles, backgrounds, charts and caption styles, into a Remotion project with `npx remotion elements use`. Registers Element libraries in Remotion Studio with `npx remo |
+| `remotion-elements` | [remotion-elements/SKILL.md](remotion-elements/SKILL.md) | Find and import elements other people have shared |
 
 ## remotion-interactivity
 
 | Skill | Entry | Purpose |
 |---|---|---|
-| `remotion-interactivity` | [remotion-interactivity/SKILL.md](remotion-interactivity/SKILL.md) | Structures Remotion markup so layers, timing and styles are editable in Remotion Studio. Use when writing a new composition or restructuring existing markup. |
+| `remotion-interactivity` | [remotion-interactivity/SKILL.md](remotion-interactivity/SKILL.md) | Structure markup so it becomes editable in Remotion Studio |
 
 ## remotion-license
 
 | Skill | Entry | Purpose |
 |---|---|---|
-| `remotion-license` | [remotion-license/SKILL.md](remotion-license/SKILL.md) | Answer Remotion licensing questions, create a project for checkout, open checkout for a configured license, and manage project members and invitations. |
+| `remotion-license` | [remotion-license/SKILL.md](remotion-license/SKILL.md) | Learn about Remotion's License and buy a Company License |
 
 ## remotion-maps
 
 | Skill | Entry | Purpose |
 |---|---|---|
-| `remotion-maps` | [remotion-maps/SKILL.md](remotion-maps/SKILL.md) | Remotion Map animation knowledge |
+| `remotion-maps` | [remotion-maps/SKILL.md](remotion-maps/SKILL.md) | Create map videos |
 
 ## remotion-markup
 
 | Skill | Entry | Purpose |
 |---|---|---|
-| `remotion-markup` | [remotion-markup/SKILL.md](remotion-markup/SKILL.md) | Content, animation and effects best practices |
+| `remotion-markup` | [remotion-markup/SKILL.md](remotion-markup/SKILL.md) | Best practices for writing Remotion markup |
 
 ## remotion-multimedia
 
@@ -68,7 +68,7 @@ Read **only** the specific `SKILL.md` needed for the current task.
 
 | Skill | Entry | Purpose |
 |---|---|---|
-| `remotion-render` | [remotion-render/SKILL.md](remotion-render/SKILL.md) | Export a Remotion video, still image, or editable OpenTimelineIO timeline |
+| `remotion-render` | [remotion-render/SKILL.md](remotion-render/SKILL.md) | Export as video, audio or still |
 
 ## remotion-saas
 
@@ -80,10 +80,10 @@ Read **only** the specific `SKILL.md` needed for the current task.
 
 | Skill | Entry | Purpose |
 |---|---|---|
-| `remotion-studio` | [remotion-studio/SKILL.md](remotion-studio/SKILL.md) | Preview a Remotion video |
+| `remotion-studio` | [remotion-studio/SKILL.md](remotion-studio/SKILL.md) | Preview and edit your video |
 
 ## remotion-upgrade
 
 | Skill | Entry | Purpose |
 |---|---|---|
-| `remotion-upgrade` | [remotion-upgrade/SKILL.md](remotion-upgrade/SKILL.md) | Upgrade Remotion, and related packages |
+| `remotion-upgrade` | [remotion-upgrade/SKILL.md](remotion-upgrade/SKILL.md) | Upgrade Remotion and skills |
