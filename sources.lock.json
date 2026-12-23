@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T09:42:48.421Z",
+  "updatedAt": "2026-12-23T09:23:41.518Z",
   "engines": {
     "anything2explainer": {
       "type": "git",
@@ -8,8 +8,8 @@
       "license": "NOASSERTION",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "2380a4d964b43343c6016fdc233cabff783c64a0",
-      "commitDate": "2026-12-21T14:24:14+08:00",
+      "sha": "107d6dc8d94584129e8c3c6fb2ae57b88d959ae9",
+      "commitDate": "2026-12-23T15:36:25+08:00",
       "fileCount": 78
     },
     "auto-editor": {
@@ -18,8 +18,8 @@
       "license": "Unlicense",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "8f4e1655fd99a095e969d1be16caeefe9e90a5aa",
-      "commitDate": "2026-12-22T00:48:01-05:00",
+      "sha": "bea88b27e1408c196db0752a461e7fc57f4c0ead",
+      "commitDate": "2026-12-23T04:02:06-05:00",
       "fileCount": 6
     },
     "colab-operator": {
@@ -38,8 +38,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "0b150f773b4edbbf5e9944a76c6fc0c430107828",
-      "commitDate": "2026-12-19T05:29:39-05:00",
+      "sha": "fb086913320cd1c1ff63407f28777029f973588d",
+      "commitDate": "2026-12-23T03:58:15-05:00",
       "fileCount": 17
     },
     "dnd-packs": {
@@ -78,8 +78,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "develop",
-      "sha": "f9787817e593196a6d40d13a8283f0f85d5d7591",
-      "commitDate": "2026-12-22T07:24:30Z",
+      "sha": "d725854d57633615ae1c8814537899852811bca1",
+      "commitDate": "2026-12-23T07:57:02Z",
       "fileCount": 9
     },
     "hyperframes": {
@@ -88,9 +88,9 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "2910c1dc5d00cb15cda9293da663b1d167ee7c6d",
-      "commitDate": "2026-12-22T09:20:47Z",
-      "fileCount": 393
+      "sha": "fad85485fb3ab694480467263624e113993cffde",
+      "commitDate": "2026-12-23T07:21:04Z",
+      "fileCount": 394
     },
     "hyperframes-launches": {
       "type": "git-index",
@@ -108,8 +108,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "2e61cc201b84d3011f607d28859ea0d2eb81793d",
-      "commitDate": "2026-12-21T23:39:28-05:00",
+      "sha": "28abf27952b76cf21a384055ad0eb501222a5656",
+      "commitDate": "2026-12-22T23:04:11-05:00",
       "fileCount": 3
     },
     "motionmaxxing": {
@@ -196,8 +196,8 @@
       "license": "Apache-2.0",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "ea1eaab4ede71761e7c12ae0ddfb00d364e845b0",
-      "commitDate": "2026-12-21T14:24:04+08:00",
+      "sha": "91678a4e27c034be1143b043f92bb5b7b56951ed",
+      "commitDate": "2026-12-23T15:36:14+08:00",
       "fileCount": 654
     },
     "video-use": {
@@ -240,7 +240,7 @@
       "repo": "https://github.com/ManimCommunity/manim.git",
       "branch": "main",
       "role": "Community math & explainer animation runtime",
-      "sha": "6c65d5d56c81291bcfc0ac359bda5ebb573bf8c7"
+      "sha": "a3176232eb267ff6990bde7856f607641720a00d"
     },
     "motion-canvas": {
       "repo": "https://github.com/motion-canvas/motion-canvas.git",
@@ -264,7 +264,7 @@
       "repo": "https://github.com/DavidHDev/react-bits.git",
       "branch": "main",
       "role": "Animated React/GSAP/Tailwind text, shader & UI components",
-      "sha": "7fe393495a743d9ffa48665818c5a60ff99b77bc"
+      "sha": "4c8848811a1add254042c81babee510492d962b2"
     },
     "real-esrgan": {
       "repo": "https://github.com/xinntao/Real-ESRGAN.git",
@@ -276,13 +276,13 @@
       "repo": "https://github.com/remotion-dev/remotion.git",
       "branch": "main",
       "role": "React programmatic video renderer",
-      "sha": "b6d1ca99aa1889de56704c09ff063f9262ef7a15"
+      "sha": "93c285420c8e067502b32cd3033574116929fe84"
     },
     "seek2mp4": {
       "repo": "https://github.com/TongDucThanhNam/seek2mp4.git",
       "branch": "main",
       "role": "Fast headless Electron/WebGL HTML-to-MP4 renderer (paired with local macOS h264_videotoolbox patch)",
-      "sha": "57ee16435f0555340e19e1f9fea9fdd4666dbe62"
+      "sha": "ba1bf1cd45584c65889125118c041d2079578b60"
     }
   }
 }
