@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T09:23:41.518Z",
+  "updatedAt": "2026-12-24T02:33:57.825Z",
   "engines": {
     "anything2explainer": {
       "type": "git",
@@ -38,8 +38,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "fb086913320cd1c1ff63407f28777029f973588d",
-      "commitDate": "2026-12-23T03:58:15-05:00",
+      "sha": "809ba2a00616ce115942e172142da90bec61fdaf",
+      "commitDate": "2026-12-23T07:35:14-05:00",
       "fileCount": 17
     },
     "dnd-packs": {
@@ -78,8 +78,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "develop",
-      "sha": "d725854d57633615ae1c8814537899852811bca1",
-      "commitDate": "2026-12-23T07:57:02Z",
+      "sha": "69c043f8d10e2a1a9549e2c3d3b42cc4b3efadd6",
+      "commitDate": "2026-12-23T18:30:23Z",
       "fileCount": 9
     },
     "hyperframes": {
@@ -88,8 +88,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "fad85485fb3ab694480467263624e113993cffde",
-      "commitDate": "2026-12-23T07:21:04Z",
+      "sha": "ff4c574e4ed1e23f6bc615bcb425686df7eb96ee",
+      "commitDate": "2026-12-24T01:50:37Z",
       "fileCount": 394
     },
     "hyperframes-launches": {
@@ -108,8 +108,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "28abf27952b76cf21a384055ad0eb501222a5656",
-      "commitDate": "2026-12-22T23:04:11-05:00",
+      "sha": "d14087cfba7c74ad9ac8d2bc5a4f161292269578",
+      "commitDate": "2026-12-24T08:24:12+09:00",
       "fileCount": 3
     },
     "motionmaxxing": {
@@ -216,7 +216,7 @@
       "repo": "https://github.com/robbietilton/Editroom.git",
       "branch": "main",
       "role": "macOS native 23MB editor with 40+ MCP interfaces",
-      "sha": "df2ddc482615bbdc1fa5a6fd6fdb4072c8f7b77a"
+      "sha": "7839378d70614ebe4b09628ce00f03441b957664"
     },
     "faster-whisper": {
       "repo": "https://github.com/SYSTRAN/faster-whisper.git",
@@ -264,7 +264,7 @@
       "repo": "https://github.com/DavidHDev/react-bits.git",
       "branch": "main",
       "role": "Animated React/GSAP/Tailwind text, shader & UI components",
-      "sha": "4c8848811a1add254042c81babee510492d962b2"
+      "sha": "cce4edecaebd447b2c44f79d9678b1b0967fd6b3"
     },
     "real-esrgan": {
       "repo": "https://github.com/xinntao/Real-ESRGAN.git",
@@ -276,13 +276,13 @@
       "repo": "https://github.com/remotion-dev/remotion.git",
       "branch": "main",
       "role": "React programmatic video renderer",
-      "sha": "93c285420c8e067502b32cd3033574116929fe84"
+      "sha": "607f85f388e02991ee62a7b24db6505274d93661"
     },
     "seek2mp4": {
       "repo": "https://github.com/TongDucThanhNam/seek2mp4.git",
       "branch": "main",
       "role": "Fast headless Electron/WebGL HTML-to-MP4 renderer (paired with local macOS h264_videotoolbox patch)",
-      "sha": "ba1bf1cd45584c65889125118c041d2079578b60"
+      "sha": "21ab4ce0c89b2056fb4a63416257e25a7e374b8e"
     }
   }
 }
