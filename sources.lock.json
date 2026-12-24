@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T02:33:57.825Z",
+  "updatedAt": "2026-12-24T09:40:20.685Z",
   "engines": {
     "anything2explainer": {
       "type": "git",
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "skills/explainer-video/SKILL.md",
       "branch": "main",
-      "sha": "54a75ec737d3f184998b5efeff1e823d6253c048",
-      "commitDate": "2026-12-20T19:40:13+08:00",
+      "sha": "2bb84a407dbe7786ad60a839d05f4fae7e08519c",
+      "commitDate": "2026-12-24T10:51:36+08:00",
       "fileCount": 440
     },
     "gbro-collage-broll": {
@@ -88,8 +88,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "ff4c574e4ed1e23f6bc615bcb425686df7eb96ee",
-      "commitDate": "2026-12-24T01:50:37Z",
+      "sha": "10def708f10b225f43243c1076ce219ebb77c9b6",
+      "commitDate": "2026-12-24T08:29:46Z",
       "fileCount": 394
     },
     "hyperframes-launches": {
@@ -216,7 +216,7 @@
       "repo": "https://github.com/robbietilton/Editroom.git",
       "branch": "main",
       "role": "macOS native 23MB editor with 40+ MCP interfaces",
-      "sha": "7839378d70614ebe4b09628ce00f03441b957664"
+      "sha": "669c4caeb528ee028cfc993229200338dbadb51a"
     },
     "faster-whisper": {
       "repo": "https://github.com/SYSTRAN/faster-whisper.git",
@@ -264,7 +264,7 @@
       "repo": "https://github.com/DavidHDev/react-bits.git",
       "branch": "main",
       "role": "Animated React/GSAP/Tailwind text, shader & UI components",
-      "sha": "cce4edecaebd447b2c44f79d9678b1b0967fd6b3"
+      "sha": "ba04f87985fe712174c33dc01c783c718828203b"
     },
     "real-esrgan": {
       "repo": "https://github.com/xinntao/Real-ESRGAN.git",
@@ -282,7 +282,7 @@
       "repo": "https://github.com/TongDucThanhNam/seek2mp4.git",
       "branch": "main",
       "role": "Fast headless Electron/WebGL HTML-to-MP4 renderer (paired with local macOS h264_videotoolbox patch)",
-      "sha": "21ab4ce0c89b2056fb4a63416257e25a7e374b8e"
+      "sha": "375f5b8b8ea93489a3780b54d86de640f436b978"
     }
   }
 }
