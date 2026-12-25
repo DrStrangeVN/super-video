@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T09:40:20.685Z",
+  "updatedAt": "2026-12-25T01:37:08.037Z",
   "engines": {
     "anything2explainer": {
       "type": "git",
@@ -38,8 +38,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "809ba2a00616ce115942e172142da90bec61fdaf",
-      "commitDate": "2026-12-23T07:35:14-05:00",
+      "sha": "cad17935f00a1d0ccbcc4f662e88d4b1e9f997b4",
+      "commitDate": "2026-12-24T11:46:08-05:00",
       "fileCount": 17
     },
     "dnd-packs": {
@@ -78,8 +78,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "develop",
-      "sha": "69c043f8d10e2a1a9549e2c3d3b42cc4b3efadd6",
-      "commitDate": "2026-12-23T18:30:23Z",
+      "sha": "0cbf4d553cc44276a84318ad9ed307ed85da087e",
+      "commitDate": "2026-12-25T00:13:42Z",
       "fileCount": 9
     },
     "hyperframes": {
@@ -88,8 +88,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "10def708f10b225f43243c1076ce219ebb77c9b6",
-      "commitDate": "2026-12-24T08:29:46Z",
+      "sha": "f1670404f02f508c6120d857bc8d0a2b959a3ec8",
+      "commitDate": "2026-12-25T00:53:46Z",
       "fileCount": 394
     },
     "hyperframes-launches": {
@@ -108,8 +108,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "d14087cfba7c74ad9ac8d2bc5a4f161292269578",
-      "commitDate": "2026-12-24T08:24:12+09:00",
+      "sha": "278d890b2f76defd6a3313b5c24e82c307f802e5",
+      "commitDate": "2026-12-25T08:41:16+09:00",
       "fileCount": 3
     },
     "motionmaxxing": {
@@ -196,8 +196,8 @@
       "license": "Apache-2.0",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "91678a4e27c034be1143b043f92bb5b7b56951ed",
-      "commitDate": "2026-12-23T15:36:14+08:00",
+      "sha": "ab34074c46f78e9bce3ea8455203d5c684f136eb",
+      "commitDate": "2026-12-24T20:43:55+08:00",
       "fileCount": 654
     },
     "video-use": {
@@ -240,7 +240,7 @@
       "repo": "https://github.com/ManimCommunity/manim.git",
       "branch": "main",
       "role": "Community math & explainer animation runtime",
-      "sha": "a3176232eb267ff6990bde7856f607641720a00d"
+      "sha": "71e5b7f16f225f6277b83b108b9f9f76830e83ff"
     },
     "motion-canvas": {
       "repo": "https://github.com/motion-canvas/motion-canvas.git",
@@ -264,7 +264,7 @@
       "repo": "https://github.com/DavidHDev/react-bits.git",
       "branch": "main",
       "role": "Animated React/GSAP/Tailwind text, shader & UI components",
-      "sha": "ba04f87985fe712174c33dc01c783c718828203b"
+      "sha": "fe3cfe81771372a90ca7803d36b487f7c51a0abf"
     },
     "real-esrgan": {
       "repo": "https://github.com/xinntao/Real-ESRGAN.git",
@@ -276,7 +276,7 @@
       "repo": "https://github.com/remotion-dev/remotion.git",
       "branch": "main",
       "role": "React programmatic video renderer",
-      "sha": "607f85f388e02991ee62a7b24db6505274d93661"
+      "sha": "455b9cc2ed933e8acc85f79c02adf0abcd83dd67"
     },
     "seek2mp4": {
       "repo": "https://github.com/TongDucThanhNam/seek2mp4.git",
