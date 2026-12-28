@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T01:37:34.603Z",
+  "updatedAt": "2026-12-28T10:38:45.131Z",
   "engines": {
     "anything2explainer": {
       "type": "git",
@@ -38,8 +38,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "cac0d9756b8c017e02c3277d31474ef9af7ce893",
-      "commitDate": "2026-12-27T15:37:53-05:00",
+      "sha": "4014767b00cbcf9d2133353722a17bd6afa9aa5b",
+      "commitDate": "2026-12-28T00:21:38-05:00",
       "fileCount": 17
     },
     "dnd-packs": {
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "skills/explainer-video/SKILL.md",
       "branch": "main",
-      "sha": "59c67820c7d50dedc981f2fb9fe688d1c129d707",
-      "commitDate": "2026-12-26T21:18:44+08:00",
+      "sha": "342e7a0d4ec2924d45d6bac742a09133706b5198",
+      "commitDate": "2026-12-28T18:02:20+08:00",
       "fileCount": 445
     },
     "gbro-collage-broll": {
@@ -88,8 +88,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "afa289a529646452fb9b69e71abe132c6bcf5f24",
-      "commitDate": "2026-12-27T16:44:37Z",
+      "sha": "12836880c323f811f98f0c9d58121e44d2b3036d",
+      "commitDate": "2026-12-28T09:29:58Z",
       "fileCount": 396
     },
     "hyperframes-launches": {
@@ -108,8 +108,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "822fd48c941ad3aacaa8d202ade119200ffec3cc",
-      "commitDate": "2026-12-27T10:06:52-05:00",
+      "sha": "d5042d92418bbddde0cb4e89fa968b1927f10b84",
+      "commitDate": "2026-12-27T23:36:35-05:00",
       "fileCount": 3
     },
     "motionmaxxing": {
@@ -156,8 +156,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "66931f5eb0481dcb36633adaa244e8b9114874d0",
-      "commitDate": "2026-12-15T19:11:56-08:00",
+      "sha": "821443d7bd724fd6972a1b41ab33bccb06a5f849",
+      "commitDate": "2026-12-27T18:42:35-08:00",
       "fileCount": 1
     },
     "remotion": {
@@ -166,8 +166,8 @@
       "license": "NOASSERTION",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
-      "commitDate": "2026-12-21T16:11:14+01:00",
+      "sha": "f5a5c35113cc558a1cadb5c2c1201adbdba368e3",
+      "commitDate": "2026-12-28T10:48:51+01:00",
       "fileCount": 258
     },
     "seecut": {
@@ -216,7 +216,7 @@
       "repo": "https://github.com/robbietilton/Editroom.git",
       "branch": "main",
       "role": "macOS native 23MB editor with 40+ MCP interfaces",
-      "sha": "0437bff1025b70b04e16c80ae6ec02983e4fc4ab"
+      "sha": "34eefa77b8a76a6d012d4a7f98cae8efae62f0bd"
     },
     "faster-whisper": {
       "repo": "https://github.com/SYSTRAN/faster-whisper.git",
@@ -276,13 +276,13 @@
       "repo": "https://github.com/remotion-dev/remotion.git",
       "branch": "main",
       "role": "React programmatic video renderer",
-      "sha": "0af97f6829df0c7291a9381e55fc94fee4737ad1"
+      "sha": "df10cd87d1822453a65ad74bc767a131515f0c04"
     },
     "seek2mp4": {
       "repo": "https://github.com/TongDucThanhNam/seek2mp4.git",
       "branch": "main",
       "role": "Fast headless Electron/WebGL HTML-to-MP4 renderer (paired with local macOS h264_videotoolbox patch)",
-      "sha": "112a5dda4afe3f61793cdbd713b6ec385a0f1006"
+      "sha": "d6fc16f9b66760882a9ba94c9644a9f17b4adb3e"
     }
   }
 }

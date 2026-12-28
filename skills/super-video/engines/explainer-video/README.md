@@ -142,8 +142,8 @@ The signature 3D & motion aesthetics behind YouTube's biggest faceless and expla
 
 <table>
 <tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/?utm_medium=github&amp;utm_source=explainer-video-chen-202612"><img src="https://doorlessai.github.io/explainer-video/readme/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
-<td><p>Realistic footage, AI presenters or product ads? Drop in a reference or idea: top AI video models, one subscription, consistent characters.</p><p>Cutting Room auto-edits captions and sound in minutes on Web, mobile, or Claude Code / Codex via MCP — with 1080p video from $0.033/s.</p><p>🔥 <strong>Advanced annual 79% off for a limited time — under $1.40/day, unlimited popular models for new members.</strong> <a href="https://renoise.ai/?utm_medium=github&amp;utm_source=explainer-video-chen-202612">Unlock Unlimited + 79% Off&nbsp;→</a></p></td>
+<td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/mcp?utm_medium=github&amp;utm_source=explainer-video-chen-202612"><img src="https://doorlessai.github.io/explainer-video/readme/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
+<td><p>Make AI videos without leaving Claude Code or Codex. Connect Renoise MCP, describe your idea, and get footage, voiceover and music from top AI models.</p><p>Storyboarding and model selection are built in, no API key needed. Paid plans can also cut clips and add captions and music right from your agent.</p><p>🎁 Connect for the first time and get 20 free credits. <a href="https://renoise.ai/mcp?utm_medium=github&amp;utm_source=explainer-video-chen-202612"><strong>Connect Renoise MCP →</strong></a></p></td>
 </tr>
 <tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-openspeaker"></a><a href="https://openspeaker.ai/?r=403259&amp;s=explainer"><img src="https://doorlessai.github.io/explainer-video/readme/sponsors/openspeaker.png" alt="OpenSpeaker" width="64"><br><strong>OpenSpeaker</strong></a></td>
