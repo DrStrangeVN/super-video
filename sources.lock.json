@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T09:40:06.868Z",
+  "updatedAt": "2026-12-28T01:37:34.603Z",
   "engines": {
     "anything2explainer": {
       "type": "git",
@@ -18,8 +18,8 @@
       "license": "Unlicense",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "75ff882685f3697f9ab89b7ecc4b035d811c3075",
-      "commitDate": "2026-12-27T02:58:43-05:00",
+      "sha": "f2e28a2a07e846854aaef10d7fccaf95b3483240",
+      "commitDate": "2026-12-27T17:07:49-05:00",
       "fileCount": 6
     },
     "colab-operator": {
@@ -38,8 +38,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "805889e60f0e12e1aa53eba49d495b5e77d82ac2",
-      "commitDate": "2026-12-27T03:27:18-05:00",
+      "sha": "cac0d9756b8c017e02c3277d31474ef9af7ce893",
+      "commitDate": "2026-12-27T15:37:53-05:00",
       "fileCount": 17
     },
     "dnd-packs": {
@@ -78,8 +78,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "develop",
-      "sha": "ba28c38632c3d488de6a50cbd5336b6925cd7d7b",
-      "commitDate": "2026-12-27T09:30:46Z",
+      "sha": "9d98050f85bf83a542c6013fe5ca0cc43456ff62",
+      "commitDate": "2026-12-27T15:52:40Z",
       "fileCount": 9
     },
     "hyperframes": {
@@ -88,9 +88,9 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "be9beef10b0783b0363ad36a9290c1f4cc3f8f56",
-      "commitDate": "2026-12-27T09:04:53Z",
-      "fileCount": 395
+      "sha": "afa289a529646452fb9b69e71abe132c6bcf5f24",
+      "commitDate": "2026-12-27T16:44:37Z",
+      "fileCount": 396
     },
     "hyperframes-launches": {
       "type": "git-index",
@@ -108,8 +108,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "e1d111a58d13ec15f094c734f0d8367e8e7ff9d3",
-      "commitDate": "2026-12-26T21:34:51-05:00",
+      "sha": "822fd48c941ad3aacaa8d202ade119200ffec3cc",
+      "commitDate": "2026-12-27T10:06:52-05:00",
       "fileCount": 3
     },
     "motionmaxxing": {
@@ -216,7 +216,7 @@
       "repo": "https://github.com/robbietilton/Editroom.git",
       "branch": "main",
       "role": "macOS native 23MB editor with 40+ MCP interfaces",
-      "sha": "31c3b3bb000a73510b3e0c553a09d2a687d2ef67"
+      "sha": "0437bff1025b70b04e16c80ae6ec02983e4fc4ab"
     },
     "faster-whisper": {
       "repo": "https://github.com/SYSTRAN/faster-whisper.git",
@@ -240,7 +240,7 @@
       "repo": "https://github.com/ManimCommunity/manim.git",
       "branch": "main",
       "role": "Community math & explainer animation runtime",
-      "sha": "7c11535be64c452971bb05706e64eaa3f23dde8f"
+      "sha": "055931a096e04edc2da0238bfe3d2faef9f6dbac"
     },
     "motion-canvas": {
       "repo": "https://github.com/motion-canvas/motion-canvas.git",
