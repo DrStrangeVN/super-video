@@ -37,7 +37,8 @@ export function normalizeRepoPayload(raw, defaults = {}) {
   const fullName = trimClean(raw.fullName || `${owner}/${name}`, 36);
   const starsNum = Number.isFinite(Number(raw.stars)) ? Math.max(0, Math.round(Number(raw.stars))) : (defaults.stars ?? 30000);
   const language = trimClean(raw.language || defaults.language || "TypeScript", 16);
-  const license = trimClean(raw.license || defaults.license || "MIT", 14);
+  // Never fall back to the demo's license: it would misstate the terms of a real repository.
+  const license = trimClean(raw.license, 14);
   const tagline = trimClean(
     raw.tagline || raw.description || defaults.tagline || "Deterministic code-driven launch films at 60fps.",
     64
@@ -55,7 +56,7 @@ export function normalizeRepoPayload(raw, defaults = {}) {
     ? raw.pills.slice(0, 3).map((p) => trimClean(String(p), 26))
     : [
         starsNum >= 50 ? `★ ${starsNum.toLocaleString("en-US")} GitHub Stars` : `★ ${language} Open Source`,
-        `${license} License · ${language}`,
+        license ? `${license} License · ${language}` : language,
         "16:9 & 9:16 Ready",
       ];
 
@@ -66,7 +67,7 @@ export function normalizeRepoPayload(raw, defaults = {}) {
         `Built with ${language} and engineered for instant developer workflows.`,
         starsNum >= 100
           ? `Trusted by ${starsNum.toLocaleString("en-US")} GitHub stargazers across the open-source community.`
-          : `Open-source under ${license}—crafted for speed, clarity, and zero friction.`,
+          : `${license ? `Open-source under ${license}—crafted` : "Crafted"} for speed, clarity, and zero friction.`,
         `Run ${installCmd} and ship with ${fullName} today.`,
       ];
 
@@ -92,17 +93,16 @@ export function bindRepoPayload(stage, defaults = {}, onChange = null) {
   const params = new URLSearchParams(window.location.search);
   const initialRaw = decodeBase64UrlJson(params.get("payload"));
   let state = normalizeRepoPayload(initialRaw, defaults);
+  const cues = stage?.meta?.captions;
+  const demo = { title: stage?.meta?.title, narration: stage?.meta?.narration, lines: cues?.map((cue) => cue.text) };
 
   const applyToStage = (nextState) => {
     state = nextState;
-    if (state.isCustom && stage && Array.isArray(stage.captions) && stage.captions.length === 4) {
-      for (let i = 0; i < 4; i++) {
-        stage.captions[i].text = state.captions[i];
-      }
-      if (stage.meta) {
-        stage.meta.title = `${state.fullName} — ${state.tagline}`;
-        stage.meta.narration = state.captions.join(" ");
-      }
+    if (cues?.length === 4) {
+      const lines = state.isCustom ? state.captions : demo.lines;
+      cues.forEach((cue, i) => { cue.text = lines[i]; });
+      stage.meta.title = state.isCustom ? `${state.fullName} — ${state.tagline}` : demo.title;
+      stage.meta.narration = state.isCustom ? lines.join(" ") : demo.narration;
     }
     if (typeof onChange === "function") onChange(state);
   };

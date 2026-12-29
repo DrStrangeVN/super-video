@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T01:37:10.966Z",
+  "updatedAt": "2026-12-29T10:16:36.238Z",
   "engines": {
     "anything2explainer": {
       "type": "git",
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "skills/explainer-video/SKILL.md",
       "branch": "main",
-      "sha": "342e7a0d4ec2924d45d6bac742a09133706b5198",
-      "commitDate": "2026-12-28T18:02:20+08:00",
+      "sha": "be559f988bb6f46134d199ba865d2df65f42a708",
+      "commitDate": "2026-12-29T10:28:10+08:00",
       "fileCount": 445
     },
     "gbro-collage-broll": {
@@ -78,8 +78,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "develop",
-      "sha": "ef911261bdfc228098a45335a69e0d8458b5cb86",
-      "commitDate": "2026-12-29T01:13:41Z",
+      "sha": "fe2c89e3ed66663c579fe9a6ffe835e051200c1b",
+      "commitDate": "2026-12-29T10:08:11Z",
       "fileCount": 9
     },
     "hyperframes": {
@@ -88,8 +88,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "41622fbc241384e547c81f9386d8616115a32138",
-      "commitDate": "2026-12-28T21:03:39Z",
+      "sha": "805304e79d619f880949bf9d41e0eb5991dd93bf",
+      "commitDate": "2026-12-29T08:06:33Z",
       "fileCount": 396
     },
     "hyperframes-launches": {
@@ -276,7 +276,7 @@
       "repo": "https://github.com/remotion-dev/remotion.git",
       "branch": "main",
       "role": "React programmatic video renderer",
-      "sha": "dbbe0def7cdfc38a012cd9389863c5fc32797733"
+      "sha": "fb252502fd68475967bfbacca749dda48ad2080a"
     },
     "seek2mp4": {
       "repo": "https://github.com/TongDucThanhNam/seek2mp4.git",

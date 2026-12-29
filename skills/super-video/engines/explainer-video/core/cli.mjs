@@ -222,7 +222,7 @@ async function main() {
   const aspects = aspectArg === "both" ? ["16:9", "9:16"] : [aspectArg];
 
   console.log(`\n  ◆ explainer-video v4.0.0 — Instant Repo-to-Film Compiler`);
-  console.log(`    Repository  ${payload.fullName}${payload.stars ? ` (★ ${payload.stars.toLocaleString("en-US")})` : ""} · ${payload.language} · ${payload.license}`);
+  console.log(`    Repository  ${payload.fullName}${payload.stars ? ` (★ ${payload.stars.toLocaleString("en-US")})` : ""} · ${payload.language}${payload.license ? ` · ${payload.license}` : ""}`);
   console.log(`    Tagline     ${payload.tagline}`);
   console.log(`    Template    ${templateId}`);
   console.log(`    Audio       ${silent ? "Silent MP4" : withVoice ? "Neural TTS + Foley + -14 LUFS Master" : "Studio Score + Foley SFX (-14 LUFS)"}`);

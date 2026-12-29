@@ -449,7 +449,7 @@
 
       if (monoSide.visible) {
         if (isPortrait) {
-          const pillLabel = "v3.0 RELEASE MONOLITH";
+          const pillLabel = `${rp.isCustom ? rp.version.toUpperCase() : "v3.0"} RELEASE MONOLITH`;
           const pillX = clamp(monoSide.x + 92, W * 0.46, safe.right - 310);
           const pillY = clamp(monoSide.y - 22, cy + ch + 58, H * 0.52);
           const box = stage.drawChip(pillLabel, pillX, pillY, {
@@ -465,7 +465,7 @@
             pillAlpha
           );
         } else {
-          const pillLabel = "v3.0 RELEASE MONOLITH · PEAK SURGE";
+          const pillLabel = `${rp.isCustom ? rp.version.toUpperCase() : "v3.0"} RELEASE MONOLITH · PEAK SURGE`;
           const pillX = clamp(monoSide.x + 108, W * 0.62, safe.right - 430);
           const pillY = clamp(monoSide.y - 22, safe.top + 88, H * 0.42);
           const box = stage.drawChip(pillLabel, pillX, pillY, {
@@ -486,7 +486,7 @@
       // Act 3: git clone open-source launch hero lockup
       const reveal = Easing.easeOutCubic(clamp(localT / 0.85, 0, 1));
       const topY = isPortrait ? safe.top + 8 : 62;
-      stage.drawChip("OPEN SOURCE LAUNCH ENGINE · MIT LICENSE", W * 0.5, topY, {
+      stage.drawChip(rp.isCustom ? rp.pills[1].toUpperCase() : "OPEN SOURCE LAUNCH ENGINE · MIT LICENSE", W * 0.5, topY, {
         align: "center", bg: "rgba(16, 185, 129, 0.18)", border: "#10B981",
         color: "#34D399", dotColor: "#FACC15", size: isPortrait ? 19 : 18, alpha: reveal,
       });
