@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T10:38:45.131Z",
+  "updatedAt": "2026-12-29T01:37:10.966Z",
   "engines": {
     "anything2explainer": {
       "type": "git",
@@ -18,8 +18,8 @@
       "license": "Unlicense",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "f2e28a2a07e846854aaef10d7fccaf95b3483240",
-      "commitDate": "2026-12-27T17:07:49-05:00",
+      "sha": "0441166d4211f7312efe890a9f0e8301b5706cac",
+      "commitDate": "2026-12-28T12:33:58-05:00",
       "fileCount": 6
     },
     "colab-operator": {
@@ -78,8 +78,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "develop",
-      "sha": "9d98050f85bf83a542c6013fe5ca0cc43456ff62",
-      "commitDate": "2026-12-27T15:52:40Z",
+      "sha": "ef911261bdfc228098a45335a69e0d8458b5cb86",
+      "commitDate": "2026-12-29T01:13:41Z",
       "fileCount": 9
     },
     "hyperframes": {
@@ -88,8 +88,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "12836880c323f811f98f0c9d58121e44d2b3036d",
-      "commitDate": "2026-12-28T09:29:58Z",
+      "sha": "41622fbc241384e547c81f9386d8616115a32138",
+      "commitDate": "2026-12-28T21:03:39Z",
       "fileCount": 396
     },
     "hyperframes-launches": {
@@ -240,7 +240,7 @@
       "repo": "https://github.com/ManimCommunity/manim.git",
       "branch": "main",
       "role": "Community math & explainer animation runtime",
-      "sha": "055931a096e04edc2da0238bfe3d2faef9f6dbac"
+      "sha": "90884b4ebbd830b3906d89531f63875064998a79"
     },
     "motion-canvas": {
       "repo": "https://github.com/motion-canvas/motion-canvas.git",
@@ -276,7 +276,7 @@
       "repo": "https://github.com/remotion-dev/remotion.git",
       "branch": "main",
       "role": "React programmatic video renderer",
-      "sha": "df10cd87d1822453a65ad74bc767a131515f0c04"
+      "sha": "dbbe0def7cdfc38a012cd9389863c5fc32797733"
     },
     "seek2mp4": {
       "repo": "https://github.com/TongDucThanhNam/seek2mp4.git",
