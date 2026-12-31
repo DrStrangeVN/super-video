@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T01:38:05.544Z",
+  "updatedAt": "2026-12-31T09:59:33.861Z",
   "engines": {
     "anything2explainer": {
       "type": "git",
@@ -18,8 +18,8 @@
       "license": "Unlicense",
       "entrySkill": "INDEX.md",
       "branch": "master",
-      "sha": "88b184227488b917a2fdefe45e32dce9298c6cdf",
-      "commitDate": "2026-12-30T17:28:08-05:00",
+      "sha": "65d264d8a56bd441fee923e6a538dbc55f28eb9d",
+      "commitDate": "2026-12-30T22:21:04-05:00",
       "fileCount": 6
     },
     "colab-operator": {
@@ -38,8 +38,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "76bd83d847a3b751f4b0b9e698a05e197aa07924",
-      "commitDate": "2026-12-30T06:02:33-05:00",
+      "sha": "489fd19daadcae7ae007031556fbf01fd53b8f92",
+      "commitDate": "2026-12-31T00:33:50-05:00",
       "fileCount": 17
     },
     "dnd-packs": {
@@ -58,9 +58,9 @@
       "license": "MIT",
       "entrySkill": "skills/explainer-video/SKILL.md",
       "branch": "main",
-      "sha": "be559f988bb6f46134d199ba865d2df65f42a708",
-      "commitDate": "2026-12-29T10:28:10+08:00",
-      "fileCount": 445
+      "sha": "204b6bec0b8b6e8050a1fccdfd36e2de9a115537",
+      "commitDate": "2026-12-31T10:42:13+08:00",
+      "fileCount": 446
     },
     "gbro-collage-broll": {
       "type": "git",
@@ -78,8 +78,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "develop",
-      "sha": "b2b66c1d86e85504e25377c291ff6476cf469c2d",
-      "commitDate": "2026-12-30T12:46:27Z",
+      "sha": "82c58b30645d6e26e7fc0b8712d2536af8a323e5",
+      "commitDate": "2026-12-31T09:02:37Z",
       "fileCount": 9
     },
     "hyperframes": {
@@ -88,8 +88,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "0a49bfbf7d9ae8bfc3f9c3aea8672060382e93d0",
-      "commitDate": "2026-12-31T00:27:14Z",
+      "sha": "b091a57706427a78f4cd726f586db7e374536c82",
+      "commitDate": "2026-12-31T07:26:25Z",
       "fileCount": 396
     },
     "hyperframes-launches": {
@@ -108,8 +108,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "2b07c3577d9a9f190648e55bfd152cc5744bfb51",
-      "commitDate": "2026-12-30T20:11:31-05:00",
+      "sha": "09eb415382a431f5e635fa4973e9dd060cb898d0",
+      "commitDate": "2026-12-30T22:29:09-05:00",
       "fileCount": 3
     },
     "motionmaxxing": {
@@ -276,7 +276,7 @@
       "repo": "https://github.com/remotion-dev/remotion.git",
       "branch": "main",
       "role": "React programmatic video renderer",
-      "sha": "44da443b9c491361743ff8c049346aae2eee96ec"
+      "sha": "7f4c143f133e9507d0b16418fdba88035be487f8"
     },
     "seek2mp4": {
       "repo": "https://github.com/TongDucThanhNam/seek2mp4.git",

@@ -8,6 +8,15 @@ import os from "node:os";
 import path from "node:path";
 import { chromium } from "playwright-core";
 
+// Extend only the page's READY handshake on slower machines. Playwright treats
+// zero as unlimited, so keep the caller's finite default for invalid overrides.
+export function readyTimeoutMs(defaultMs, value = process.env.EXPLAINER_READY_TIMEOUT_MS) {
+  const raw = value?.trim();
+  if (!raw || !/^[0-9]+$/.test(raw)) return defaultMs;
+  const ms = Number(raw);
+  return ms > defaultMs && ms <= 60000 ? ms : defaultMs;
+}
+
 export function findChromeExecutable() {
   if (process.env.CHROME_PATH && fs.existsSync(process.env.CHROME_PATH)) {
     return process.env.CHROME_PATH;

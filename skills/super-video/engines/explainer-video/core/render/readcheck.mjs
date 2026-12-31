@@ -12,7 +12,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { startStaticServer, REPO_ROOT, isDirectCliRun, resolvePythonBin } from "./server.mjs";
-import { launchHeadlessBrowser, resolveTargetUrl } from "./browser.mjs";
+import { launchHeadlessBrowser, readyTimeoutMs, resolveTargetUrl } from "./browser.mjs";
 
 function overlapMetrics(a, b) {
   const ix0 = Math.max(a.x0, b.x0);
@@ -62,7 +62,7 @@ export async function runReadcheck({
       const url = `${srv.baseUrl}${resolved.urlPath}?aspect=${encodeURIComponent(aspect)}&capture=1${extraQ}`;
       await page.goto(url, { waitUntil: "networkidle", timeout: 25000 });
       await page.waitForFunction(() => window.READY === true && typeof window.__EXPLAINER_READCHECK__ === "function", null, {
-        timeout: 12000,
+        timeout: readyTimeoutMs(12000),
       });
 
       const dur = await page.evaluate(() => window.DUR || 12);

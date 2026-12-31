@@ -9,7 +9,7 @@ import os from "node:os";
 import path from "node:path";
 import { spawn, execFileSync } from "node:child_process";
 import { startStaticServer, REPO_ROOT, isDirectCliRun, resolvePythonBin } from "./server.mjs";
-import { launchHeadlessBrowser, resolveTargetUrl } from "./browser.mjs";
+import { launchHeadlessBrowser, readyTimeoutMs, resolveTargetUrl } from "./browser.mjs";
 
 export async function renderExplainer({
   target,
@@ -51,7 +51,7 @@ export async function renderExplainer({
     const fullUrl = `${srv.baseUrl}${resolved.urlPath}?aspect=${encodeURIComponent(normAspect)}&capture=1${extraQ}`;
     await page.goto(fullUrl, { waitUntil: "networkidle", timeout: 30000 });
     await page.waitForFunction(() => window.READY === true && typeof window.seekTo === "function", null, {
-      timeout: 15000,
+      timeout: readyTimeoutMs(15000),
     });
 
     const pageMeta = await page.evaluate(() => ({

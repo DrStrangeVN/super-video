@@ -19,6 +19,7 @@ import { fileURLToPath } from "node:url";
 import { REPO_ROOT, startStaticServer } from "./render/server.mjs";
 import { loadAllStyles, groupByStation } from "./scripts/build-catalog.mjs";
 import { resolveRepoOrUrlPayload, encodePayloadBase64Url } from "./repo-ingest.mjs";
+import { withSuffix } from "./output-path.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
@@ -180,10 +181,10 @@ async function main() {
       const suf = asp === "9:16" ? "9x16" : "16x9";
       const outMp4 =
         aspects.length > 1 && outArg
-          ? outArg.replace(/\.mp4$/i, `-${suf}.mp4`)
+          ? withSuffix(outArg, suf)
           : outArg || path.resolve(process.cwd(), "out", `${sanitizeSlug(target)}-${suf}.mp4`);
       console.log(`  ◆ Rendering ${target} (${asp}) -> ${outMp4}`);
-      await renderTargetWithOptions(target, { aspect: asp, fps, duration, outMp4, outWebp: webpArg, withVoice, silent });
+      await renderTargetWithOptions(target, { aspect: asp, fps, duration, outMp4, outWebp: aspects.length > 1 && webpArg ? withSuffix(webpArg, suf) : webpArg, withVoice, silent });
       console.log(`  ✓ Saved ${outMp4}`);
     }
     return;
@@ -197,10 +198,10 @@ async function main() {
       const suf = asp === "9:16" ? "9x16" : "16x9";
       const outMp4 =
         aspects.length > 1 && outArg
-          ? outArg.replace(/\.mp4$/i, `-${suf}.mp4`)
+          ? withSuffix(outArg, suf)
           : outArg || path.resolve(process.cwd(), "out", `${sub}-${suf}.mp4`);
       console.log(`  ◆ Rendering template ${sub} (${asp}) -> ${outMp4}`);
-      await renderTargetWithOptions(sub, { aspect: asp, fps, duration, outMp4, outWebp: webpArg, withVoice, silent });
+      await renderTargetWithOptions(sub, { aspect: asp, fps, duration, outMp4, outWebp: aspects.length > 1 && webpArg ? withSuffix(webpArg, suf) : webpArg, withVoice, silent });
       console.log(`  ✓ Saved ${outMp4}`);
     }
     return;
@@ -232,7 +233,7 @@ async function main() {
     const defaultName = aspects.length > 1 ? `${sanitizeSlug(payload.name)}-launch-${suf}.mp4` : `${sanitizeSlug(payload.name)}-launch.mp4`;
     const outMp4 =
       aspects.length > 1 && outArg
-        ? outArg.replace(/\.mp4$/i, `-${suf}.mp4`)
+        ? withSuffix(outArg, suf)
         : outArg || path.resolve(process.cwd(), "out", defaultName);
 
     console.log(`    Rendering   ${asp} -> ${outMp4} ...`);
@@ -241,7 +242,7 @@ async function main() {
       fps,
       duration,
       outMp4,
-      outWebp: webpArg,
+      outWebp: aspects.length > 1 && webpArg ? withSuffix(webpArg, suf) : webpArg,
       withVoice,
       silent,
     });
