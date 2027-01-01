@@ -11,6 +11,32 @@ import { spawn, execFileSync } from "node:child_process";
 import { startStaticServer, REPO_ROOT, isDirectCliRun, resolvePythonBin } from "./server.mjs";
 import { launchHeadlessBrowser, readyTimeoutMs, resolveTargetUrl } from "./browser.mjs";
 
+export function validateAudioPath(audioPath) {
+  if (!audioPath) return null;
+  const absAudio = path.resolve(audioPath);
+  if (!fs.existsSync(absAudio)) {
+    throw new Error(`Audio file not found: ${absAudio}`);
+  }
+  return absAudio;
+}
+
+export function verifyAudioStream(mp4Path) {
+  const probe = execFileSync("ffprobe", [
+    "-v",
+    "error",
+    "-select_streams",
+    "a:0",
+    "-show_entries",
+    "stream=codec_type",
+    "-of",
+    "csv=p=0",
+    mp4Path,
+  ], { encoding: "utf8" });
+  if (!/\baudio\b/.test(probe)) {
+    throw new Error(`Muxed MP4 has no audio stream: ${mp4Path}`);
+  }
+}
+
 export async function renderExplainer({
   target,
   aspect = "16:9",
@@ -30,6 +56,7 @@ export async function renderExplainer({
   audioPath = null,
   browserInstance = null,
 } = {}) {
+  const resolvedAudio = outMp4 && audioPath ? validateAudioPath(audioPath) : null;
   const resolved = resolveTargetUrl(target, "", REPO_ROOT);
   const srv = await startStaticServer({ rootDir: REPO_ROOT, extraMount: resolved.extraMount });
   const ownBrowser = !browserInstance;
@@ -113,7 +140,7 @@ export async function renderExplainer({
       fs.mkdirSync(path.dirname(absOut), { recursive: true });
       const totalFrames = Math.max(1, Math.round(totalDur * fps));
 
-      const tmpSilent = audioPath ? `${absOut}.silent.mp4` : absOut;
+      const tmpSilent = resolvedAudio ? `${absOut}.silent.mp4` : absOut;
       const ffArgs = [
         "-y",
         "-f",
@@ -170,13 +197,13 @@ export async function renderExplainer({
         })();
       });
 
-      if (audioPath && fs.existsSync(audioPath)) {
+      if (resolvedAudio) {
         execFileSync("ffmpeg", [
           "-y",
           "-i",
           tmpSilent,
           "-i",
-          path.resolve(audioPath),
+          resolvedAudio,
           "-c:v",
           "copy",
           "-c:a",
@@ -189,6 +216,7 @@ export async function renderExplainer({
           absOut,
         ], { stdio: "ignore" });
         fs.unlinkSync(tmpSilent);
+        verifyAudioStream(absOut);
       }
     }
 
